@@ -30,6 +30,8 @@ const blogs = defineCollection({
     fifu_image_url: z.string().optional(),
     pendahuluan: z.string().optional(),
     meta_description: z.string().optional(),
+    img_prompt: z.string().optional(),
+    draft: z.boolean().default(false).optional(),
   }),
 });
 

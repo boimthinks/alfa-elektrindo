@@ -125,12 +125,12 @@ Daftar ini memuat kategori, brand, artikel yang sudah terbit, dan ide artikel ya
 - Danoterm (4 part)
 - Sanyo (3 part)
 - Pepperl Fuchs (3 part)
+- Koyo (3 part)
 - Stork Tronic (3 part)
 - Rechner Sensors (2 part)
 - Miller Electric (2 part)
 - Kokonoe (2 part)
 - Sensirion (2 part)
-- Koyo (2 part)
 - Wago (2 part)
 - Davitu (1 part)
 - BEI Sensors (1 part)
@@ -155,9 +155,10 @@ Daftar ini memuat kategori, brand, artikel yang sudah terbit, dan ide artikel ya
 - Coherent (1 part)
 - Schneider Electric (1 part) 
  
-## 3. Indeks Artikel Terbit (81)
+## 3. Indeks Artikel Terbit (82)
 | Judul Artikel | Slug | Tanggal |
 | :--- | :--- | :--- |
+| Panduan Mengganti Modul IGBT Semikron Seri SKM dan BSM | panduan-mengganti-modul-igbt-semikron-skm-dan-bsm | 2026-12-02 |
 | Panduan Kode Modul PIM Infineon FP Series untuk Drive Motor | panduan-memilih-modul-pim-infineon-fp-series | 2026-11-20 |
 | Modul IGBT Starpower GD Series sebagai Pengganti Ekonomis | modul-igbt-starpower-gd-series-pengganti-ekonomis | 2026-11-18 |
 | Cara Membaca Kode Thyristor KP dan Memilih Kapsul yang Tepat | cara-membaca-kode-thyristor-kp-dan-memilih-kapsul | 2026-11-17 |

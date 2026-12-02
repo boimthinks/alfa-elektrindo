@@ -53,6 +53,7 @@ const brandLines = [...brands.entries()]
 const articles = [];
 for (const file of readdirSync(BLOG_DIR).filter(f => f.endsWith('.md'))) {
   const content = readFileSync(join(BLOG_DIR, file), 'utf8');
+  if (/^draft:\s*true\b/m.test(content)) continue;
   const title = readScalar(content, 'long_title') || readScalar(content, 'title');
   const slug = readScalar(content, 'slug');
   const date = readScalar(content, 'date');

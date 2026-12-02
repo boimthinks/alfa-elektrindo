@@ -6,7 +6,7 @@ import { getAllData, shuffle } from '../../lib/data';
 
 export async function getStaticPaths() {
   const { part } = await getAllData();
-  const posts = await getCollection('blogs');
+  const posts = (await getCollection('blogs')).filter(post => post.data.draft !== true);
 
   const STOPWORDS = new Set([
     'yang','untuk','dari','dan','dengan','pada','anda','serta','dalam','adalah','benar','agar','tanpa','ketika','karena','setelah','cara','beserta','dunia','teknologi','industri','elektronik','komponen','aplikasi','fungsi','memahami','mengenal','panduan','lengkap','mengapa','bagaimana','kenapa','jitu','praktis','mengatakan','secara','hingga','sebuah','tentang','tersebut'

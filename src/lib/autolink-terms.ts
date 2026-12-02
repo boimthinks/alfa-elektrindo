@@ -547,6 +547,10 @@ export const manufacturers = [
     "slug": "/ma/pilz/"
   },
   {
+    "name": "Koyo",
+    "slug": "/ma/koyo/"
+  },
+  {
     "name": "MOOG",
     "slug": "/ma/moog/"
   },
@@ -569,10 +573,6 @@ export const manufacturers = [
   {
     "name": "Stork Tronic",
     "slug": "/ma/stork-tronic/"
-  },
-  {
-    "name": "Koyo",
-    "slug": "/ma/koyo/"
   },
   {
     "name": "Wago",

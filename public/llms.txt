@@ -30,15 +30,15 @@ Kontak dan Konsultasi:
 - [Beranda](https://alfa.elektrindo.co.id/): Informasi umum profil perusahaan, kategori terpopuler, merek terkemuka, dan komponen pilihan.
 - [Katalog Kategori](https://alfa.elektrindo.co.id/products/): Indeks 74 kategori komponen elektronik industri (IGBT, sekring semikonduktor, PLC, inverter, sensor, kontaktor).
 - [Daftar Produsen](https://alfa.elektrindo.co.id/manufacturers/): Direktori 74 merek industri global terkemuka (Semikron, IXYS, Infineon, SanRex, LEM, Eaton Bussmann, Siemens, Mitsubishi, Fuji Electric, Omron, MTL, Thyristor).
-- [Produk Terbaru](https://alfa.elektrindo.co.id/latest-products/): Katalog seluruh part number komponen industri yang terdaftar, total 616 part.
-- [Blog Industri](https://alfa.elektrindo.co.id/blog/): Artikel teknis seputar semikonduktor daya, proteksi surge, kalibrasi sensor industri, panduan VFD, dan troubleshooting mesin, total 79 artikel.
+- [Produk Terbaru](https://alfa.elektrindo.co.id/latest-products/): Katalog seluruh part number komponen industri yang terdaftar, total 628 part.
+- [Blog Industri](https://alfa.elektrindo.co.id/blog/): Artikel teknis seputar semikonduktor daya, proteksi surge, kalibrasi sensor industri, panduan VFD, dan troubleshooting mesin, total 82 artikel.
 - [Jual Komponen](https://alfa.elektrindo.co.id/jual-komponen/): Informasi penawaran pengadaan suku cadang khusus dan komponen surplus pabrik.
 - [Tentang Kami](https://alfa.elektrindo.co.id/about-us/): Profil badan usaha CV. Alfa Elektrindo, data legalitas, perjalanan brand, dan kapabilitas rantai pasok.
 - [Hubungi Kami](https://alfa.elektrindo.co.id/contact-us/): Informasi alamat fisik, nomor kontak teknis, email penawaran harga, dan peta lokasi.
 
 ## Kategori Komponen Utama
 
-- [IGBT Modules](https://alfa.elektrindo.co.id/ca/igbt-modules/): Modul saklar daya berkecepatan tinggi untuk inverter motor AC, VFD, UPS sentral, dan konverter turbin angin (Fuji Electric 6MBP dan 2MBI, Infineon PrimePACK dan EconoPACK, Semikron SKM, Mitsubishi CM). Total 97 part terdaftar.
+- [IGBT Modules](https://alfa.elektrindo.co.id/ca/igbt-modules/): Modul saklar daya berkecepatan tinggi untuk inverter motor AC, VFD, UPS sentral, dan konverter turbin angin (Fuji Electric 6MBP dan 2MBI, Infineon PrimePACK dan EconoPACK, Semikron SKM, Mitsubishi CM). Total 109 part terdaftar.
 - [Fuses](https://alfa.elektrindo.co.id/ca/fuses/): Sekring pelebur kecepatan tinggi dengan nilai I2t ultra-rendah untuk proteksi modul daya (Eaton Bussmann 170M, FWH, FWX, Ferraz Shawmut Protistor, Littelfuse). Total 64 part terdaftar.
 - [Thyristor Modules](https://alfa.elektrindo.co.id/ca/thyristor-modules/): Modul SCR dan thyristor industri terkontrol sudut fasa untuk soft starter motor AC dan penyearah terkontrol (Semikron SKKT, IXYS MCC, Infineon TT dan TZ, SanRex PK). Total 37 part terdaftar.
 - [Thyristors](https://alfa.elektrindo.co.id/ca/thyristors/): Thyristor diskrit, stud, dan kapsul press-pack untuk penyearah terkontrol, soft starter, dan pengendali daya AC (Semikron SKN dan SKR, Infineon T880N dan T640N, seri kapsul KP 300 A sampai 1500 A). Total 24 part terdaftar.
@@ -52,10 +52,10 @@ Kontak dan Konsultasi:
 
 ## Brand Global dan Seri Prioritas yang Didukung
 
-- [Semikron](https://alfa.elektrindo.co.id/ma/semikron/): Modul SEMIPACK thyristor ganda (SKKT), kombinasi thyristor-dioda (SKKH), dual diode (SKKD), single diode (SKKE), thyristor arus besar (SKKQ), stud diode (SKN dan SKR), IGBT (SKM), dan modul varistor proteksi MOV (SKVC 20A-460). Total 38 part terdaftar.
-- [Infineon](https://alfa.elektrindo.co.id/ma/infineon/): Modul thyristor disc hockey puk (T880N, T640N, T1410N, T1509N), modul fasa TT, TZ, DD, dan DZ, modul rectifier DDB6U, serta modul IGBT EconoPACK, PrimePACK, dan TRENCHSTOP (FF, FS, FP, FZ). Total 62 part terdaftar.
+- [Semikron](https://alfa.elektrindo.co.id/ma/semikron/): Modul SEMIPACK thyristor ganda (SKKT), kombinasi thyristor-dioda (SKKH), dual diode (SKKD), single diode (SKKE), thyristor arus besar (SKKQ), stud diode (SKN dan SKR), IGBT (SKM), dan modul varistor proteksi MOV (SKVC 20A-460). Total 44 part terdaftar.
+- [Infineon](https://alfa.elektrindo.co.id/ma/infineon/): Modul thyristor disc hockey puk (T880N, T640N, T1410N, T1509N), modul fasa TT, TZ, DD, dan DZ, modul rectifier DDB6U, serta modul IGBT EconoPACK, PrimePACK, dan TRENCHSTOP (FF, FS, FP, FZ). Total 64 part terdaftar.
 - [IXYS](https://alfa.elektrindo.co.id/ma/ixys/): Modul thyristor ganda (MCC 26 s.d. 501), modul phase leg thyristor-dioda (MCD 26 s.d. 312), modul dual diode (MDD 26 s.d. 312), three-phase half-controlled bridge (VVZ 40, 70, 110), dan ultra-fast recovery FRED (DSEI2X31, DSEI2X61, DSEI2X101). Total 37 part terdaftar.
-- [Fuji Electric](https://alfa.elektrindo.co.id/ma/fuji-electric/): Intelligent Power Module 6 in 1 seri 6MBP (RH dan RA), IGBT 2 in 1 seri 2MBI, modul dioda 6-pack seri 6DI, transistor daya A50L, dan inverter FRENIC. Total 13 part terdaftar.
+- [Fuji Electric](https://alfa.elektrindo.co.id/ma/fuji-electric/): Intelligent Power Module 6 in 1 seri 6MBP (RH dan RA), IGBT 2 in 1 seri 2MBI, modul dioda 6-pack seri 6DI, transistor daya A50L, dan inverter FRENIC. Total 17 part terdaftar.
 - [Mitsubishi Electric](https://alfa.elektrindo.co.id/ma/mitsubishi-electric/): Modul IGBT CM series, Intelligent Power Module seri PM dan QM, PLC MELSEC, dan servo drive. Total 16 part terdaftar.
 - [LEM](https://alfa.elektrindo.co.id/ma/lem/): Sensor arus closed-loop dengan kompensasi fluks nol seri LF (LF 205-S, LF 305-S, LF 505-S, LF 1005-S, LF 2005-S) untuk proteksi inverter. Total 7 part terdaftar.
 - [Eaton Bussmann](https://alfa.elektrindo.co.id/ma/eaton-bussmann/): Sekring proteksi semikonduktor kecepatan tinggi seri 170M (square body flush end dan DIN 43653), FWH, FWX, KTK, LP-CC, FNQ, dan C14G. Total 37 part terdaftar.
@@ -69,6 +69,9 @@ Kontak dan Konsultasi:
 
 ## Panduan Rekayasa Teknis dan Artikel Pilar
 
+- [Panduan Mengganti Modul IGBT Semikron Seri SKM dan BSM](https://alfa.elektrindo.co.id/blog/panduan-mengganti-modul-igbt-semikron-skm-dan-bsm/): Modul IGBT Semikron seri SKM dan BSM sering dicari untuk memperbaiki inverter lama yang berhenti produksi. Kode serinya terlihat mirip, tetapi belum tentu saling menggantikan. Panduan ini membedah cara membaca kode, mencocokkan housing, dan memasang modul pengganti tanpa mengulang kerusakan yang sama.
+- [Panduan Kode Modul PIM Infineon FP Series untuk Drive Motor](https://alfa.elektrindo.co.id/blog/panduan-memilih-modul-pim-infineon-fp-series/): Panduan membaca kode modul PIM Infineon FP series dan memilihnya untuk drive motor industri, mencakup arti kode FP50R12KT4G, perbedaan housing EasyPIM 2B dan EconoPIM 3, tabel komparasi part yang tersedia, serta kesalahan pemesanan yang paling sering terjadi.
+- [Modul IGBT Starpower GD Series sebagai Pengganti Ekonomis](https://alfa.elektrindo.co.id/blog/modul-igbt-starpower-gd-series-pengganti-ekonomis/): Panduan memilih modul IGBT Starpower GD series sebagai pengganti ekonomis modul Infineon dan Mitsubishi, mencakup cara mencocokkan rating arus dan tegangan, kecocokan paket, batas penggunaan, dan checklist pemesanan.
 - [Cara Membaca Kode Thyristor KP dan Memilih Kapsul yang Tepat](https://alfa.elektrindo.co.id/blog/cara-membaca-kode-thyristor-kp-dan-memilih-kapsul/): Panduan membaca kode thyristor kapsul KP, dari arti angka arus dan kode tegangan sampai kecocokan outline dengan klem heatsink, agar penggantian tidak berakhir dengan kapsul retak.
 - [Panduan Memilih Modul IGBT Fuji Electric 6MBP RH dan RA](https://alfa.elektrindo.co.id/blog/panduan-memilih-modul-igbt-fuji-electric-6mbp-rh-vs-ra/): Panduan teknis memilih modul IGBT Fuji Electric 6MBP seri RH dan RA, mulai dari rating arus, proteksi overcurrent, paket P617 dan P610, torsi mounting, sampai pilihan seri.
 - [Membedakan Surge Protector MTL TP48 dan SD Series pada Panel Instrumen 4-20 mA](https://alfa.elektrindo.co.id/blog/surge-protector-mtl-loop-instrumen-4-20-ma/): Panduan memilih surge protector MTL TP48 dan SD series untuk melindungi loop instrumen 4-20 mA dari surja induksi kabel lapangan di area pabrik.
@@ -78,9 +81,6 @@ Kontak dan Konsultasi:
 - [Spesifikasi Power Supply Weidmuller PRO ECO 24V 3A](https://alfa.elektrindo.co.id/blog/spesifikasi-power-supply-weidmuller-pro-eco-24v-3a/): Power supply Weidmuller PRO ECO 72W 24V 3A dengan nomor order 1469470000 menawarkan kestabilan tegangan tinggi untuk panel kontrol otomasi pabrik.
 - [Panduan Wiring Rotary Encoder Koyo TRD-2T100BF-2M ke Modul PLC Industri](https://alfa.elektrindo.co.id/blog/panduan-wiring-rotary-encoder-koyo-trd-2t-ke-modul-plc/): Pelajari diagram wiring Koyo TRD-2T100BF-2M, perbedaan output Totem Pole, dan integrasi input PLC berkecepatan tinggi. Solusi sensor di Alfa Elektrindo.
 - [Mengatasi Gangguan Noise EMI Pemicu Thyristor Infineon eTD630N16P60 SFH756V](https://alfa.elektrindo.co.id/blog/mengatasi-gangguan-noise-pemicu-thyristor-infineon-etd630n16/): Simak penyebab misfire thyristor daya akibat noise EMI dan solusi isolasi serat optik SFH756V pada Infineon eTD630N16P60. Konsultasi Alfa Elektrindo Batam.
-- [Panduan Fuse High Speed Bussmann 170M dan Ferraz Shawmut](https://alfa.elektrindo.co.id/blog/panduan-fuse-high-speed-bussmann-170m-ferraz-shawmut/): Pelajari panduan memilih fuse high speed Bussmann 170M dan Ferraz Protistor untuk proteksi modul inverter. Dapatkan produk original di Alfa Elektrindo Batam.
-- [Penyebab Modul IGBT Inverter Meledak dan Solusi Penggantian](https://alfa.elektrindo.co.id/blog/penyebab-modul-igbt-inverter-meledak-dan-solusi-penggantian/): Ketahui penyebab modul IGBT inverter meledak dan solusi penggantian seri Infineon serta Mitsubishi di Alfa Elektrindo Batam.
-- [Panduan Modul Daya IXYS MCC MCD MDD dan Penyearah VVZ](https://alfa.elektrindo.co.id/blog/panduan-modul-daya-ixys-mcc-mcd-mdd-penyearah-vvz/): Panduan memilih modul daya IXYS MCC, MCD, MDD, dan penyearah VVZ industri. Pelajari topologi sirkuit dan proteksi komponen di Alfa Elektrindo Batam.
 
 ## Cakupan 49 Wilayah Layanan Industri di Indonesia
 

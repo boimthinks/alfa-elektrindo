@@ -228,12 +228,12 @@ Daftar brand industri global yang didukung oleh CV. Alfa Elektrindo:
 - [Danoterm](https://alfa.elektrindo.co.id/ma/danoterm/): Menangani 4 part number terdaftar.
 - [Sanyo](https://alfa.elektrindo.co.id/ma/sanyo/): Menangani 3 part number terdaftar.
 - [Pepperl Fuchs](https://alfa.elektrindo.co.id/ma/pepperl-fuchs/): Menangani 3 part number terdaftar.
+- [Koyo](https://alfa.elektrindo.co.id/ma/koyo/): Menangani 3 part number terdaftar.
 - [Stork Tronic](https://alfa.elektrindo.co.id/ma/stork-tronic/): Menangani 3 part number terdaftar.
 - [Rechner Sensors](https://alfa.elektrindo.co.id/ma/rechner-sensors/): Menangani 2 part number terdaftar.
 - [Miller Electric](https://alfa.elektrindo.co.id/ma/miller-electric/): Menangani 2 part number terdaftar.
 - [Kokonoe](https://alfa.elektrindo.co.id/ma/kokonoe/): Menangani 2 part number terdaftar.
 - [Sensirion](https://alfa.elektrindo.co.id/ma/sensirion/): Menangani 2 part number terdaftar.
-- [Koyo](https://alfa.elektrindo.co.id/ma/koyo/): Menangani 2 part number terdaftar.
 - [Wago](https://alfa.elektrindo.co.id/ma/wago/): Menangani 2 part number terdaftar.
 - [Davitu](https://alfa.elektrindo.co.id/ma/davitu/): Menangani 1 part number terdaftar.
 - [BEI Sensors](https://alfa.elektrindo.co.id/ma/bei-sensors/): Menangani 1 part number terdaftar.
@@ -1040,6 +1040,12 @@ Setiap entri di bawah ini diturunkan langsung dari data katalog src/content/part
 - [TC1200-1000](https://alfa.elektrindo.co.id/part/tc1200-1000/) - Sensors. Pepperl Fuchs telah lama dikenal sebagai pemimpin dalam industri sensor, dan produk terbaru mereka, TC1200-1000, adalah contoh sempurna dari inovasi mereka. Sensor ini menawarkan keunggulan yang tak tertandingi...
 - [pp295670-100112](https://alfa.elektrindo.co.id/part/pp295670-100112/) - Photoelectric Sensors. Sensor fotoelektrik Pepperl+Fuchs 295670-100112 adalah solusi canggih yang dirancang untuk memberikan keandalan tinggi dalam berbagai aplikasi industri. Sensor ini menawarkan deteksi objek yang akurat dan konsisten,...
 
+**[Koyo](https://alfa.elektrindo.co.id/ma/koyo/)** - 3 part terdaftar
+
+- [R38S-6G24C-360BM1-2M](https://alfa.elektrindo.co.id/part/r38s-6g24c-360bm1-2m/) - Rotary Encoder. Rotary encoder R38S-6G24C-360BM1-2M menawarkan presisi tinggi dalam mendeteksi putaran, posisi, dan kecepatan dengan resolusi luar biasa. Encoder ini dirancang untuk keandalan maksimal dalam lingkungan industri yang...
+- [TRD-2T100BF-2M](https://alfa.elektrindo.co.id/part/trd-2t100bf-2m/) - Rotary Encoder. <p>Koyo TRD-2T100BF-2M adalah incremental rotary encoder tipe solid shaft (poros pejal) dengan resolusi 100 pulsa per putaran (100 P/R) yang diproduksi oleh Koyo Electronics Industries (JTEKT Corporation). Mengusung...
+- [TRD-J1000-RZ](https://alfa.elektrindo.co.id/part/trd-j1000-rz/) - Rotary Encoder. <p>Koyo TRD-J1000-RZ adalah incremental rotary encoder tipe solid shaft (poros pejal) berspesifikasi industri dengan resolusi tinggi 1.000 pulsa per putaran (1000 P/R). Diproduksi oleh Koyo Electronics Industries...
+
 **[Stork Tronic](https://alfa.elektrindo.co.id/ma/stork-tronic/)** - 3 part terdaftar
 
 - [ST501-QE1TA.09](https://alfa.elektrindo.co.id/part/st501-qe1ta-09/) - Thermostat Controller. Thermostat Controller STORK TRONIC ST501-QE1TA.09 menawarkan berbagai keunggulan yang signifikan, yang membuatnya menjadi pilihan utama dalam pengendalian suhu. Produk ini dirancang dengan teknologi canggih yang...
@@ -1065,11 +1071,6 @@ Setiap entri di bawah ini diturunkan langsung dari data katalog src/content/part
 
 - [SFM4100-Air-N2-Legris](https://alfa.elektrindo.co.id/part/sfm4100-air-n2-legris/) - Flow Sensors. SFM4100-Air-N2-Legris menawarkan pengukuran aliran massa yang presisi dengan akurasi ±3% dari nilai terukur. Dengan antarmuka digital I2C, sensor ini mudah diintegrasikan ke dalam sistem mikrokontroler, memungkinkan...
 - [SFM4300-20-O](https://alfa.elektrindo.co.id/part/sfm4300-20-o/) - Flow Sensors. SFM4300-20-O menawarkan sensitivitas dan presisi yang ditingkatkan, bahkan pada laju aliran rendah. Sensor ini dikalibrasi untuk berbagai gas seperti udara, O₂, CO₂, dan N₂O, serta mampu memantau pencampuran gas...
-
-**[Koyo](https://alfa.elektrindo.co.id/ma/koyo/)** - 2 part terdaftar
-
-- [TRD-2T100BF-2M](https://alfa.elektrindo.co.id/part/trd-2t100bf-2m/) - Rotary Encoder. <p>Koyo TRD-2T100BF-2M adalah incremental rotary encoder tipe solid shaft (poros pejal) dengan resolusi 100 pulsa per putaran (100 P/R) yang diproduksi oleh Koyo Electronics Industries (JTEKT Corporation). Mengusung...
-- [TRD-J1000-RZ](https://alfa.elektrindo.co.id/part/trd-j1000-rz/) - Rotary Encoder. <p>Koyo TRD-J1000-RZ adalah incremental rotary encoder tipe solid shaft (poros pejal) berspesifikasi industri dengan resolusi tinggi 1.000 pulsa per putaran (1000 P/R). Diproduksi oleh Koyo Electronics Industries...
 
 **[Wago](https://alfa.elektrindo.co.id/ma/wago/)** - 2 part terdaftar
 
@@ -3374,9 +3375,14 @@ Bagi supervisor pemeliharaan pabrik, engineer instrumentasi kelistrikan, atau di
 
 ---
 
-## 8. Indeks Wawasan Teknis & Artikel Blog Terbit (81 Artikel)
+## 8. Indeks Wawasan Teknis & Artikel Blog Terbit (82 Artikel)
 
 Artikel teknis yang diterbitkan oleh Alfa Elektrindo membahas solusi rekayasa kelistrikan, mitigasi keausan termal semikonduktor, panduan perawatan motor drive, dan integrasi otomasi pabrik:
+
+### [Panduan Mengganti Modul IGBT Semikron Seri SKM dan BSM](https://alfa.elektrindo.co.id/blog/panduan-mengganti-modul-igbt-semikron-skm-dan-bsm/)
+- **URL**: https://alfa.elektrindo.co.id/blog/panduan-mengganti-modul-igbt-semikron-skm-dan-bsm/
+- **Tanggal Rilis**: 2026-12-02
+- **Ringkasan**: Modul IGBT Semikron seri SKM dan BSM sering dicari untuk memperbaiki inverter lama yang berhenti produksi. Kode serinya terlihat mirip, tetapi belum tentu saling menggantikan. Panduan ini membedah cara membaca kode, mencocokkan housing, dan memasang modul pengganti tanpa mengulang kerusakan yang sama.
 
 ### [Panduan Kode Modul PIM Infineon FP Series untuk Drive Motor](https://alfa.elektrindo.co.id/blog/panduan-memilih-modul-pim-infineon-fp-series/)
 - **URL**: https://alfa.elektrindo.co.id/blog/panduan-memilih-modul-pim-infineon-fp-series/

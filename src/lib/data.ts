@@ -27,11 +27,13 @@ export async function getAllData() {
     slug: entry.data.slug || entry.id,
   }));
 
-  const blog = blogsCollection.map(entry => ({
-    ...entry.data,
-    slug: entry.data.slug || entry.id,
-    long_title: entry.data.long_title || entry.data.title,
-  }));
+  const blog = blogsCollection
+    .filter(entry => entry.data.draft !== true)
+    .map(entry => ({
+      ...entry.data,
+      slug: entry.data.slug || entry.id,
+      long_title: entry.data.long_title || entry.data.title,
+    }));
 
   const area = areasCollection.map(entry => ({
     ...entry.data,
