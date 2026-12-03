@@ -2,13 +2,13 @@
 title: "Modul Mitsubishi CM dan PM"
 slug: "modul-igbt-ipm-mitsubishi-cm-dan-pm"
 long_title: "Modul IPM Mitsubishi CM dan PM untuk Drive Motor Industri"
-date: "2026-12-04T08:00:00.000Z"
+date: "2026-12-04"
 kategori: "Blog"
 fifu_image_url: "/img/modul-igbt-ipm-mitsubishi-cm-dan-pm.webp"
 meta_description: "Perbedaan modul IGBT Mitsubishi CM dan IPM Intellimod PM untuk drive motor industri, lengkap dengan cara membaca kode seri, proteksi, dan daftar part."
 img_prompt: "Photorealistic workshop photograph of an Indonesian electrical engineer examining a Mitsubishi Electric IGBT power module and Intellimod IPM module side by side on an anti-static mat, industrial inverter cabinet in soft background focus, natural lighting, no text, no logos."
 pendahuluan: "Modul Mitsubishi seri CM dan PM sering disamakan karena sama-sama dipakai pada drive motor dan mesin industri. Padahal keduanya berbeda arsitektur, karena seri CM adalah modul IGBT polos sedangkan seri PM sudah membawa rangkaian driver dan proteksi di dalam kemasan. Memahami beda keduanya menghindarkan teknisi dari kesalahan belanja komponen."
-draft: true
+draft: false
 ---
 
 Teknisi yang membongkar inverter rusak sering langsung mencari pengganti berdasarkan merk Mitsubishi dan angka arus pada label. Masalah muncul ketika barang yang dibutuhkan ternyata seri PM, tetapi yang dipesan malah seri CM karena terlihat lebih murah. Kedua seri ini sama sekali tidak saling menggantikan.
