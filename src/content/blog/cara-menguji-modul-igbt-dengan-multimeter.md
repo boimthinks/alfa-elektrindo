@@ -2,13 +2,13 @@
 title: "Uji IGBT dengan Multimeter"
 slug: "cara-menguji-modul-igbt-dengan-multimeter"
 long_title: "Cara Menguji Modul IGBT dengan Multimeter Sebelum Dipasang"
-date: "2026-12-05T08:00:00.000Z"
+date: "2026-12-05"
 kategori: "Blog"
 fifu_image_url: "/img/cara-menguji-modul-igbt-dengan-multimeter.webp"
 meta_description: "Langkah menguji modul IGBT dengan multimeter sebelum dipasang, dari uji dioda dan VCE pasif sampai menangkap tanda modul rusak yang tidak terlihat."
 img_prompt: "Photorealistic photograph of an Indonesian technician using a digital multimeter in diode test mode on a large IGBT power module placed on a wooden workbench, red and black probes touching module terminals, notebook with handwritten readings beside it, warm workshop light, no text, no logos."
 pendahuluan: "Modul IGBT baru belum tentu sehat dan modul lama sering dianggap rusak sebelum diuji. Pemeriksaan pasif dengan multimeter memberi gambaran awal yang cukup untuk menyaring modul cacat sebelum masuk ke panel. Panduan ini memaparkan urutan pengujian dan batas kemampuan alat yang perlu dipahami."
-draft: true
+draft: false
 ---
 
 Mengganti modul IGBT tanpa menguji lebih dulu adalah kebiasaan yang mahal. Modul lama dilepas karena inverter trip, modul baru dipasang, dan unit kembali mati dengan kode gangguan yang sama. Di banyak kasus, masalah sebenarnya ada di driver gerbang atau jalur busbar, bukan di modulnya.
