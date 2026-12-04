@@ -28,36 +28,66 @@ const categorySlug = (product.category || '')
   .replace(/[^a-z0-9]+/g, '-')
   .replace(/^-+|-+$/g, '');
 
+const siteUrl = 'https://alfa.elektrindo.co.id';
+const productUrl = `${siteUrl}/part/${product.slug}/`;
+
+const metaDescription = `Jual ${product.title} ${product.category} ${product.manufacturer}. Distributor komponen elektronik di Batam, spesifikasi terverifikasi dan stok terupdate. Request quote via WhatsApp.`;
+
+// Catatan: sengaja tanpa `offers`. Harga part bersifat request quote, dan harga "0"
+// dibaca Google sebagai produk gratis (error di Rich Results Test). Product snippet
+// baru relevan setelah ada harga nyata. Lihat PRIORITAS-OPTIMASI-KATALOG.md.
 const schema = JSON.stringify({
   "@context": "https://schema.org",
   "@graph": [
     {
       "@type": "Product",
+      "@id": `${productUrl}#product`,
       "name": product.title,
-      "description": `${product.title} ${product.category} by ${product.manufacturer}. Supplier Komponen Elektronik Batam.`,
-      "image": absoluteImageUrl,
-      "brand": { "@type": "Brand", "name": product.manufacturer },
-      "offers": {
-        "@type": "Offer",
-        "url": Astro.url,
-        "availability": "https://schema.org/InStock",
-        "price": "0",
-        "priceCurrency": "IDR"
+      "sku": product.title,
+      "mpn": product.title,
+      "url": productUrl,
+      "description": metaDescription,
+      "image": [absoluteImageUrl],
+      ...(product.category ? { "category": product.category } : {}),
+      "itemCondition": "https://schema.org/NewCondition",
+      ...(product.manufacturer
+        ? {
+            "brand": { "@type": "Brand", "name": product.manufacturer },
+            "manufacturer": { "@type": "Organization", "name": product.manufacturer }
+          }
+        : {}),
+      "offeredBy": {
+        "@type": "Organization",
+        "@id": `${siteUrl}/#organization`,
+        "name": "CV. Alfa Elektrindo",
+        "url": `${siteUrl}/`,
+        "telephone": "+628126826672"
+      },
+      "potentialAction": {
+        "@type": "QuoteAction",
+        "name": "Request Quote",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": `https://wa.me/628126826672?text=${encodeURIComponent(`Halo, saya ingin minta penawaran ${product.title} ${product.manufacturer}`)}`,
+          "inLanguage": "id",
+          "actionPlatform": [
+            "http://schema.org/DesktopWebPlatform",
+            "http://schema.org/MobileWebPlatform"
+          ]
+        }
       }
     },
     {
       "@type": "BreadcrumbList",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://alfa.elektrindo.co.id/" },
-        { "@type": "ListItem", "position": 2, "name": "Products", "item": "https://alfa.elektrindo.co.id/products/" },
-        ...(categorySlug ? [{ "@type": "ListItem", "position": 3, "name": product.category, "item": `https://alfa.elektrindo.co.id/ca/${categorySlug}/` }] : []),
-        { "@type": "ListItem", "position": categorySlug ? 4 : 3, "name": product.title, "item": `https://alfa.elektrindo.co.id/part/${product.slug}/` }
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": `${siteUrl}/` },
+        { "@type": "ListItem", "position": 2, "name": "Products", "item": `${siteUrl}/products/` },
+        ...(categorySlug ? [{ "@type": "ListItem", "position": 3, "name": product.category, "item": `${siteUrl}/ca/${categorySlug}/` }] : []),
+        { "@type": "ListItem", "position": categorySlug ? 4 : 3, "name": product.title, "item": productUrl }
       ]
     }
   ]
 });
-
-const metaDescription = `Jual ${product.title} ${product.category} ${product.manufacturer}. Distributor komponen elektronik di Batam, spesifikasi terverifikasi dan stok terupdate. Request quote via WhatsApp.`;
 ---
 
 <Layout title={`Jual ${product.title} ${product.category} ${product.manufacturer} | Alfa Elektrindo`} description={metaDescription} schema={schema}>
