@@ -2,13 +2,13 @@
 title: "Ganti Modul MiniSKiiP"
 slug: "mengganti-modul-skiip-miniskiip-sambungan-pegas"
 long_title: "Mengganti Modul MiniSKiiP dengan Sambungan Spring Contact"
-date: "2026-12-06T08:00:00.000Z"
+date: "2026-12-06"
 kategori: "Blog"
 fifu_image_url: "/img/mengganti-modul-skiip-miniskiip-sambungan-pegas.webp"
 meta_description: "Cara mengganti modul MiniSKiiP dengan sambungan spring contact, dari memilih housing yang tepat sampai memeriksa PCB dan tekanan pegas sebelum dipasang."
 img_prompt: "Photorealistic close-up of an Indonesian electronics technician placing a Semikron MiniSKiiP IGBT module with spring contacts onto a green inverter circuit board, small springs visible under the module housing, precision screwdriver and thermal paste nearby, clean industrial workbench, no text, no logos."
 pendahuluan: "Modul MiniSKiiP memakai sambungan pegas, bukan terminal sekrup, sehingga penggantiannya menuntut perhatian pada footprint dan tekanan kontak. Salah memilih housing membuat modul tidak duduk rata di PCB. Panduan ini membahas cara membaca kode, memilih varian, dan memasang modul tanpa merusak pad."
-draft: true
+draft: false
 ---
 
 MiniSKiiP adalah modul IGBT sixpack yang dipasang langsung di atas PCB dengan sambungan pegas. Tidak ada busbar sekrup di sisi daya, karena kontak listrik dibentuk oleh pegas yang menekan pad tembaga di papan. Desain ini menghemat ruang dan mempercepat perakitan, tetapi membuat penggantian di lapangan lebih sensitif terhadap dimensi.
