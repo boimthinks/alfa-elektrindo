@@ -2,13 +2,13 @@
 title: "Kelas Tegangan Modul IGBT"
 slug: "memilih-kelas-tegangan-modul-igbt-bus-dc"
 long_title: "Memilih Kelas Tegangan Modul IGBT untuk Bus DC Inverter"
-date: "2026-12-07T08:00:00.000Z"
+date: "2026-12-07"
 kategori: "Blog"
 fifu_image_url: "/img/memilih-kelas-tegangan-modul-igbt-bus-dc.webp"
 meta_description: "Panduan memilih kelas tegangan modul IGBT 600 V, 1200 V, dan 1700 V berdasarkan tegangan bus DC inverter, margin lonjakan switching, dan pemakaian motor."
 img_prompt: "Photorealistic industrial photograph of an open three-phase inverter cabinet showing a large IGBT module on a heatsink, DC bus capacitors and busbars visible, an Indonesian engineer holding a clamp meter in the background, cool panel lighting, no text, no logos."
 pendahuluan: "Salah memilih kelas tegangan modul IGBT membuat penggantian terlihat berhasil di awal lalu gagal beberapa minggu kemudian. Kelas tegangan ditentukan oleh tegangan bus DC, bukan hanya tegangan motor yang tertulis di nameplate. Panduan ini memaparkan cara menghitungnya dengan margin yang wajar."
-draft: true
+draft: false
 ---
 
 Modul IGBT 600 V dan 1200 V kadang tampak serupa dari sisi arus dan ukuran. Yang membedakan adalah batas tegangan kolektor-emitor yang sanggup ditahan saat saklar mati. Pada inverter 3 fasa 400 V AC, memakai modul kelas 600 V bukan penghematan, melainkan kegagalan yang tinggal menunggu waktu.
