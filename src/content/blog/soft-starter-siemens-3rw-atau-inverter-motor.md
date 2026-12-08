@@ -2,13 +2,13 @@
 title: "Soft Starter atau Inverter"
 slug: "soft-starter-siemens-3rw-atau-inverter-motor"
 long_title: "Soft Starter Siemens 3RW atau Inverter untuk Motor Pompa"
-date: "2026-12-08T08:00:00.000Z"
+date: "2026-12-08"
 kategori: "Blog"
 fifu_image_url: "/img/soft-starter-siemens-3rw-atau-inverter-motor.webp"
 meta_description: "Perbandingan soft starter Siemens 3RW dan inverter untuk motor pompa, mulai dari arus start, kontrol putaran, harmonisa, sampai biaya pemasangan panel."
 img_prompt: "Photorealistic industrial panel photograph showing a Siemens SIRIUS soft starter mounted on a DIN rail beside a variable frequency drive, cables neatly routed, Indonesian technician checking wiring with a screwdriver, clean panel interior, no text, no logos."
 pendahuluan: "Pompa dan kipas berkapasitas besar sering membuat panel listrik trip saat start, dan pilihan pertama biasanya jatuh ke soft starter atau inverter. Keduanya bisa menurunkan arus start, tetapi cara kerjanya berbeda. Memilih yang salah membuat biaya membengkak atau mesin tetap bermasalah."
-draft: true
+draft: false
 ---
 
 Motor induksi yang dihidupkan langsung dari jala-jala menarik arus beberapa kali arus nominal. Pada pompa besar, lonjakan ini cukup untuk menurunkan tegangan panel dan mengganggu peralatan lain. Soft starter dan inverter sama-sama menawarkan jalan keluar, tetapi keduanya menyelesaikan masalah yang berbeda.
