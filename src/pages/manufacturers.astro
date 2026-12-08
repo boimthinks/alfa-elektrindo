@@ -2,8 +2,19 @@
 import Layout from '../layouts/Layout.astro';
 import PageHeader from '../components/PageHeader.astro';
 import { getAllData } from '../lib/data';
+import { getBrandLogo, brandInitials } from '../lib/brand-logos';
 
-const { manufacturer } = await getAllData();
+const { part, manufacturer } = await getAllData();
+
+const brands = manufacturer
+  .map(m => ({
+    ...m,
+    logo: getBrandLogo(m.name),
+    total: part.filter(p => p.manufacturer === m.name).length,
+  }))
+  .sort((a, b) => a.name.localeCompare(b.name));
+
+const totalWithLogo = brands.filter(b => b.logo).length;
 
 const schema = JSON.stringify({
   "@context": "https://schema.org",
@@ -23,16 +34,41 @@ const schema = JSON.stringify({
     description="Kemitraan strategis dengan produsen komponen elektronik terkemuka dunia untuk menjamin keaslian dan performa spare part industri Anda."
   >
     <div slot="meta" class="flex flex-wrap gap-x-8 gap-y-3 border-t border-white/10 pt-6 mt-8 font-mono text-[11px] uppercase tracking-widest text-gray-400">
-      <span>Total: <span class="text-white font-bold">{manufacturer.length}</span></span>
+      <span>Total: <span class="text-white font-bold">{brands.length}</span></span>
+      <span>Logo: <span class="text-white font-bold">{totalWithLogo}</span></span>
     </div>
   </PageHeader>
 
   <section class="py-16 bg-paper">
     <div class="container mx-auto px-4">
-      <div class="flex flex-wrap gap-3">
-        {manufacturer.map(m => (
-          <a href={`/ma/${m.slug}/`} class="font-mono text-xs font-bold uppercase tracking-widest text-gray-700 bg-white border border-divider rounded px-5 py-3 hover:border-primary hover:text-primary transition-all shadow-hard">
-            {m.name}
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4 md:gap-5">
+        {brands.map(brand => (
+          <a
+            href={`/ma/${brand.slug}/`}
+            class="group bg-white border border-divider rounded p-5 flex flex-col shadow-hard hover:border-primary hover:-translate-y-1 transition-all duration-300"
+            title={`${brand.name} - ${brand.total} produk`}
+          >
+            <div class="h-20 flex items-center justify-center mb-4">
+              {brand.logo ? (
+                <img
+                  src={brand.logo}
+                  alt={`Logo ${brand.name}`}
+                  loading="lazy"
+                  decoding="async"
+                  class="max-h-20 w-auto max-w-full object-contain grayscale opacity-75 group-hover:grayscale-0 group-hover:opacity-100 transition-all duration-300"
+                />
+              ) : (
+                <span class="w-14 h-14 flex items-center justify-center border border-divider rounded font-mono text-sm font-bold text-gray-400 group-hover:text-primary group-hover:border-primary transition-colors">
+                  {brandInitials(brand.name)}
+                </span>
+              )}
+            </div>
+            <span class="font-mono text-[11px] font-bold uppercase tracking-widest text-navy text-center leading-snug group-hover:text-primary transition-colors">
+              {brand.name}
+            </span>
+            <span class="mt-2 text-[10px] font-mono uppercase tracking-widest text-gray-400 text-center">
+              {brand.total} Produk
+            </span>
           </a>
         ))}
       </div>
