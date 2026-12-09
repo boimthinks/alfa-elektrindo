@@ -2,13 +2,13 @@
 title: "Kapasitor Bank PFC Epcos"
 slug: "kapasitor-bank-pfc-epcos-dan-reaktor-detuned"
 long_title: "Kapasitor Bank PFC Epcos dan Reaktor Detuned untuk Pabrik"
-date: "2026-12-09T08:00:00.000Z"
+date: "2026-12-09"
 kategori: "Blog"
 fifu_image_url: "/img/kapasitor-bank-pfc-epcos-dan-reaktor-detuned.webp"
 meta_description: "Panduan kapasitor bank PFC Epcos dan reaktor detuned untuk panel faktor daya pabrik, dari overpressure disconnector sampai penentuan kvar dan step."
 img_prompt: "Photorealistic photograph inside an industrial power factor correction panel showing three cylindrical Epcos capacitor cans with stud terminals mounted on a metal frame, detuned reactor coils below, contactors and thermal relay visible, Indonesian electrician inspecting with a thermal camera, no text, no logos."
 pendahuluan: "Kapasitor bank yang meledak di panel faktor daya pabrik sering berawal dari pemilihan yang terlalu cepat. Kapasitas kvar harus dihitung dari profil beban, bukan dari tagihan listrik bulan terakhir. Panduan ini membahas kapasitor Epcos dan peran reaktor detuned dalam menjaga bank tetap hidup."
-draft: true
+draft: false
 ---
 
 Panel faktor daya yang dipasang tanpa perhitungan sering berakhir dengan kontaktor yang berbunyi terus, kapasitor yang menggelembung, dan sekring yang putus berulang. Gejala ini bukan tanda komponen murah, melainkan tanda kapasitansi yang tidak cocok dengan profil beban dan harmonisa di jaringan.

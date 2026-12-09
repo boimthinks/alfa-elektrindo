@@ -2,13 +2,13 @@
 title: "Torsi dan Pasta Thermal IGBT"
 slug: "torsi-baut-dan-pasta-thermal-modul-igbt"
 long_title: "Torsi Baut dan Pasta Thermal Modul IGBT yang Tepat"
-date: "2026-12-10T08:00:00.000Z"
+date: "2026-12-09"
 kategori: "Blog"
 fifu_image_url: "/img/torsi-baut-dan-pasta-thermal-modul-igbt.webp"
 meta_description: "Panduan torsi baut dan pasta thermal modul IGBT, dari urutan pengencangan, ketebalan pasta, sampai kesalahan yang membuat baseplate melengkung."
 img_prompt: "Photorealistic photograph of an Indonesian maintenance technician in a gray work shirt applying a thin layer of thermal paste to the baseplate of a large IGBT power module on a clean workbench, calibrated torque wrench and datasheet beside the module, aluminum heatsink in the background, warm workshop lighting, no text, no logos."
 pendahuluan: "Modul IGBT yang mahal bisa rusak dalam hitungan jam kalau pemasangannya tidak rapi. Torsi baut yang tidak merata dan pasta thermal yang terlalu tebal membuat panas menumpuk di satu titik. Panduan ini membahas urutan pengencangan dan takaran pasta yang dipakai teknisi panel."
-draft: true
+draft: false
 ---
 
 ## Mengapa Torsi Baut Menentukan Umur Modul
