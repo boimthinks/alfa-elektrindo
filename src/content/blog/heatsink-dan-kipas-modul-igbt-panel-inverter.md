@@ -2,13 +2,13 @@
 title: "Heatsink dan Kipas IGBT"
 slug: "heatsink-dan-kipas-modul-igbt-panel-inverter"
 long_title: "Memilih Heatsink dan Kipas Modul IGBT Panel Inverter"
-date: "2026-12-11T08:00:00.000Z"
+date: "2026-12-11"
 kategori: "Blog"
 fifu_image_url: "/img/heatsink-dan-kipas-modul-igbt-panel-inverter.webp"
 meta_description: "Panduan memilih heatsink dan kipas untuk modul IGBT panel inverter, dari thermal resistance dan aliran udara sampai tanda sirip yang sudah mampet."
 img_prompt: "Photorealistic photograph of an Indonesian technician in a dark blue polo shirt cleaning dust from aluminum heatsink fins inside an industrial inverter cabinet with a soft brush and compressed air nozzle, two cooling fans and IGBT modules visible on the heatsink, overhead workshop light, no text, no logos."
 pendahuluan: "Modul IGBT yang benar tidak otomatis dingin kalau heatsink dan kipasnya tidak dirancang dengan baik. Aliran udara yang tertahan debu atau kipas yang berputar lemah membuat suhu naik tanpa alarm. Panduan ini membahas cara menilai heatsink dan kipas dari sisi praktik panel."
-draft: true
+draft: false
 ---
 
 ## Peran Heatsink dalam Siklus Hidup Modul
