@@ -2,13 +2,13 @@
 title: "Resistor Gerbang Modul IGBT"
 slug: "cara-memilih-resistor-gerbang-modul-igbt"
 long_title: "Cara Memilih Resistor Gerbang Modul IGBT pada Inverter"
-date: "2026-12-12T08:00:00.000Z"
+date: "2026-12-12"
 kategori: "Blog"
 fifu_image_url: "/img/cara-memilih-resistor-gerbang-modul-igbt.webp"
 meta_description: "Panduan memilih resistor gerbang modul IGBT di papan driver inverter, pengaruhnya pada rugi switching, lonjakan tegangan, dan kesalahan penggantian."
 img_prompt: "Photorealistic close-up photograph of an Indonesian electronics technician holding an inverter gate driver PCB with SMD gate resistors and optocouplers next to an IGBT power module on an anti-static mat, soldering station and schematic printout in the background, warm workshop lighting, no text, no logos."
 pendahuluan: "Resistor gerbang sering dianggap komponen kecil yang bisa diganti asal nilai hambatannya mirip. Padahal nilai resistor gerbang menentukan kecepatan switching, rugi daya, dan lonjakan tegangan saat modul IGBT bekerja. Panduan ini membahas cara membacanya sebelum mengganti modul."
-draft: true
+draft: false
 ---
 
 ## Fungsi Resistor Gerbang pada Modul IGBT
