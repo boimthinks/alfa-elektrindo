@@ -2,13 +2,13 @@
 title: "Derating dan Paralel Modul IGBT"
 slug: "derating-dan-paralel-modul-igbt"
 long_title: "Derating Modul IGBT dan Risiko Memparalel Dua Modul"
-date: "2026-12-13T08:00:00.000Z"
+date: "2026-12-14"
 kategori: "Blog"
 fifu_image_url: "/img/derating-dan-paralel-modul-igbt.webp"
 meta_description: "Panduan derating modul IGBT berdasarkan suhu case dan frekuensi switching, plus alasan memparalel modul tidak selalu menambah kemampuan arus."
 img_prompt: "Photorealistic photograph of an Indonesian electrical engineer in a white shirt reviewing an IGBT derating curve on a laptop beside an open inverter panel with two power modules on a heatsink, thermal camera and clipboard on the table, industrial workshop background, no text, no logos."
 pendahuluan: "Dua modul 300 A yang diparalel tidak otomatis menjadi 600 A. Arus nominal di datasheet juga tidak berlaku penuh pada suhu panel yang panas. Panduan ini membahas cara membaca kurva derating dan mengapa memparalel modul IGBT perlu perhitungan yang lebih hati-hati."
-draft: true
+draft: false
 ---
 
 ## Kapan Arus Nominal Modul Bisa Dipakai Penuh
