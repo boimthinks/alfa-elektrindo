@@ -2,13 +2,13 @@
 title: "Memilih PLC Lini Produksi"
 slug: "memilih-plc-untuk-lini-produksi-pabrik"
 long_title: "Panduan Memilih PLC untuk Lini Produksi Pabrik di Batam"
-date: "2026-12-14T08:00:00.000Z"
+date: "2026-12-16"
 kategori: "Blog"
 fifu_image_url: "/img/memilih-plc-untuk-lini-produksi-pabrik.webp"
 meta_description: "Panduan memilih PLC untuk lini produksi, dari hitungan titik I/O, tipe output relay dan transistor, scan time, sampai ketersediaan modul ekspansi."
 img_prompt: "Photorealistic wide 16:9 industrial photograph of an Indonesian automation engineer in a light blue shirt wiring a compact PLC on a DIN rail inside an open control panel, terminal blocks and Ethernet cable visible, laptop with ladder diagram on a workbench beside the panel, clean factory floor in the background, natural daylight, no text, no logos."
 pendahuluan: "Membeli PLC dari daftar fitur sering berakhir dengan unit yang terlalu kecil atau justru terlalu mahal. Kebutuhan sebenarnya bisa dibaca dari jumlah I/O, jenis beban, dan cara mesin bekerja. Panduan ini membahas urutan pemeriksaan yang dipakai saat menyiapkan panel lini produksi."
-draft: true
+draft: false
 ---
 
 ## Hitung Titik I/O Sebelum Melihat Merek
