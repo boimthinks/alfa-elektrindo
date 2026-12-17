@@ -20,7 +20,6 @@ export async function getAllData() {
   const partsCollection = await getCollection('parts');
   const blogsCollection = await getCollection('blogs');
   const areasCollection = await getCollection('areas');
-  const jialCollection = await getCollection('jual');
 
   const part = partsCollection.map(entry => ({
     ...entry.data,
@@ -40,12 +39,6 @@ export async function getAllData() {
     slug: entry.data.slug || entry.id,
   }));
 
-  const jual = jialCollection.map(entry => ({
-    ...entry.data,
-    slug: entry.data.slug || entry.id,
-    long_title: entry.data.long_title || entry.data.title,
-  }));
-
   const categories = [...new Set(part.map(p => p.category))].filter(Boolean).map(cat => ({
     name: cat,
     slug: slugify(cat)
@@ -60,7 +53,6 @@ export async function getAllData() {
     part,
     blog,
     area,
-    jual,
     category: categories.filter(c => c.slug),
     manufacturer: manufacturers.filter(m => m.slug),
   };

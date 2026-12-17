@@ -9,6 +9,7 @@ const parts = defineCollection({
     category: z.coerce.string().optional(),
     manufacturer: z.coerce.string().optional(),
     fifu_image_url: z.coerce.string().optional(),
+    price: z.coerce.string().optional(),
     pendahuluan: z.coerce.string().optional(),
     spesifikasi: z.coerce.string().optional(),
     penjelasan_spesifikasi: z.coerce.string().optional(),
@@ -47,15 +48,4 @@ const areas = defineCollection({
   }),
 });
 
-const jual = defineCollection({
-  loader: glob({ pattern: "**/*.md", base: "./src/content/jual" }),
-  schema: z.object({
-    title: z.string(),
-    slug: z.string(),
-    description: z.string().optional(),
-    content: z.string().optional(),
-    image: z.string().optional(),
-  }),
-});
-
-export const collections = { parts, blogs, areas, jual };
+export const collections = { parts, blogs, areas };

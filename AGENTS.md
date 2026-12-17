@@ -15,7 +15,6 @@
 - **Data produk (part)**: `src/content/parts/*.md` → diakses via collection `parts`.
 - **Data blog**: `src/content/blog/*.md` → collection `blogs`.
 - **Data area**: `src/content/areas/*.md` → collection `areas`.
-- **Data jual**: `src/content/jual/*.md` → collection `jual`.
 - **Kategori & Manufacturer**: Diturunkan otomatis dari `part` di `src/lib/data.ts` (`getAllData()`). Halaman `/products` (kategori), `/manufacturers` (brand), `/ca/[slug]` (arsip kategori), `/ma/[slug]` (arsip produsen).
 - **Struktur permalink**: Wajib dipertahankan supaya Google tidak kehilangan peringkat (lihat tabel di bawah). Jangan mengubah path file `.astro` maupun slug di frontmatter.
 - **Update data**: Ubah-edit file MD di `src/content/` lalu `npm run build`. Untuk migrasi massal dari Google Sheets, gunakan `node src/lib/export-to-md.js` (ambil data dari Google Apps Script lama, default di dalam file tersebut).
@@ -44,7 +43,7 @@ Saat pengguna meminta saran judul artikel blog, WAJIB mengikuti alur ini sebelum
   - Rules: first-mention per artikel, case-insensitive, word-boundary, skip heading/link/code/inlineCode, dan skip-list kata generik (sensor, switch, diode, dll. — lihat `skipList` di script).
   - Wiring: `markdown.processor = unified({ remarkPlugins: [...] })` di `astro.config.mjs` (Astro 7 menerapkan ini global ke semua Markdown collection).
   - Konten yang dirender via `set:html` (frontmatter HTML parts/blog) **tidak** ikut diproses autolink.
-- **Migrasi GS → MD**: `src/lib/export-to-md.js` — export semua tab Google Apps Script (`part`, `blog`, `area`, `jual`) menjadi file MD.
+- **Migrasi GS → MD**: `src/lib/export-to-md.js` — export semua tab Google Apps Script (`part`, `blog`, `area`) menjadi file MD.
 - Rendering konten dinamis (tabel HTML dari sumber data lama) memakai direktif **`set:html`** — jangan rebuild HTML di Astro.
 - Font global: Plus Jakarta Sans (via Google Fonts). Ikon: Material Icons Round (`material-icons-round`).
 - Styling tabel konten: disesuaikan via `.prose table/th/td` di `src/pages/part/[slug].astro` dan `src/pages/blog/[slug].astro`.
@@ -65,10 +64,9 @@ Tidak ada lint terpisah. Format mengikuti konvensi saja.
 ```
 src/
 ├── content/
-│   ├── parts/*.md          # 548 produk (collection "parts")
-│   ├── blog/*.md           # 59 artikel (collection "blogs")
-│   ├── areas/*.md          # 49 area layanan (collection "areas")
-│   └── jual/*.md           # 5 penawaran jual (collection "jual")
+│   ├── parts/*.md          # 616 produk (collection "parts")
+│   ├── blog/*.md           # 103 artikel, termasuk 4 draft (collection "blogs")
+│   └── areas/*.md          # 49 area layanan (collection "areas")
 ├── content.config.ts       # Zod schema semua collection
 ├── lib/
 │   ├── data.ts             # getAllData(): baca collection + kategori/manufacturer + shuffle()
@@ -91,8 +89,6 @@ src/
 │   ├── manufacturers.astro # Listing brand
 │   ├── part/[slug].astro   # Detail produk + related parts
 │   ├── area/[slug].astro   # Detail area
-│   ├── jual/[slug].astro   # Detail jual
-│   ├── jual-komponen.astro # Listing jual
 │   ├── ca/[slug].astro     # Arsip kategori (filter part)
 │   ├── ma/[slug].astro     # Arsip produsen (filter part)
 │   └── sitemap.xml.js      # Auto-generate sitemap
@@ -111,7 +107,6 @@ src/
 | Categories | `/products/` | `src/pages/products.astro` | turunan dari parts |
 | Single Product | `/part/[slug]/` | `src/pages/part/[slug].astro` | collection parts |
 | Single Area | `/area/[slug]/` | `src/pages/area/[slug].astro` | collection areas |
-| Single Jual | `/jual/[slug]/` | `src/pages/jual/[slug].astro` | collection jual |
 | Arsip Kategori | `/ca/[slug]/` | `src/pages/ca/[slug].astro` | filter parts |
 | Arsip Produsen | `/ma/[slug]/` | `src/pages/ma/[slug].astro` | filter parts |
 
@@ -127,6 +122,7 @@ slug: "slug-url"
 category: "Kategori"
 manufacturer: "Produsen"
 fifu_image_url: "https://...gambar"
+price: "1250000"   # opsional, harga riil dalam IDR. Bila kosong, offers.price tidak dirender.
 pendahuluan: |-
   <p>tulisan pembuka</p>
 spesifikasi: |-
@@ -145,8 +141,6 @@ published: true
 
 **Areas** (`src/content/areas/*.md`): `title`, `slug` (nama area/kota), `date`, `kategori`, dan field konten kosong (belum diisi di sumber lama).
 
-**Jual** (`src/content/jual/*.md`): `title`, `slug`, `long_title`, `date`, `kategori`, `fifu_image_url`, `pendahuluan`, `content` (HTML), `kesimpulan`.
-
 Semua nilai string dalam frontmatter menggunakan block scalar `|-` (aman untuk HTML/kutip/baris baru).
 
 ## Navbar Global (di `layouts/Layout.astro`)
@@ -157,10 +151,9 @@ Menu mobile: sidebar slide-in (tombol hamburger) dengan item yang sama.
 ## JSON-LD Schema per halaman
 
 - **Homepage** (`index.astro`): `@graph` berisi `WebSite` + `LocalBusiness` (Batam). Lokasi: Jln. Jend Sudirman Komp. Ruko Mega Legenda 2 Blok B2 No.7 Baloi Permai, Batam, Kepulauan Riau 29431, telp +628126826672.
-- **Part Detail** (`part/[slug].astro`): `Product` + brand + `Offer` (price "0" placeholder, InStock).
+- **Part Detail** (`part/[slug].astro`): `@graph` berisi `Organization` (dengan `hasMerchantReturnPolicy`), `WebPage`, `Product` (brand, `additionalProperty` hasil ekstraksi tabel/pola `Label : Nilai`, `offers` berisi `availability`, `seller`, `hasMerchantReturnPolicy`), dan `BreadcrumbList`. `offers.price` hanya dirender bila frontmatter part punya `price` (opsional). Selama harga belum ada, Google menandai "Missing field price" sebagai konsekuensi yang disengaja; jangan pernah mengisi `price: 0` atau harga karangan.
 - **Blog Detail**: `Article` (author "Ressiana", publisher Alfa Elektrindo) + datePublished.
 - **Area Detail**: `LocalBusiness` dengan `areaServed` nama kota.
-- **Jual**: `Article`/`Product`.
 
 ## Konvensi Konten
 
@@ -175,8 +168,23 @@ Menu mobile: sidebar slide-in (tombol hamburger) dengan item yang sama.
 3 kolom:
 - **Customer Service**: Telp 0812-682-6672, WA + mail@elektrindo.co.id, alamat Batam.
 - **Company**: About Us, Contact Us, Privacy Policy, Terms, Cookie Policy.
-- **Resources**: Products, Manufacturers, Latest Products, Blog, Jual Komponen.
+- **Resources**: Products, Manufacturers, Latest Products, Industrial Blog.
 - Copyright: `Copyright ©2026 CV. Alfa Elektrindo. Alfa Elektrindo adalah Penyalur komponen elektronik untuk Industri dan Pabrikasi yang berkantor di Batam, Indonesia.`
+
+## Istilah Pasar dan Taksonomi Kanonik
+
+Taksonomi katalog memakai nama kanonik (mis. `Thyristor Modules`, `Diodes`, `IGBT Modules`, `Bridge Rectifiers`), sedangkan pembeli mencari dengan kosakata pasar (`SCR module`, `diode module`, `IPM`, `rectifier module`). Jembatannya ada di dua tempat:
+
+1. **`src/lib/istilah-pasar.ts`** — peta slug arsip ke `{ deskripsi, alias[]}`. Dipakai `/ca/[slug]` dan `/ma/[slug]` untuk meta description unik (110-160 karakter), blok "Dikenal Juga Sebagai" di badan halaman, dan `alternateName` pada schema `CollectionPage`.
+2. **`public/.htaccess`** — redirect 301 istilah pasar ke kategori kanonik. Daftar saat ini: `scr-modules` → `thyristor-modules`, `rectifiers` / `rectifier-module` / `penyearah-jembatan` → `bridge-rectifiers`, `ipm` / `pim` / `intelligent-power-modules` → `igbt-modules`, `diode-modules` / `diode-modul` → `diodes`.
+
+Aturan:
+
+- **Jangan membuat kategori baru** untuk `Rectifiers`, `SCR Modules`, `Intelligent Power Modules`, atau `Diode Modules`. Kategori baru memecah 300 part semikonduktor daya menjadi arsip tipis dan menciptakan kanibalisasi.
+- Istilah pasar baru **cukup** ditambahkan ke `istilah-pasar.ts` (alias + deskripsi) dan satu baris redirect. Jangan menumpuk sinonim yang tidak dicari pembeli.
+- Setiap slug baru di `istilah-pasar.ts` wajib punya pasangan halaman yang benar-benar ada di `/ca/` atau `/ma/`, kalau tidak blok "Dikenal Juga Sebagai" muncul di halaman yang tidak dibangun.
+- Brand lama yang sudah menyatu ke pemilik baru (`EUPEC`, `Siemens Semiconductor`, `Danfoss`) tidak dibuatkan arsip terpisah. Pencariannya ditangkap artikel relasi merek, bukan `/ma/eupec/`.
+- Brand yang pemiliknya berubah tetapi namanya masih dicari pembeli (`International Rectifier`, `Toshiba`, `Hitachi Power Semiconductor`, `Micro Commercial Components`, `onsemi`, `WeEn`) tetap layak punya arsip `/ma/<slug>/` setelah part-nya masuk katalog.
 
 ## Gotchas
 
@@ -194,7 +202,6 @@ Menu mobile: sidebar slide-in (tombol hamburger) dengan item yang sama.
 1. **Produk baru**: copy file MD di `src/content/parts/`, ubah `title`/`slug`/isi, sesuaikan nama file = slug.
 2. **Artikel blog**: buat `src/content/blog/<slug>.md` mengikuti frontmatter schema, tulis isi artikel sebagai Markdown murni di body file (body dirender via `render()` → `<Content />` di `blog/[slug].astro`).
 3. **Area baru**: buat `src/content/areas/<slug>.md`.
-4. **Jual**: buat `src/content/jual/<slug>.md`.
 5. Build & verifikasi: `npm run build`.
 6. Update `SUMBER-PENGETAHUAN.md` (bagian Insight) sesuai konvensi.
 

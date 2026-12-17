@@ -49,7 +49,15 @@ ErrorDocument 404 /404.html
   # ##########################################################
 
   RewriteRule ^terms-and-conditions/?$ /terms/ [R=301,L]
-  RewriteRule ^jual/?$ /jual-komponen/ [R=301,L]
+
+  # Arsip penawaran lama (jual) dipensiunkan: /jual-komponen/ dan /jual/ -> /blog/
+  RewriteRule ^jual-komponen/?$ /blog/ [R=301,L]
+  RewriteRule ^jual/?$ /blog/ [R=301,L]
+  RewriteRule ^jual/photo-sensor-autonics-solusi-terbaik-untuk-industri/?$ /blog/photo-sensor-autonics-salah-pasang-diffuse-retroreflective/ [R=301,L]
+  RewriteRule ^jual/hengfu-power-supply-solusi-handal-untuk-kebutuhan-daya-elektronik/?$ /blog/power-supply-hengfu-keluaran-26-volt-bukan-24-volt/ [R=301,L]
+  RewriteRule ^jual/jual-balluff-sensor-murah-solusi-terbaik-untuk-kebutuhan-elektronik-industri/?$ /blog/sensor-balluff-namur-dan-micropulse-sering-salah-order/ [R=301,L]
+  RewriteRule ^jual/jual-proximity-sensors-telemecanique-murah/?$ /blog/membaca-kode-sensor-proximity-telemecanique-xs/ [R=301,L]
+  RewriteRule ^jual/jual-igbt-modules-mitsubishi-electric/?$ /blog/igbt-mitsubishi-dy-dan-du-tidak-saling-menggantikan/ [R=301,L]
   RewriteRule ^jual/photo-sensor-autonics/?$ /ca/photoelectric-sensors/ [R=301,L]
 
   # ##########################################################
@@ -66,6 +74,23 @@ ErrorDocument 404 /404.html
   RewriteRule ^ca/sensor-suhu-non-kontak/?$ /ca/temperature-sensors/ [R=301,L]
   RewriteRule ^ca/power-thyristor/?$ /ca/thyristors/ [R=301,L]
   RewriteRule ^ca/incremental-rotary-encoder/?$ /ca/rotary-encoder/ [R=301,L]
+
+  # ##########################################################
+  # ###  D2. PART DUPLIKAT (digabung 2026-12-17)            ###
+  # ##########################################################
+
+  RewriteRule ^part/pm100rsa060-2/?$ /part/pm100rsa060/ [R=301,L]
+  RewriteRule ^part/m50100tb1600-2/?$ /part/m50100tb1600/ [R=301,L]
+  RewriteRule ^part/m50100tb1600-3/?$ /part/m50100tb1600/ [R=301,L]
+  RewriteRule ^part/bsm50gp120-2/?$ /part/bsm50gp120/ [R=301,L]
+  RewriteRule ^part/quint-ps-1ac-24dc-10-2/?$ /part/quint-ps-1ac-24dc-10/ [R=301,L]
+  RewriteRule ^part/3rw3014-1bb04-2/?$ /part/3rw3014-1bb04/ [R=301,L]
+  RewriteRule ^part/xsav11801-2/?$ /part/xsav11801/ [R=301,L]
+  RewriteRule ^part/a06b-6079-h201-2/?$ /part/a06b-6079-h201/ [R=301,L]
+  RewriteRule ^part/st3rw4038-1tb04-2/?$ /part/3rw4038-1tb04/ [R=301,L]
+  RewriteRule ^part/a06b-6290-h208-2/?$ /part/a06b-6290-h208/ [R=301,L]
+  RewriteRule ^part/a2080-lc30-24qbb/?$ /part/allen-bradley-2080-lc30-24qbb/ [R=301,L]
+  RewriteRule ^part/tcd2m20080cmx-2/?$ /part/tcd2m20080cmx/ [R=301,L]
 
   # ##########################################################
   # ###  E. ARTIKEL BLOG LAMA (slug WordPress -> Astro)     ###
@@ -146,12 +171,17 @@ ErrorDocument 404 /404.html
 
   # --- Kategori: Diodes ---
   RewriteRule ^ca/diode-modul/?$ /ca/diodes/ [R=301,L]
+  RewriteRule ^ca/diode-modules/?$ /ca/diodes/ [R=301,L]
   RewriteRule ^ca/diode/?$ /ca/diodes/ [R=301,L]
-  RewriteRule ^ca/rectifiers/?$ /ca/diodes/ [R=301,L]
 
   # --- Kategori: Thyristors / Thyristor Modules ---
   RewriteRule ^ca/scr-modules/?$ /ca/thyristor-modules/ [R=301,L]
   RewriteRule ^ca/scrs/?$ /ca/thyristors/ [R=301,L]
+
+  # --- Kategori: Penyearah Jembatan (istilah pasar 2026-12-17) ---
+  RewriteRule ^ca/rectifiers/?$ /ca/bridge-rectifiers/ [R=301,L]
+  RewriteRule ^ca/rectifier-module/?$ /ca/bridge-rectifiers/ [R=301,L]
+  RewriteRule ^ca/penyearah-jembatan/?$ /ca/bridge-rectifiers/ [R=301,L]
 
   # --- Kategori: Fuses / Fuse Holders ---
   RewriteRule ^ca/fuse/?$ /ca/fuses/ [R=301,L]
@@ -163,8 +193,11 @@ ErrorDocument 404 /404.html
   RewriteRule ^ca/fuse-link-protistor/?$ /ca/fuses/ [R=301,L]
   RewriteRule ^ca/fuse-holder/?$ /ca/fuse-holders/ [R=301,L]
 
-  # --- Kategori: IGBT Modules ---
+  # --- Kategori: IGBT Modules (termasuk istilah IPM) ---
   RewriteRule ^ca/igbt/?$ /ca/igbt-modules/ [R=301,L]
+  RewriteRule ^ca/ipm/?$ /ca/igbt-modules/ [R=301,L]
+  RewriteRule ^ca/intelligent-power-modules/?$ /ca/igbt-modules/ [R=301,L]
+  RewriteRule ^ca/pim/?$ /ca/igbt-modules/ [R=301,L]
   RewriteRule ^ca/transistors-module/?$ /ca/igbt-modules/ [R=301,L]
   RewriteRule ^ca/integrated-circuits/?$ /ca/igbt-modules/ [R=301,L]
 

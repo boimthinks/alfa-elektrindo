@@ -30,15 +30,143 @@ const categorySlug = (product.category || '')
 
 const siteUrl = 'https://alfa.elektrindo.co.id';
 const productUrl = `${siteUrl}/part/${product.slug}/`;
+const organizationId = `${siteUrl}/#organization`;
 
-const metaDescription = `Jual ${product.title} ${product.category} ${product.manufacturer}. Distributor komponen elektronik di Batam, spesifikasi terverifikasi dan stok terupdate. Request quote via WhatsApp.`;
+const defaultMetaDescription = `Jual ${product.title} ${product.category} ${product.manufacturer}. Distributor komponen elektronik di Batam, spesifikasi terverifikasi dan stok terupdate. Request quote via WhatsApp.`;
 
-// Catatan: sengaja tanpa `offers`. Harga part bersifat request quote, dan harga "0"
-// dibaca Google sebagai produk gratis (error di Rich Results Test). Product snippet
-// baru relevan setelah ada harga nyata. Lihat PRIORITAS-OPTIMASI-KATALOG.md.
+// Deskripsi schema sebaiknya unik per halaman. Pakai kalimat pembuka dari
+// `pendahuluan` (teks yang memang tampil di halaman), bukan template yang sama
+// di 628 part. Template hanya jadi fallback bila pendahuluan kosong.
+function plainText(value: string): string {
+  return (value || '')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/&quot;/g, '"')
+    .replace(/&#39;/g, "'")
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+function shorten(value: string, max: number): string {
+  if (value.length <= max) return value;
+  const cut = value.slice(0, max);
+  const lastStop = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('; '));
+  return (lastStop > 120 ? cut.slice(0, lastStop + 1) : cut.trimEnd()) .trim();
+}
+
+const introduksi = plainText(product.pendahuluan);
+const schemaDescription = introduksi
+  ? shorten(introduksi, 320)
+  : defaultMetaDescription;
+
+const metaDescription = shorten(
+  introduksi
+    ? (introduksi.toLowerCase().startsWith(product.title.toLowerCase())
+        ? introduksi
+        : `${product.title} ${product.manufacturer}. ${introduksi}`)
+    : defaultMetaDescription,
+  152
+) || defaultMetaDescription;
+
+// Spesifikasi teknis dipindahkan ke `additionalProperty` agar terbaca mesin
+// (GEO/AI Overview) tanpa menduplikasi tabel HTML. Baris harga sengaja
+// dilewati supaya tidak bertabrakan dengan `offers` yang belum punya `price`.
+function extractSpecifications(html: string, limit = 15) {
+  const properties: { "@type": string; name: string; value: string }[] = [];
+  const push = (name: string, value: string) => {
+    const label = (name || '').replace(/\s*:\s*$/, '').trim();
+    const isi = (value || '').trim();
+    if (!label || !isi || label.length > 80) return;
+    if (/^(harga|price|harga satuan)$/i.test(label)) return;
+    if (properties.some((p) => p.name.toLowerCase() === label.toLowerCase())) return;
+    properties.push({ "@type": "PropertyValue", name: label, value: isi.slice(0, 200) });
+  };
+  const pushLine = (line: string) => {
+    const text = plainText(line);
+    const match = text.match(/^([^:]{2,80}?)\s*:\s*(.+)$/);
+    if (match) push(match[1], match[2]);
+  };
+
+  // Header tabel ("Fitur | Spesifikasi") bukan spesifikasi produk, buang dulu.
+  const body = (html || '').replace(/<thead[\s\S]*?<\/thead>/gi, '');
+
+  for (const row of body.match(/<tr[\s\S]*?<\/tr>/gi) || []) {
+    const cells = row.match(/<t[dh][\s\S]*?<\/t[dh]>/gi) || [];
+    if (cells.length < 2) continue;
+    push(plainText(cells[0]), plainText(cells.slice(1).join(' ')));
+    if (properties.length >= limit) return properties;
+  }
+
+  // Daftar <li> dengan pola "Label: Nilai".
+  for (const item of body.match(/<li[\s\S]*?<\/li>/gi) || []) {
+    pushLine(item);
+    if (properties.length >= limit) return properties;
+  }
+
+  // Sebagian part lama menulis spesifikasi sebagai <p> dengan pola
+  // "Label : Nilai<br />".
+  for (const line of body.split(/<br\s*\/?>/i)) {
+    pushLine(line);
+    if (properties.length >= limit) return properties;
+  }
+  return properties;
+}
+
+const specSource = product.spesifikasi || product.content || '';
+const additionalProperties = extractSpecifications(specSource);
+
+const waQuoteUrl = `https://wa.me/628126826672?text=${encodeURIComponent(`Halo, saya ingin minta penawaran ${product.title} ${product.manufacturer}`)}`;
+
+// Schema halaman part: satu blok @graph berisi Organization (entitas toko,
+// dipakai ulang lewat @id), WebPage, Product (dengan Offer + kebijakan retur),
+// dan BreadcrumbList.
+//
+// Catatan penting soal `offers`: harga part bersifat request quote sehingga
+// `offers.price` tidak diisi. Google menandai kondisi ini sebagai error
+// "Missing field price" pada Product snippet, dan `price: 0` akan dibaca
+// sebagai produk gratis. Konsekuensi ini diterima secara sadar; nilainya ada
+// pada kejelasan entitas (availability, penjual, kebijakan retur, spesifikasi)
+// yang dibaca mesin generatif. Jangan mengisi harga palsu.
 const schema = JSON.stringify({
   "@context": "https://schema.org",
   "@graph": [
+    {
+      "@type": "Organization",
+      "@id": organizationId,
+      "name": "CV. Alfa Elektrindo",
+      "url": `${siteUrl}/`,
+      "telephone": "+628126826672",
+      "email": "mail@elektrindo.co.id",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Jln. Jend Sudirman Komp. Ruko Mega Legenda 2 Blok B2 No.7 Baloi Permai",
+        "addressLocality": "Batam",
+        "addressRegion": "Kepulauan Riau",
+        "postalCode": "29431",
+        "addressCountry": "ID"
+      },
+      "areaServed": { "@type": "Country", "name": "Indonesia" },
+      "hasMerchantReturnPolicy": {
+        "@type": "MerchantReturnPolicy",
+        "applicableCountry": "ID",
+        "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${productUrl}#webpage`,
+      "url": productUrl,
+      "name": `Jual ${product.title} ${product.category} ${product.manufacturer}`,
+      "description": metaDescription,
+      "inLanguage": "id",
+      "isPartOf": { "@type": "WebSite", "@id": `${siteUrl}/#website`, "url": `${siteUrl}/`, "name": "Alfa Elektrindo" },
+      "about": { "@id": `${productUrl}#product` },
+      "breadcrumb": { "@id": `${productUrl}#breadcrumb` },
+      "provider": { "@id": organizationId }
+    },
     {
       "@type": "Product",
       "@id": `${productUrl}#product`,
@@ -46,7 +174,8 @@ const schema = JSON.stringify({
       "sku": product.title,
       "mpn": product.title,
       "url": productUrl,
-      "description": metaDescription,
+      "mainEntityOfPage": { "@id": `${productUrl}#webpage` },
+      "description": schemaDescription,
       "image": [absoluteImageUrl],
       ...(product.category ? { "category": product.category } : {}),
       "itemCondition": "https://schema.org/NewCondition",
@@ -56,19 +185,26 @@ const schema = JSON.stringify({
             "manufacturer": { "@type": "Organization", "name": product.manufacturer }
           }
         : {}),
-      "offeredBy": {
-        "@type": "Organization",
-        "@id": `${siteUrl}/#organization`,
-        "name": "CV. Alfa Elektrindo",
-        "url": `${siteUrl}/`,
-        "telephone": "+628126826672"
+      ...(additionalProperties.length ? { "additionalProperty": additionalProperties } : {}),
+      "offers": {
+        "@type": "Offer",
+        "url": productUrl,
+        "itemCondition": "https://schema.org/NewCondition",
+        "availability": "https://schema.org/InStock",
+        ...(product.price ? { "price": String(product.price), "priceCurrency": "IDR" } : {}),
+        "seller": { "@id": organizationId },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "ID",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+        }
       },
       "potentialAction": {
         "@type": "QuoteAction",
         "name": "Request Quote",
         "target": {
           "@type": "EntryPoint",
-          "urlTemplate": `https://wa.me/628126826672?text=${encodeURIComponent(`Halo, saya ingin minta penawaran ${product.title} ${product.manufacturer}`)}`,
+          "urlTemplate": waQuoteUrl,
           "inLanguage": "id",
           "actionPlatform": [
             "http://schema.org/DesktopWebPlatform",
@@ -79,6 +215,7 @@ const schema = JSON.stringify({
     },
     {
       "@type": "BreadcrumbList",
+      "@id": `${productUrl}#breadcrumb`,
       "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "Home", "item": `${siteUrl}/` },
         { "@type": "ListItem", "position": 2, "name": "Products", "item": `${siteUrl}/products/` },
@@ -152,6 +289,9 @@ const schema = JSON.stringify({
                   Email Inquiry
                 </a>
               </div>
+              <p class="text-gray-400 text-xs mt-5 font-sans leading-relaxed">
+                Pengembalian barang tidak diterima. Barang rusak saat diterima ditangani sebagai klaim penggantian, sampaikan kondisi unit beserta foto ke WhatsApp atau email kami.
+              </p>
             </div>
           </div>
         </div>

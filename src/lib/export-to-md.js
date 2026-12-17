@@ -9,7 +9,6 @@ const COLLECTIONS = {
   part: 'parts',
   blog: 'blog',
   area: 'areas',
-  jual: 'jual',
 };
 
 function slugify(value) {
@@ -28,8 +27,6 @@ function resolveSlug(item, type) {
       return item.slug || slugify(item.long_title) || slugify(item.title);
     case 'area':
       return slugify(item.slug || item.title);
-    case 'jual':
-      return item.slug || slugify(item.long_title) || slugify(item.title);
     default:
       return slugify(item.slug || item.title || item.long_title);
   }

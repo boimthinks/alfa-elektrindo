@@ -8,7 +8,7 @@ category: |-
 manufacturer: |-
   Starpower
 fifu_image_url: |-
-  https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjkaQQgNQwzgnbVzpikxj47GB2fdRbF5pTc38L4BqyaQ_kZcueOmX8aqu4JEFkB6d3HAqOW41CYYfwjHd8EtZa3VAWMxYYyqOBtbzRy0Ea8U00lDUV-EW-x1gUKc71drDkYuRyd5Cpt8DDstwDWful4eydCExFQey7a2Xc66z3YASKvuyeMeeKdQePnRrEI/s320/Screenshot%202024-07-19%203.02.40%20PM.png
+  /img/gd35piy120c5sn.webp
 pendahuluan: |-
   Modul IGBT STARPOWER GD35PIY120C5SN adalah pilihan ideal untuk aplikasi yang memerlukan kontrol daya dan efisiensi tinggi. Dikenal dengan kehandalannya dalam menangani beban berat, modul ini menawarkan performa superior dalam berbagai aplikasi industri. Kelebihan utamanya meliputi kemampuan switching yang sangat baik, efisiensi energi yang tinggi, serta ketahanan terhadap kondisi operasi yang ekstrem. Dengan desain yang kokoh dan teknologi canggih, GD35PIY120C5SN menjamin keandalan yang konsisten dalam pengoperasian, menjadikannya solusi optimal bagi sistem tenaga yang membutuhkan stabilitas dan performa unggul.
 spesifikasi: |-

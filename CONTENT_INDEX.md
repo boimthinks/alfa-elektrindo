@@ -4,31 +4,31 @@ Daftar ini memuat kategori, brand, artikel yang sudah terbit, dan ide artikel ya
 > File ini di-generate otomatis oleh `scripts/gen-content-index.js`. Jangan edit bagian Kategori/Brand/Artikel secara manual; jalankan ulang script setelah ada perubahan katalog atau artikel baru.
 
 ## 1. Kategori Produk (74)
-- IGBT Modules (109 part)
+- IGBT Modules (107 part)
 - Fuses (64 part)
-- Diodes (44 part)
+- Diodes (41 part)
 - Thyristor Modules (37 part)
-- Power Supplies (30 part)
+- Power Supplies (29 part)
 - Thyristors (24 part)
 - Proximity Sensors (22 part)
 - Photoelectric Sensors (21 part)
 - Servo Motor (17 part)
 - Drives (15 part)
-- Bridge Rectifiers (14 part)
+- Bridge Rectifiers (15 part)
 - Transducers (13 part)
 - Sensors (12 part)
-- Soft Starters (11 part)
-- PLC (11 part)
+- PLC (10 part)
 - Capacitors (10 part)
-- Servo Module (9 part)
+- Soft Starters (9 part)
 - Contactors (9 part)
+- Servo Module (8 part)
 - IGBT Transistors (8 part)
-- Distance Sensors (8 part)
 - Circuit Protection (8 part)
 - Terminal Blocks (8 part)
 - Inverter Drive (7 part)
-- Transformers (7 part)
+- Distance Sensors (7 part)
 - Smart Camera (7 part)
+- Transformers (6 part)
 - Switching Power Supplies (6 part)
 - Connectors (6 part)
 - Limit Switches (6 part)
@@ -44,13 +44,13 @@ Daftar ini memuat kategori, brand, artikel yang sudah terbit, dan ide artikel ya
 - Fuse Holders (3 part)
 - Pressure Sensors (3 part)
 - Rotary Encoder (3 part)
-- Servo Amplifier (2 part)
 - PLC Modules (2 part)
 - Controllers (2 part)
 - Speed Sensors (2 part)
 - Temperature Sensors (2 part)
 - Flow Sensors (2 part)
 - Spindle Amplifier Module (1 part)
+- Servo Amplifier (1 part)
 - Main Board (1 part)
 - Printed Circuit Board (1 part)
 - Cooling Fan (1 part)
@@ -80,26 +80,26 @@ Daftar ini memuat kategori, brand, artikel yang sudah terbit, dan ide artikel ya
 - Ambient Light Sensors (1 part)
 
 ## 2. Brand / Manufacturer (74)
-- Infineon (64 part)
+- Infineon (63 part)
 - Semikron (44 part)
 - Eaton Bussmann (37 part)
 - IXYS (37 part)
-- Telemecanique (25 part)
+- Telemecanique (24 part)
 - Omron (23 part)
-- Siemens (22 part)
+- Siemens (20 part)
 - Sick (20 part)
-- Fanuc (18 part)
 - Fuji Electric (17 part)
+- Fanuc (16 part)
 - Mitsubishi Electric (16 part)
 - Eaton Cutler Hammer (14 part)
-- Allen Bradley (13 part)
 - TDK Lambda (13 part)
-- Carlo Gavazzi (12 part)
+- Allen Bradley (12 part)
 - Eaton (12 part)
-- Powerex (11 part)
-- Phoenix Contact (11 part)
+- Carlo Gavazzi (11 part)
 - ABB (10 part)
 - Epcos (10 part)
+- Powerex (10 part)
+- Phoenix Contact (10 part)
 - Littelfuse (10 part)
 - PULS (9 part)
 - Ferraz Shawmut (9 part)
@@ -112,13 +112,13 @@ Daftar ini memuat kategori, brand, artikel yang sudah terbit, dan ide artikel ya
 - Honeywell (7 part)
 - KB Electronics (7 part)
 - LEM (7 part)
-- Crydom (7 part)
 - Autonics (6 part)
 - Veris Industries (6 part)
 - HellermannTyton (6 part)
 - Minarik Drives (6 part)
 - SanRex (5 part)
 - Thyristor (5 part)
+- Crydom (5 part)
 - MTL (5 part)
 - STMicroelectronics (5 part)
 - Mersen (4 part)
@@ -155,10 +155,27 @@ Daftar ini memuat kategori, brand, artikel yang sudah terbit, dan ide artikel ya
 - Coherent (1 part)
 - Schneider Electric (1 part) 
  
-## 3. Indeks Artikel Terbit (82)
+## 3. Indeks Artikel Terbit (99)
 | Judul Artikel | Slug | Tanggal |
 | :--- | :--- | :--- |
+| Kontaktor AC Sering Lengket dan Cara Memilih Pengganti | kontaktor-ac-sering-lengket-dan-cara-memilih-pengganti | 2026-12-17 |
+| Panduan Memilih PLC untuk Lini Produksi Pabrik di Batam | memilih-plc-untuk-lini-produksi-pabrik | 2026-12-16 |
+| Derating Modul IGBT dan Risiko Memparalel Dua Modul | derating-dan-paralel-modul-igbt | 2026-12-14 |
+| Cara Memilih Resistor Gerbang Modul IGBT pada Inverter | cara-memilih-resistor-gerbang-modul-igbt | 2026-12-12 |
+| Memilih Heatsink dan Kipas Modul IGBT Panel Inverter | heatsink-dan-kipas-modul-igbt-panel-inverter | 2026-12-11 |
+| Torsi Baut dan Pasta Thermal Modul IGBT yang Tepat | torsi-baut-dan-pasta-thermal-modul-igbt | 2026-12-09 |
+| Kapasitor Bank PFC Epcos dan Reaktor Detuned untuk Pabrik | kapasitor-bank-pfc-epcos-dan-reaktor-detuned | 2026-12-09 |
+| Soft Starter Siemens 3RW atau Inverter untuk Motor Pompa | soft-starter-siemens-3rw-atau-inverter-motor | 2026-12-08 |
+| Memilih Kelas Tegangan Modul IGBT untuk Bus DC Inverter | memilih-kelas-tegangan-modul-igbt-bus-dc | 2026-12-07 |
+| Mengganti Modul MiniSKiiP dengan Sambungan Spring Contact | mengganti-modul-skiip-miniskiip-sambungan-pegas | 2026-12-06 |
+| Cara Menguji Modul IGBT dengan Multimeter Sebelum Dipasang | cara-menguji-modul-igbt-dengan-multimeter | 2026-12-05 |
+| Modul IPM Mitsubishi CM dan PM untuk Drive Motor Industri | modul-igbt-ipm-mitsubishi-cm-dan-pm | 2026-12-04 |
 | Panduan Mengganti Modul IGBT Semikron Seri SKM dan BSM | panduan-mengganti-modul-igbt-semikron-skm-dan-bsm | 2026-12-02 |
+| IGBT Mitsubishi DY dan DU Tidak Saling Menggantikan | igbt-mitsubishi-dy-dan-du-tidak-saling-menggantikan | 2026-11-25 |
+| Power Supply Hengfu Berkeluaran 26 Volt, Bukan 24 Volt | power-supply-hengfu-keluaran-26-volt-bukan-24-volt | 2026-11-24 |
+| Membaca Kode Sensor Proximity Telemecanique Seri XS | membaca-kode-sensor-proximity-telemecanique-xs | 2026-11-23 |
+| Sensor Balluff NAMUR dan Micropulse yang Sering Salah Order | sensor-balluff-namur-dan-micropulse-sering-salah-order | 2026-11-22 |
+| Sensor Autonics Salah Pasang Diffuse dan Retroreflective | photo-sensor-autonics-salah-pasang-diffuse-retroreflective | 2026-11-21 |
 | Panduan Kode Modul PIM Infineon FP Series untuk Drive Motor | panduan-memilih-modul-pim-infineon-fp-series | 2026-11-20 |
 | Modul IGBT Starpower GD Series sebagai Pengganti Ekonomis | modul-igbt-starpower-gd-series-pengganti-ekonomis | 2026-11-18 |
 | Cara Membaca Kode Thyristor KP dan Memilih Kapsul yang Tepat | cara-membaca-kode-thyristor-kp-dan-memilih-kapsul | 2026-11-17 |

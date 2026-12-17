@@ -499,3 +499,19 @@ Setelah menambah part atau artikel baru:
   - `public/robots.txt`: disallow `/wp-*`, `/feed/`, dan `?nocache=`.
   - Terbit halaman 404 kustom `src/pages/404.astro` (tautan cepat Home/Katalog/Brands + CTA WhatsApp) dan `ErrorDocument 404 /404.html` di `.htaccess`; verifikasi live tetap HTTP 404 asli.
   - Enam part lama belum di-input beserta daftar lengkapnya dikatalogkan di bagian **0E** di atas untuk dikerjakan bertahap.
+
+- **[2026-12-17]**: **Pensiun collection `jual` dan penulisan ulang lima artikel komoditas menjadi artikel blog non-komoditas.**
+  - Lima artikel `src/content/jual/*.md` dihapus beserta seluruh rutenya: `src/content/jual/`, schema `jual` di `src/content.config.ts`, `getCollection('jual')` dan field `jual` di `src/lib/data.ts`, `src/pages/jual/[slug].astro`, `src/pages/jual-komponen.astro`, serta entri `/jual-komponen/` di `src/pages/sitemap.xml.js`. `src/lib/export-to-md.js` juga tidak lagi mengekspor tab `jual`.
+  - Alasan: halaman jual memuat tabel harga rupiah (melanggar larangan klaim harga absolut) dan judul bergaya "Murah / Terbaik", sehingga tidak lolos standar E-E-A-T dan non-komoditas.
+  - Lima artikel blog pengganti (terbit `draft: false` dengan tanggal berurutan 21 s.d. 25 November 2026 sesuai perintah pemilik, `fifu_image_url` menunjuk `/img/<slug>.webp`, `img_prompt` bahasa Inggris satu paragraf dengan subjek "Indonesian technician/engineer"):
+    - `photo-sensor-autonics-salah-pasang-diffuse-retroreflective` (judul 56 karakter, meta 144, 7 H2).
+    - `sensor-balluff-namur-dan-micropulse-sering-salah-order` (59 karakter, meta 143, 7 H2).
+    - `membaca-kode-sensor-proximity-telemecanique-xs` (51 karakter, meta 149, 7 H2).
+    - `power-supply-hengfu-keluaran-26-volt-bukan-24-volt` (54 karakter, meta 142, 6 H2).
+    - `igbt-mitsubishi-dy-dan-du-tidak-saling-menggantikan` (51 karakter, meta 156, 7 H2).
+  - Seluruh artikel memakai part katalog nyata sebagai acuan (BEN5M-MDT, BR100-DDT-P, BRQM400-DDTA, BRQM400-DDTA-C, BRQM100-DDTA-P, BES 516-300-S318-S4-N, M18MI-PSC50B-S04G, BTL5-E17-M1750-P-S32, BTL7-A501-M0300-P-S32, BAM013J BTL-P-1012-4R, XS1N18PA349D, XS4P12AB110, XS618B1MAL2, XS7C1A1PBM8, XS8E1A1PAL01M12, XS9C4A2A1P20, HF150W-SDR-26A, HF150W-SDR-26C, CM100DU-12F, CM100DY-24T, CM300DY-24T, CM400DY-24NF, CM600E3U-12NF, CM1000DX-24T) dan tidak memuat satu pun angka harga.
+  - Redirect 301 di `public/.htaccess`: `^jual-komponen/?$` dan `^jual/?$` ke `/blog/`, ditambah lima `^jual/<slug-lama>/?$` ke `/blog/<slug-baru>/` masing-masing. Baris lama `^jual/?$` ke `/jual-komponen/` dihapus.
+  - Tautan mati dibersihkan: item `Jual Komponen` di mobile menu `src/layouts/Layout.astro` dan `src/components/layout/Footer.astro` (diganti tautan Industrial Blog), baris Jual Komponen di `public/llms.txt` dan `scripts/gen-llms.js` (diganti Industrial Blog), serta dokumentasi `AGENTS.md` (collection jual, rute, schema frontmatter, footbar resources).
+  - Lima prompt gambar dicatat ke `_workflow/inbox-gambar/ANTREAN.md` via `gambar.py prompt --rasio 4:3`.
+  - Verifikasi: `npm run build` sukses **936 halaman** setelah kelima artikel berubah status menjadi terbit, `dist/` tidak lagi memiliki direktori `jual`, `python3 _workflow/cek_tautan.py --id 1` bersih. `CONTENT_INDEX.md` disinkronkan, `SUMBER-PENGETAHUAN.md` bagian 10.1 diperbarui.
+  - Catatan terbuka: kelima gambar `public/img/<slug>.webp` belum ada sehingga `status.py --gambar` melaporkan 5 referensi hilang sampai Fase B menghasilkan gambarnya. Halaman `/blog/` menampilkan `placeholder-blog.png`, sedangkan `terbit.py` tidak lagi relevan untuk artikel ini karena sudah `draft: false`.

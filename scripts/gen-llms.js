@@ -144,7 +144,7 @@ Kontak dan Konsultasi:
 - [Daftar Produsen](${BASE}/manufacturers/): Direktori ${brandCount} merek industri global terkemuka (Semikron, IXYS, Infineon, SanRex, LEM, Eaton Bussmann, Siemens, Mitsubishi, Fuji Electric, Omron, MTL, Thyristor).
 - [Produk Terbaru](${BASE}/latest-products/): Katalog seluruh part number komponen industri yang terdaftar, total ${partCount} part.
 - [Blog Industri](${BASE}/blog/): Artikel teknis seputar semikonduktor daya, proteksi surge, kalibrasi sensor industri, panduan VFD, dan troubleshooting mesin, total ${blogs.length} artikel.
-- [Jual Komponen](${BASE}/jual-komponen/): Informasi penawaran pengadaan suku cadang khusus dan komponen surplus pabrik.
+- [Industrial Blog](${BASE}/blog/): Artikel teknis tentang pemilihan, pemasangan, dan perawatan komponen elektronik industri.
 - [Tentang Kami](${BASE}/about-us/): Profil badan usaha CV. Alfa Elektrindo, data legalitas, perjalanan brand, dan kapabilitas rantai pasok.
 - [Hubungi Kami](${BASE}/contact-us/): Informasi alamat fisik, nomor kontak teknis, email penawaran harga, dan peta lokasi.
 

@@ -8,7 +8,7 @@ category: |-
 manufacturer: |-
   Infineon
 fifu_image_url: |-
-  /placeholder-product.png
+  /img/bsm300gb120dlc.webp
 pendahuluan: |-
   BSM300GB120DLC merupakan salah satu IGBT module terbaik di kelasnya. Produk ini menawarkan kombinasi sempurna antara efisiensi energi, reliabilitas jangka panjang, dan kapasitas arus tinggi hingga 300A dengan tegangan kerja maksimal 1200V. Berkat desain modular dual-IGBT, komponen ini memastikan performa optimal dan dapat menahan stres termal yang tinggi. Dengan demikian, produk ini cocok diaplikasikan pada berbagai skenario industri seperti inverter tenaga surya, pengendali motor listrik, hingga catu daya UPS.
 spesifikasi: |-

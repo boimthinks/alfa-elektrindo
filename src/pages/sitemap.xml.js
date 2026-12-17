@@ -15,7 +15,6 @@ export async function GET() {
     '/privacy-policy/',
     '/terms/',
     '/cookie-policy/',
-    '/jual-komponen/',
     // '/temp/' sengaja dikecualikan: halaman internal untuk pelacakan gambar placeholder
     ...part.map(p => `/part/${p.slug}/`),
     ...blog.map(b => `/blog/${b.slug}/`),

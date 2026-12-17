@@ -4,6 +4,7 @@ import PageHeader from '../../components/PageHeader.astro';
 import ProductCard from '../../components/ProductCard.astro';
 import SeoGenerator from '../../components/SeoGenerator.astro';
 import { getAllData } from '../../lib/data';
+import { istilahArsip } from '../../lib/istilah-pasar';
 
 export async function getStaticPaths() {
   const { manufacturer, part } = await getAllData();
@@ -20,6 +21,7 @@ const { manufacturerName, products } = Astro.props;
 
 const categories = [...new Set(products.map(p => p.category).filter(Boolean))];
 const sampleParts = products.slice(0, 6);
+const istilah = istilahArsip(Astro.params.slug ?? '', 'manufacturer');
 
 const schema = JSON.stringify({
   "@context": "https://schema.org",
@@ -33,20 +35,31 @@ const schema = JSON.stringify({
       ]
     },
     {
-      "@type": "ItemList",
+      "@type": "CollectionPage",
+      "@id": `https://alfa.elektrindo.co.id/ma/${Astro.params.slug}/#collection`,
       "name": `Katalog ${manufacturerName}`,
-      "numberOfItems": products.length,
-      "itemListElement": products.map((p, i) => ({
-        "@type": "ListItem",
-        "position": i + 1,
-        "name": p.title,
-        "url": `https://alfa.elektrindo.co.id/part/${p.slug}/`
-      }))
+      "url": `https://alfa.elektrindo.co.id/ma/${Astro.params.slug}/`,
+      "inLanguage": "id",
+      "isPartOf": { "@id": "https://alfa.elektrindo.co.id/#website" },
+      ...(istilah ? { "alternateName": istilah.alias } : {}),
+      "mainEntity": {
+        "@type": "ItemList",
+        "name": `Katalog ${manufacturerName}`,
+        "numberOfItems": products.length,
+        "itemListElement": products.map((p, i) => ({
+          "@type": "ListItem",
+          "position": i + 1,
+          "name": p.title,
+          "url": `https://alfa.elektrindo.co.id/part/${p.slug}/`
+        }))
+      }
     }
   ]
 });
 
-const metaDescription = `Distributor komponen elektronik ${manufacturerName} di Batam. Sedia spare part industri, stok terupdate, dan harga kompetitif. Request quote via WhatsApp.`;
+const metaDescription = istilah
+  ? istilah.deskripsi
+  : `Distributor komponen elektronik ${manufacturerName} di Batam. Sedia spare part industri, stok terupdate, dan harga kompetitif. Request quote via WhatsApp.`;
 ---
 
 <Layout title={`Jual Produk ${manufacturerName} di Indonesia | Alfa Elektrindo`} description={metaDescription} schema={schema}>
@@ -70,6 +83,18 @@ const metaDescription = `Distributor komponen elektronik ${manufacturerName} di 
   <section class="py-16 bg-paper">
     <div class="container mx-auto px-4 max-w-4xl">
       <SeoGenerator title={manufacturerName} items={products} type="manufacturer" />
+      {istilah && (
+        <div class="mt-8 border-t border-divider pt-6">
+          <h3 class="eyebrow text-navy mb-3">Dikenal Juga Sebagai</h3>
+          <p class="text-sm text-gray-600 leading-relaxed">
+            Pembeli dan teknisi sering menyebut brand ini dengan istilah lain:
+            {istilah.alias.join(', ')}. Jika Anda mencari salah satu nama
+            tersebut, kemungkinan besar part yang Anda butuhkan ada di daftar di
+            bawah. Sebutkan tipe atau kode yang terbaca di label modul supaya
+            kami bisa mencocokkan langsung dengan stok.
+          </p>
+        </div>
+      )}
     </div>
   </section>
 
