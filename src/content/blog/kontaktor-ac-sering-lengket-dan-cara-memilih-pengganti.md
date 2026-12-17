@@ -2,13 +2,13 @@
 title: "Kontaktor AC Sering Lengket"
 slug: "kontaktor-ac-sering-lengket-dan-cara-memilih-pengganti"
 long_title: "Kontaktor AC Sering Lengket dan Cara Memilih Pengganti"
-date: "2026-12-15T08:00:00.000Z"
+date: "2026-12-17"
 kategori: "Blog"
 fifu_image_url: "/img/kontaktor-ac-sering-lengket-dan-cara-memilih-pengganti.webp"
 meta_description: "Kontaktor AC yang lengket bukan selalu soal umur. Pahami kondisi koil, kontak utama, kategori AC-3, dan cara memilih pengganti yang cocok."
 img_prompt: "Photorealistic wide 16:9 industrial photograph of an Indonesian maintenance technician inspecting an open magnetic contactor with a screwdriver, arc chute and silver contacts visible, multimeter probes on the coil terminals, control panel with cable ducts blurred in the background, warm workshop light, no text, no logos."
 pendahuluan: "Kontaktor yang menempel membuat motor terus berputar walau tombol stop sudah ditekan. Penyebabnya bisa dari kontak utama, koil, atau cara pemilihan yang tidak sesuai beban. Pemeriksaan yang urut lebih cepat daripada langsung mengganti unit."
-draft: true
+draft: false
 ---
 
 ## Mengapa Kontak Utama Bisa Menempel
