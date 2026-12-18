@@ -58,7 +58,7 @@ spesifikasi: |-
   </tr>
   <tr>
   <td>Garansi</td>
-  <td>Garansi 1 Tahun dari Worldway</td>
+  <td>Konfirmasi lewat penawaran resmi</td>
   </tr>
   <tr>
   <td>Penerimaan dan Pembatalan Pesanan</td>
@@ -81,7 +81,7 @@ penjelasan_spesifikasi: |-
   <li><strong>RoHS</strong>: CM150MXUD-24T1 memenuhi standar RoHS, yang berarti produk ini tidak mengandung timbal dan mematuhi regulasi lingkungan yang ketat. Ini adalah bukti komitmen Mitsubishi Electric terhadap keberlanjutan.</li>
   <li><strong>Ketersediaan Stok</strong>: Produk ini tersedia dalam jumlah yang memadai, sehingga Anda dapat memenuhi kebutuhan Anda tanpa masalah.</li>
   <li><strong>Sumber Stok</strong>: Dapatkan produk ini dari sumber stok berlebih pabrik atau distributor resmi. Ini memberikan keamanan tambahan dalam hal keaslian dan kualitas.</li>
-  <li><strong>Garansi</strong>: Dengan garansi 1 tahun dari Worldway, Anda dapat yakin bahwa Anda mendapatkan produk yang andal dan berkualitas tinggi.</li>
+  <li><strong>Kondisi Unit</strong>: Konfirmasi kondisi unit, kelengkapan kemasan, dan masa garansi dari pemasok lewat penawaran resmi sebelum pembelian.</li>
   <li><strong>Penerimaan dan Pembatalan Pesanan</strong>: Syarat NC/NR menunjukkan bahwa pesanan Anda akan diterima dengan proses yang mudah dan tanpa kerumitan yang tidak perlu.</li>
   <li><strong>Model EDA/CAD</strong>: Jejak PCB dan simbol CM150MXUD-24T1 tersedia, memudahkan proses perancangan dan integrasi dalam berbagai aplikasi.</li>
   </ol>
