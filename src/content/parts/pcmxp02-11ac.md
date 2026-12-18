@@ -12,7 +12,7 @@ fifu_image_url: |-
 pendahuluan: |-
   PCMXP02-11AC dari Minarik Drives menonjol dengan kemampuan kontrol motor yang canggih dan efisiensi energi yang tinggi. Dengan desain kompak dan fitur-fitur mutakhir, inverter ini memungkinkan pengguna untuk mengoptimalkan operasi peralatan mereka dengan presisi dan keandalan yang tinggi, mengurangi biaya energi dan meningkatkan produktivitas.
 spesifikasi: |-
-  <h4>Spesifikasi Produk</h4>
+  <h3>Spesifikasi Produk</h3>
   <table>
   <thead>
   <tr>

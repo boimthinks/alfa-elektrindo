@@ -32,6 +32,15 @@ const siteUrl = 'https://alfa.elektrindo.co.id';
 const productUrl = `${siteUrl}/part/${product.slug}/`;
 const organizationId = `${siteUrl}/#organization`;
 
+// Brand asing (Infineon, Semikron, dst.) bukan entitas bisnis Alfa. Beri @id
+// yang stabil per brand supaya node `Brand` dan `manufacturer` tidak menjadi
+// node yatim tanpa identitas di ratusan halaman part.
+const manufacturerSlug = (product.manufacturer || '')
+  .toLowerCase()
+  .replace(/[^a-z0-9]+/g, '-')
+  .replace(/^-+|-+$/g, '');
+const manufacturerUrl = manufacturerSlug ? `${siteUrl}/ma/${manufacturerSlug}/` : '';
+
 const defaultMetaDescription = `Jual ${product.title} ${product.category} ${product.manufacturer}. Distributor komponen elektronik di Batam, spesifikasi terverifikasi dan stok terupdate. Request quote via WhatsApp.`;
 
 // Deskripsi schema sebaiknya unik per halaman. Pakai kalimat pembuka dari
@@ -181,8 +190,13 @@ const schema = JSON.stringify({
       "itemCondition": "https://schema.org/NewCondition",
       ...(product.manufacturer
         ? {
-            "brand": { "@type": "Brand", "name": product.manufacturer },
-            "manufacturer": { "@type": "Organization", "name": product.manufacturer }
+            "brand": { "@type": "Brand", "@id": `${manufacturerUrl}#brand`, "name": product.manufacturer },
+            "manufacturer": {
+              "@type": "Organization",
+              "@id": `${manufacturerUrl}#brand`,
+              "name": product.manufacturer,
+              "url": manufacturerUrl
+            }
           }
         : {}),
       ...(additionalProperties.length ? { "additionalProperty": additionalProperties } : {}),

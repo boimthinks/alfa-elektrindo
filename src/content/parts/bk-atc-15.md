@@ -12,7 +12,7 @@ fifu_image_url: |-
 pendahuluan: |-
   Fuse EATON BUSSMANN BK/ATC-15 merupakan solusi perlindungan listrik yang handal dan efisien. Produk ini dirancang untuk menangani lonjakan arus secara efektif, melindungi peralatan elektronik dan listrik dari kerusakan akibat gangguan seperti korsleting atau overcurrent. Dengan kemampuan ini, fuse BK/ATC-15 menjadi pilihan utama untuk sistem yang membutuhkan keandalan tinggi dalam perlindungan sirkuit.
 spesifikasi: |-
-  <h4>Spesifikasi Produk</h4>
+  <h3>Spesifikasi Produk</h3>
   <table>
   <thead>
   <tr>

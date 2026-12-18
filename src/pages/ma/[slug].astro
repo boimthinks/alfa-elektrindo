@@ -42,6 +42,11 @@ const schema = JSON.stringify({
       "inLanguage": "id",
       "isPartOf": { "@id": "https://alfa.elektrindo.co.id/#website" },
       ...(istilah ? { "alternateName": istilah.alias } : {}),
+      "about": {
+        "@type": "Brand",
+        "@id": `https://alfa.elektrindo.co.id/ma/${Astro.params.slug}/#brand`,
+        "name": manufacturerName
+      },
       "mainEntity": {
         "@type": "ItemList",
         "name": `Katalog ${manufacturerName}`,

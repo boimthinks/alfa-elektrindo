@@ -12,7 +12,7 @@ fifu_image_url: |-
 pendahuluan: |-
   Bussmann Solar Fuse gPV 20A 1000VDC 10x38mm merupakan solusi yang optimal untuk perlindungan sistem listrik pada aplikasi panel surya. Produk ini dirancang khusus untuk menangani arus tinggi yang dihasilkan oleh sistem tenaga surya modern, dengan keunggulan utama berupa daya tahan yang tinggi dan kemampuan untuk menghadapi kondisi lingkungan yang keras seperti paparan sinar UV dan cuaca ekstrem. Dengan menggunakan fuse ini, pengguna dapat memastikan perlindungan yang handal terhadap overcurrent dan potensi bahaya lainnya yang dapat mengancam keberlangsungan operasional sistem.
 spesifikasi: |-
-  <h4>Spesifikasi Produk</h4>
+  <h3>Spesifikasi Produk</h3>
   <table>
   <thead>
   <tr>

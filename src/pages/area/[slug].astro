@@ -30,16 +30,20 @@ const popularCategories = allCategory.slice(0, 10);
 const popularManufacturers = allManufacturer.slice(0, 8);
 const randomProducts = shuffle(allPart).slice(0, 20);
 
+// Halaman area tidak punya kantor di setiap kota, jadi tidak boleh memakai
+// LocalBusiness dengan addressLocality kota itu: itu NAP fiktif. Yang benar
+// adalah Service dengan areaServed, dan provider merujuk entitas bisnis utama.
 const schema = JSON.stringify({
   "@context": "https://schema.org",
-  "@type": "LocalBusiness",
-  "name": `Alfa Elektrindo - ${item.title}`,
-  "description": `Distributor Komponen Elektronik di ${item.title}. Melayani pengiriman spare part industri dan pabrikasi.`,
-  "areaServed": item.title,
-  "address": {
-    "@type": "PostalAddress",
-    "addressLocality": item.title,
-    "addressCountry": "ID"
+  "@type": "Service",
+  "@id": `https://alfa.elektrindo.co.id/area/${item.slug}/#service`,
+  "name": `Distribusi Komponen Elektronik Industri di ${item.title}`,
+  "serviceType": "Distribusi komponen elektronik industri dan pabrikasi",
+  "description": `Pengiriman spare part elektronik industri ke ${item.title} dan sekitarnya dari gudang Batam.`,
+  "provider": { "@id": "https://alfa.elektrindo.co.id/#organization" },
+  "areaServed": {
+    "@type": "City",
+    "name": item.title
   }
 });
 ---

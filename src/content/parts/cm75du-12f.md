@@ -12,7 +12,7 @@ fifu_image_url: |-
 pendahuluan: |-
   Modul IGBT CM75DU-12F dari Powerex adalah solusi terbaik untuk aplikasi industri yang membutuhkan pengendalian daya yang handal dan efisien. Dengan kemampuan untuk menangani tegangan hingga 600V dan arus hingga 75A, modul ini tidak hanya menawarkan kinerja yang stabil tetapi juga efisiensi yang tinggi dalam penggunaan energi. Keunggulan utamanya terletak pada desainnya yang tahan lama dan dapat diandalkan, cocok untuk berbagai aplikasi yang memerlukan kontrol daya yang presisi.
 spesifikasi: |-
-  <h4>Spesifikasi Produk</h4>
+  <h3>Spesifikasi Produk</h3>
   <table>
   <thead>
   <tr>

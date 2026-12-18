@@ -12,7 +12,7 @@ fifu_image_url: |-
 pendahuluan: |-
   Sensor fotoelektrik Omron E3FA-RN11 menawarkan kehandalan dan presisi yang tinggi dalam mendeteksi objek di berbagai aplikasi industri. Didesain dengan teknologi canggih, sensor ini mampu mengoptimalkan efisiensi operasional dan memastikan keandalan sistem deteksi secara konsisten.
 spesifikasi: |-
-  <h4>Spesifikasi Produk</h4>
+  <h3>Spesifikasi Produk</h3>
   <table>
   <thead>
   <tr>
@@ -56,7 +56,7 @@ spesifikasi: |-
   </tbody>
   </table>
 penjelasan_spesifikasi: |-
-  <h4>Penjelasan Spesifikasi</h4>
+  <h3>Penjelasan Spesifikasi</h3>
   <p>Sensor Omron E3FA-RN11 menggunakan teknologi retrofleksi untuk mendeteksi objek pada jarak 30 hingga 200 mm dengan presisi tinggi. Output NPN membuatnya kompatibel dengan berbagai sistem kontrol. Perlindungan IP67 memastikan keandalan sensor dalam lingkungan industri yang keras, sementara waktu respons cepat 1 ms meningkatkan efisiensi operasional.</p>
 aplikasi_dalam_industri: |-
   <ul>

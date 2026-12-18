@@ -12,7 +12,7 @@ fifu_image_url: |-
 pendahuluan: |-
   Sensor fotoelektrik Autonics BEN3M-PDT dirancang untuk memberikan kehandalan dan fleksibilitas dalam berbagai aplikasi industri. Keunggulannya terletak pada kemampuannya untuk beroperasi dalam rentang tegangan yang luas, dari 24 hingga 240 VAC/DC, membuatnya sangat cocok untuk lingkungan industri modern yang serba cepat dan beragam.
 spesifikasi: |-
-  <h4>Spesifikasi Produk</h4>
+  <h3>Spesifikasi Produk</h3>
   <table>
   <thead>
   <tr>

@@ -12,7 +12,7 @@ fifu_image_url: |-
 pendahuluan: |-
   Fuse Eaton Bussmann FWC-1A10F menonjol dalam perlindungan yang handal dan efisien untuk sistem listrik. Produk ini dirancang untuk memberikan keamanan maksimal terhadap lonjakan arus dan kondisi berlebih lainnya, melindungi peralatan berharga dari kerusakan akibat gangguan listrik. Keunggulan utamanya terletak pada daya tahan yang tinggi dan responsivitas cepat, memastikan sistem Anda tetap beroperasi dalam kondisi optimal.
 spesifikasi: |-
-  <h4>Spesifikasi Produk</h4>
+  <h3>Spesifikasi Produk</h3>
   <table>
   <thead>
   <tr>
