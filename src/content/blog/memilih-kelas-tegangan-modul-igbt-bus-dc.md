@@ -77,3 +77,25 @@ Kalau unit sudah dimodifikasi sebelumnya, jangan percaya pada modul yang terpasa
 - Bandingkan ketahanan tegangan pada suhu kerja, bukan hanya pada 25 °C.
 
 Modul IGBT dengan kelas tegangan yang tepat adalah fondasi perbaikan inverter yang tahan lama. Katalog [IGBT Modules](/ca/igbt-modules/) di Alfa Elektrindo memuat pilihan kelas 600 V, 1200 V, dan 1700 V dari beberapa pabrikan. Untuk konsultasi kecocokan modul, hubungi WhatsApp 0812-682-6672 dengan menyertakan data nameplate motor dan tegangan jaringan panel.
+
+## Pertanyaan yang sering muncul
+
+### Bagaimana menghitung tegangan bus DC dari tegangan jaringan?
+
+Kalikan tegangan AC antar fasa dengan akar dua. Untuk jaringan 400 V AC, tegangan bus DC sekitar 565 V. Untuk 230 V AC sekitar 325 V, dan untuk 690 V AC sekitar 975 V. Tambahkan toleransi jaringan minimal 10 persen, misalnya jaringan 400 V yang naik 10 persen mendekati bus 620 V.
+
+### Kenapa modul 600 V tidak layak untuk inverter 400 V?
+
+Karena tegangan bus 565 V ditambah toleransi jaringan dan lonjakan switching saat IGBT memutus arus sudah mendekati atau melewati batas 600 V. Praktik umum memakai margin sekitar dua kali tegangan bus, sehingga sistem 400 V memakai modul 1200 V.
+
+### Apa akibat memilih kelas tegangan terlalu rendah?
+
+Modul bisa bertahan saat commissioning beban ringan, tetapi rusak ketika motor berhenti mendadak atau beban berubah cepat. Lonjakan menembus batas modul dan terjadi avalanche di dalam chip. Kerusakan bisa berupa kebocoran arus yang menaikkan suhu, lalu merembet ke kapasitor DC link dan dioda penyearah.
+
+### Kelas tegangan apa saja yang tersedia di katalog?
+
+Kelas 600 V untuk inverter 230 V AC seperti SKM195GB066D, CM600E3U-12NF, dan 6MBP50RA060. Kelas 1200 V untuk inverter 400 V AC seperti FF300R12KT4, SKM200GB12T4, dan CM300DY-24T. Kelas 1700 V untuk sistem 690 V AC seperti FS150R17KE3FG-S1.
+
+### Bagaimana memilih jika kode modul lama sudah hilang?
+
+Mulai dari nameplate motor dan tegangan jaringan, bukan dari kode yang tersisa. Hitung tegangan bus, tambahkan toleransi jaringan dan margin lonjakan, baru cari modul dengan arus sesuai pada suhu case kerja. Jangan percaya pada modul yang terpasang karena bisa jadi sudah salah kelas sejak penggantian sebelumnya.

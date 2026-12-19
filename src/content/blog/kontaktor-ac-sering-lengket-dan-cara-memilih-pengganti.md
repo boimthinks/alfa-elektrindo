@@ -51,6 +51,12 @@ Getaran dari mesin di sekitarnya juga berpengaruh. Terminal yang tidak dikencang
 
 Suhu dalam panel di Batam sering lebih tinggi dari suhu ruangan karena panel tertutup dan terkena sinar matahari. Kontaktor yang dipilih pada batas arus maksimum akan bekerja lebih panas di kondisi ini. Beri jarak antar unit dan pastikan ventilasi panel tidak terhalang kabel atau trafo.
 
+| Part | Koil | Kemampuan atau kontak | Catatan |
+|---|---|---|---|
+| XTCE025C10H | 24 V DC | Tidak dirinci di artikel | Koil DC membutuhkan proteksi freewheeling saat arus diputus |
+| AX95-30-11-80 | 230 sampai 240 V AC | 45 kW pada 400 V AC-3, arus nominal 95 A, 10 juta operasi mekanis | Angka daya motor yang dipakai mencocokkan motor |
+| C25DNY130 | 120 V AC | Kontak DPST-NO | Kontaktor tugas khusus untuk panel pendingin atau pompa |
+
 ## Memilih Pengganti dari Nameplate dan Rangkaian
 
 Mulai dari tegangan koil dan jumlah kontak bantu. Unit pengganti harus punya koil yang sama dengan rangkaian kontrol, atau rangkaian harus disesuaikan. Perhatikan juga susunan kontak bantu, apakah normally open, normally closed, atau kombinasi keduanya.
@@ -68,3 +74,25 @@ Uji urutan start dan stop beberapa kali tanpa beban motor. Pastikan kontaktor me
 Catat tanggal penggantian dan kondisi saat unit dilepas. Catatan sederhana ini membantu menemukan pola, misalnya kontaktor di satu posisi selalu gagal setiap enam bulan. Kalau pola itu muncul, masalahnya bukan pada merek kontaktor, melainkan pada beban atau cara pengoperasian mesin.
 
 Butuh kontaktor pengganti dengan koil dan susunan kontak yang tepat? Lihat katalog [kontaktor](/ca/contactors/) kami atau hubungi tim [Alfa Elektrindo](/contact-us/) dengan foto nameplate dan gambar rangkaian kontrol. Untuk masalah proteksi arus, artikel [kenali penyebab dan solusi sekring sering putus](/blog/kenali-penyebab-dan-solusi-sekring-sering-putus/) bisa menjadi pembanding.
+
+## Pertanyaan yang sering muncul
+
+### Kenapa kontaktor AC sering lengket?
+
+Kontak utama menempel saat permukaan silver meleleh dan menyatu ketika arus start tinggi mengalir. Bisa juga karena siklus buka tutup terlalu sering, debu logam yang menyangkut di antara kontak, atau koil AC yang mendapat tegangan rendah sehingga kontaktor bergetar dan kontak cepat menghitam.
+
+### Apa beda kategori AC-1 dan AC-3?
+
+AC-1 untuk beban resistif seperti pemanas yang jauh lebih ringan. AC-3 untuk beban motor dengan arus start tinggi dan pemutusan saat motor berjalan. Kontaktor 25 A tidak otomatis cocok untuk motor 25 A karena arus start motor bisa mencapai 150 A atau lebih. Pilih dari tabel daya motor AC-3, bukan dari arus kontak saja.
+
+### Apakah kontaktor DC perlu dioda freewheeling?
+
+Saat arus koil DC diputus, medan magnet menyimpan energi yang harus dilepas. Tanpa dioda freewheeling atau varistor, lonjakan tegangan bisa merusak kontak bantu di PLC atau modul output. Sebagian kontaktor sudah membawa proteksi ini, tetapi tidak semuanya.
+
+### Apa yang perlu diperiksa setelah mengganti kontaktor?
+
+Ukur tegangan koil saat kontaktor menarik dan menahan, lalu uji urutan start dan stop beberapa kali tanpa beban motor. Pastikan kontaktor melepas cepat tanpa dengung dan rangkaian interlock bekerja saat sinyal diputus. Catat tanggal penggantian dan kondisi unit lama untuk menemukan pola kegagalan.
+
+### Kenapa kontaktor saya gagal setiap enam bulan di posisi yang sama?
+
+Kalau polanya berulang di satu posisi, masalahnya biasanya bukan merek kontaktor melainkan beban atau cara pengoperasian mesin. Periksa siklus start, keseimbangan suhu ketiga kutub, kebersihan panel, dan kekencangan terminal.

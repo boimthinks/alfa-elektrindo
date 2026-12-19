@@ -87,3 +87,25 @@ Penyebab ketiga adalah pendinginan yang tidak kembali normal. Kipas yang berdebu
 - Periksa driver gerbang, busbar, dan kipas sebagai bagian dari pekerjaan yang sama.
 
 Modul IGBT Semikron yang tepat bukan yang arusnya paling besar, melainkan yang cocok dengan housing, driver, dan kondisi pendinginan di lapangan. Untuk pengecekan stok SKM, BSM, dan seri IGBT lain, hubungi tim Alfa Elektrindo melalui WhatsApp 0812-682-6672 dengan menyebut kode modul lengkap. Pengiriman melayani kebutuhan industri di Batam, Kepulauan Riau, dan sekitarnya.
+
+## Pertanyaan yang sering muncul
+
+### Apa beda modul Semikron SKM dan BSM?
+
+BSM adalah seri generasi lama yang banyak dipakai di inverter generasi lama, sedangkan SKM muncul pada perangkat lebih baru dengan chip IGBT3 dan IGBT4. Dimensi, jarak pin, dan tata letak gerbang bisa berbeda. Posisi terminal gerbang dan emitter bantu yang tertukar bisa membuat modul langsung short circuit saat pertama diberi tegangan DC.
+
+### Bagaimana cara membaca kode SKM200GB12T4?
+
+Angka 200 adalah kelas arus 200 A, GB menandakan konfigurasi half bridge atau dual, 12 berarti kelas 1200 V, dan T4 menandakan chip IGBT4. Kode tegangan bisa tiga digit, misalnya SKM195GB066D untuk kelas 600 V dan SKM400GB125D untuk kelas 1250 V.
+
+### Mengapa batas suhu junction penting saat memilih pengganti?
+
+SKM200GB12T4 memiliki suhu junction sampai 175 °C, sedangkan SKM400GB123D dibatasi 150 °C. Selisih batas suhu ini menentukan margin yang tersisa saat panel beroperasi tanpa pendingin memadai. Modul dengan batas lebih rendah akan lebih cepat menua kalau sistem pendingin tidak diperbaiki.
+
+### Bagaimana urutan penggantian modul yang aman?
+
+Pastikan bus DC benar-benar kosong, lepas busbar dan simpan baut per posisi, bersihkan sisa pasta termal di heatsink, oleskan pasta baru tipis merata, kencangkan baut mounting dengan kunci torsi sesuai datasheet, lalu sambungkan terminal daya dan gerbang sesuai diagram. Beri tegangan kontrol dulu tanpa bus DC, kemudian naikkan beban bertahap.
+
+### Kenapa modul pengganti bisa rusak dalam hitungan hari?
+
+Penyebab paling sering adalah driver gerbang yang sudah lemah tetapi tidak diperiksa, busbar longgar atau berkarat yang menambah induktansi, serta pendinginan yang tidak kembali normal seperti kipas berdebu atau filter tersumbat. Mengganti modul tanpa membersihkan jalur udara sama dengan mengulang kegagalan yang sama.

@@ -135,4 +135,26 @@ CV. Alfa Elektrindo melayani pengadaan modul semikonduktor daya orisinal dari be
 
 Berlokasi strategis di pusat kawasan industri Batam, kami siap mendukung pengiriman komponen suku cadang pengganti secara cepat ke fasilitas manufaktur di seluruh Indonesia, mulai dari kawasan industri Jabodetabek, Cilegon, Karawang, Surabaya, hingga sentra pertambangan dan smelter di luar Pulau Jawa.
 
-Kunjungi kantor operasional kami di Komplek Ruko Mega Legenda 2 Blok B2 No.7, Baloi Permai, Batam, Kepulauan Riau 29431. Hubungi tim teknis kami melalui telepon dan WhatsApp di nomor **0812-682-6672** atau kirimkan daftar kebutuhan part number Anda melalui email **mail@elektrindo.co.id** untuk mendapatkan penawaran harga kompetitif dan konsultasi teknis komponen daya industri.
+Kunjungi kantor operasional kami di Komplek Ruko Mega Legenda 2 Blok B2 No.7, Baloi Permai, Batam, Kepulauan Riau 29431. Hubungi tim teknis kami melalui telepon dan WhatsApp di nomor **0812-682-6672** atau kirimkan daftar kebutuhan part number Anda melalui email **mail@elektrindo.co.id** Untuk mendapatkan penawaran harga kompetitif dan konsultasi teknis komponen daya industri.
+
+## Pertanyaan yang sering muncul
+
+### Apa beda seri MCC, MCD, dan MDD?
+
+MCC berisi dua thyristor terkontrol penuh untuk konverter dan soft starter. MCD menggabungkan satu thyristor dan satu dioda untuk rangkaian setengah terkontrol. MDD berisi dua dioda penyearah murni tanpa gerbang untuk penyearah pasif di input inverter, UPS, atau mesin pemotong plasma.
+
+### Apa keunggulan modul VVZ dibanding merangkai modul MDD?
+
+VVZ mengintegrasikan tiga thyristor dan tiga dioda dalam satu kemasan V1-A atau ECO-PAC 2, langsung menerima masukan tiga fasa R-S-T. Modul ini memangkas ruang dudukan heatsink hingga 60 persen dan mengurangi sambungan kabel antar-fasa yang rentan kendur.
+
+### Kenapa dioda MDD tidak boleh dipakai untuk freewheeling inverter frekuensi tinggi?
+
+Dioda penyearah jala-jala punya waktu pemulihan balik lambat dalam orde mikrodetik. Saat dipasang dekat sakelar frekuensi tinggi, muatan sisa belum hilang ketika transistor menyala kembali sehingga terjadi arus tembus yang merusak modul. Untuk itu dipakai seri DSEI dengan waktu pemulihan sekitar 35 nanodetik.
+
+### Bagaimana cara menguji thyristor dan dioda modul IXYS dengan multimeter?
+
+Gunakan mode dioda. Pada MDD, arah maju antara anoda dan katoda menunjukkan drop 0,40 sampai 0,70 V dan arah balik terbuka; nol di kedua arah berarti short. Pada thyristor MCC dan MCD, ukur resistansi gerbang ke katoda bantu; nilai normal sekitar 10 sampai 60 ohm.
+
+### Berapa torsi baut dan ketebalan pasta untuk modul IXYS?
+
+Untuk kemasan TO-240AA, torsi pengencangan umumnya 2,5 sampai 4,0 Newton meter. Oleskan pasta thermal tipis merata dengan ketebalan 50 sampai 100 mikrometer. Pengencangan berlebih atau tidak seimbang bisa membengkokkan pelat tembaga dan memecahkan substrat keramik.

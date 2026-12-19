@@ -113,3 +113,25 @@ Data nomor 2 dan nomor 4 paling sering tidak disiapkan, padahal keduanya paling 
 Kelima tipe thyristor kapsul KP di atas tersedia melalui [CV. Alfa Elektrindo](/about-us/) di Batam dengan pengiriman ke seluruh Indonesia. Untuk kapsul dengan kelas tegangan berbeda, misalnya 1200 atau 1800 volt, sampaikan kode tegangan yang dibutuhkan saat memesan karena kelas tegangan tidak dapat diubah setelah produksi.
 
 Rangkaian lengkap [Thyristors](/ca/thyristors/) dan [modul thyristor](/ca/thyristor-modules/) juga tersedia bila penggantian mengarah pada perubahan konfigurasi rangkaian. Jika Anda perlu mendiskusikan kecocokan kapsul dengan klem yang sudah terpasang, hubungi 0812-682-6672 dengan menyertakan ukuran dan foto komponen lama.
+
+## Pertanyaan yang sering muncul
+
+### Apa arti kode KP500-16?
+
+KP menandakan thyristor kapsul untuk kontrol fasa, angka 500 adalah arus rata-rata maju 500 A pada suhu heatsink 55 derajat Celsius dengan pendinginan dua sisi, dan angka 16 berarti tegangan balik berulang 1600 V (16 x 100 V). Varian KK adalah thyristor fast switching untuk frekuensi tinggi dan tidak bisa saling menggantikan.
+
+### Kenapa kapsul pengganti bisa retak setelah dipasang?
+
+Biasanya karena outline kapsul tidak cocok dengan klem. Kapsul yang lebih besar tidak duduk rata pada klem kecil, dan tekanan berlebih atau tidak merata bisa meretakkan wafer silikon. Ukur diameter luar kapsul dengan jangka sorong lalu bandingkan dengan outline dan tekanan klem.
+
+### Berapa tekanan klem yang dibutuhkan tiap tipe KP?
+
+KP300-16 memakai tekanan 5,3 sampai 10 kN, KP500-16 dan KP800-16 15 sampai 20 kN, KP1000-16 21 sampai 30 kN, dan KP1500-16 27 sampai 34 kN. Seluruh tipe tersebut memiliki tegangan balik berulang 1600 V dan suhu junction maksimum 125 derajat Celsius.
+
+### Bagaimana mengoordinasikan sekring dengan thyristor?
+
+Gunakan sekring semikonduktor kelas aR dengan nilai I²t lebur di bawah kemampuan thyristor. KP500-16 mampu menahan 204,8 kA²s tanpa tegangan pembalik, tetapi bila tegangan balik penuh diterapkan kemampuannya turun menjadi sekitar 72 persen, sekitar 147 kA²s. Sisakan margin setidaknya 20 persen dan baca data I²t dari kurva sekring, bukan dari rating arusnya.
+
+### Apakah thyristor kapsul boleh diparalel untuk menambah arus?
+
+Boleh dengan syarat ketat. Gunakan tipe dan kelas tegangan identik, usahakan panjang dan penampang busbar menuju tiap thyristor sama agar impedansi seimbang, dan untuk beban kritikal pilih kelas arus lebih tinggi. Memparalel tidak menaikkan kemampuan lonjakan arus secara proporsional karena pembagian lonjakan saat hubung singkat tidak pernah sempurna.

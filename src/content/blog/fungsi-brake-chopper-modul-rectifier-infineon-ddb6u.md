@@ -74,3 +74,25 @@ Pengencangan baut penahan menuju heatsink wajib menerapkan kunci torsi terkalibr
 Penggantian modul yang rusak juga harus disertai pemeriksaan koordinasi sekring semikonduktor berkecepatan tinggi. Pastikan nilai integral arus lonjakan ($I^2t$) sekring proteksi selalu berada di bawah batas ketahanan integral lebur modul DDB6U agar perlindungan terhadap ancaman hubung singkat bekerja sempurna.
 
 Kebutuhan modul penyearah industri Infineon seri DDB6U, modul transistor IGBT, maupun komponen semikonduktor daya orisinal lainnya dapat Anda konsultasikan langsung bersama CV. Alfa Elektrindo Batam. Layanan penyediaan komponen resmi kami siap mendukung keandalan operasional lini produksi pabrikasi Anda di seluruh sentra industri Indonesia.
+
+## Pertanyaan yang sering muncul
+
+### Apa fungsi brake chopper pada modul DDB6U?
+
+Saat motor mengerem atau melambat, energi berlebih tidak bisa kembali ke jala-jala karena dioda penyearah bersifat satu arah, sehingga tegangan bus DC naik. Transistor IGBT chopper di dalam modul DDB6U menyala secara PWM begitu ambang tegangan terlampaui dan mengalihkan energi itu ke resistor pengereman eksternal.
+
+### Apa beda seri EconoBRIDGE dan IsoPACK?
+
+EconoBRIDGE memuat jembatan dioda, brake chopper IGBT 1200 V, dan NTC dalam satu modul, dengan varian arus 85 A, 105 A, dan 134 A. IsoPACK dirancang untuk beban berat tanpa chopper internal, hanya penyearah murni, dengan kapasitas 145 A dan 205 A serta terminal baut tembaga.
+
+### Bagaimana cara menguji modul DDB6U dengan multimeter?
+
+Gunakan mode dioda. Ukur dari terminal positif DC ke tiap fasa U, V, W, lalu dari negatif DC ke tiap fasa. Nilai drop tegangan maju yang sehat berkisar 0,400 hingga 0,550 V, dan pembacaan balik harus loop terbuka. Uji juga NTC yang menunjukkan sekitar 5000 ohm pada suhu ruang 25 derajat Celsius.
+
+### Berapa torsi baut dan ketebalan pasta thermal untuk modul DDB6U?
+
+Untuk kemasan EconoBRIDGE 2 gunakan torsi 3,0 sampai 4,0 Newton meter. Untuk IsoPACK dengan baut M5 gunakan 4,0 sampai 5,0 Newton meter. Oleskan pasta thermal tipis merata dengan ketebalan 50 sampai 100 mikrometer, lalu kencangkan baut bertahap dalam pola silang diagonal.
+
+### Kenapa modul penyearah perlu koordinasi sekring semikonduktor?
+
+Nilai integral arus lonjakan sekring harus lebih kecil daripada kemampuan tahanan integral lebur modul DDB6U. Tanpa koordinasi ini, sekring bisa putus terlambat sehingga modul sudah lebih dulu hancur oleh arus hubung singkat.

@@ -78,3 +78,25 @@ Kesalahan ketiga adalah mengabaikan suhu panel. Soft starter dan inverter sama-s
 - Periksa kebutuhan harmonisa dan filter jika panel sudah memiliki banyak drive.
 
 Soft starter Siemens seri 3RW tersedia di halaman arsip [Soft Starters](/ca/soft-starters/) dan [Siemens](/ma/siemens/) Alfa Elektrindo. Untuk konsultasi pemilihan antara soft starter dan inverter, hubungi WhatsApp 0812-682-6672 dengan menyebutkan data motor dan kondisi proses. Pengiriman melayani Batam, Kepulauan Riau, dan wilayah sekitarnya.
+
+## Pertanyaan yang sering muncul
+
+### Kapan soft starter sudah cukup?
+
+Kalau masalah utama hanya arus start, misalnya pompa sentrifugal yang bekerja pada satu titik operasi, kompresor sekrup dengan beban tetap, atau konveyor berkecepatan tetap. Soft starter juga cocok untuk motor tua yang tidak dirancang menerima pulsa PWM terus-menerus dari inverter.
+
+### Kapan inverter lebih tepat daripada soft starter?
+
+Saat putaran motor harus berubah selama proses berjalan, misalnya debit pompa yang diatur, kecepatan kipas mengikuti suhu, atau kecepatan konveyor yang berbeda. Inverter mengatur frekuensi dan tegangan sekaligus sehingga torsi bisa dijaga pada putaran rendah.
+
+### Apa seri soft starter Siemens 3RW yang tersedia?
+
+Seri 3RW30 untuk start dan stop halus tanpa fitur tambahan, 3RW40 dengan bypass internal dan proteksi beban lebih terintegrasi, dan 3RW44 dengan kontrol torsi serta opsi komunikasi. Contoh part di katalog antara lain 3RW4036-1BB14 untuk 400 V AC, 32 A, motor 15 kW, serta 3RW3038 1 BB04 dan RW4076-6BB44 S12 432A untuk kapasitas lebih besar.
+
+### Bagaimana perbedaan harmonisa keduanya?
+
+Soft starter menghasilkan harmonisa terutama saat proses start, sementara inverter menghasilkan harmonisa sepanjang operasi karena penyearah di bagian masuk bekerja terus-menerus. Pada panel dengan banyak inverter, analisis harmonisa dan pemilihan filter menjadi bagian dari desain.
+
+### Apakah inverter selalu menghemat energi?
+
+Tidak. Penghematan hanya nyata kalau prosesnya benar-benar mengatur aliran, misalnya menurunkan putaran pompa atau kipas. Kalau pompa selalu bekerja pada kapasitas penuh, misalnya pompa pemadam kebakaran, membeli inverter hanya menambah biaya panel.

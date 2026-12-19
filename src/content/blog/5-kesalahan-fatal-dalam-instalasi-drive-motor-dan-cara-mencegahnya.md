@@ -82,3 +82,25 @@ Keputusan ini biasanya disesali belakangan. Filter EMI wajib jika drive dekat de
 Instalasi yang benar tidak lepas dari ketersediaan komponen yang sesuai spesifikasi. Saat drive atau komponen pendukungnya sulit ditemukan, teknisi sering tergoda mengambil pengganti yang kapasitasnya mirip tapi tidak persis sama, dan di sinilah masalah instalasi mulai lahir.
 
 Jika Anda sedang mencari VFD atau komponen pendukung instalasi motor untuk proyek di pabrik, kami bisa bantu cocokkan part number dengan kebutuhan Anda. Hubungi lewat WhatsApp atau tombol Request Quote di halaman produk, sebutkan spesifikasi motor dan aplikasinya, dan kami carikan yang sesuai.
+
+## Pertanyaan yang sering muncul
+
+### Berapa kapasitas drive yang dibutuhkan untuk motor 5 HP?
+
+Motor 5 HP (3,7 kW) dengan arus penuh 9 sampai 10 A membutuhkan drive minimal 3,7 kW / 10 A. Idealnya beri ruang margin 10 sampai 20 persen untuk lonjakan beban. Drive yang kekecilan bekerja di batas maksimum, sementara drive yang kebesaran hanya memboroskan anggaran.
+
+### Berapa jarak bebas ventilasi di sekitar drive?
+
+Beri jarak minimal 10 sampai 15 cm di sekeliling drive. Suhu operasional normal berada di kisaran 0 sampai 40 derajat Celsius. Pada suhu 40 sampai 50 derajat, tambahkan kipas, dan di atas 50 derajat gunakan heat sink atau enclosure ber-AC.
+
+### Parameter apa saja yang harus disesuaikan sebelum menjalankan motor?
+
+Mulai dari nameplate motor: frekuensi nominal, tegangan, dan full load amps. Misalnya frekuensi maksimum 50 Hz, output 220 V sesuai nameplate, waktu akselerasi 5 detik untuk uji awal, dan batas arus 110 persen FLA. Uji dulu dengan beban ringan sebelum operasional penuh.
+
+### Pelindung tambahan apa yang perlu dipasang di lingkungan pabrik?
+
+Filter EMI bila drive dekat peralatan frekuensi tinggi seperti mesin las, surge protector pada jaringan listrik yang tidak stabil, dan enclosure IP54 atau IP66 di area berdebu atau lembap. Ketiganya investasi kecil dibanding biaya mengganti drive yang rusak.
+
+### Mengapa motor terasa lambat saat drive terlalu panas?
+
+Drive menurunkan output otomatis untuk melindungi diri saat ventilasi kurang. Gejala yang terlihat adalah motor terasa lambat dan lemah, padahal akar masalahnya suhu internal drive. Perbaiki sirkulasi udara sebelum menyalahkan motor atau parameter.

@@ -27,6 +27,14 @@ Saat menyalakan modul, kecepatan switching memengaruhi arus pemulihan balik diod
 
 Saat mematikan modul, masalah utamanya adalah lonjakan tegangan akibat induktansi busbar. Semakin cepat arus diputus, semakin tinggi lonjakan tegangan antara kolektor dan emitor. Resistor off disesuaikan supaya puncak tegangan tetap di bawah batas rating modul, misalnya di bawah 1200 V untuk modul kelas 1200 V.
 
+| Aspek | Resistor gerbang kecil | Resistor gerbang besar |
+|---|---|---|
+| Kecepatan switching | Lebih cepat | Lebih lambat, waktu tunda lebih panjang |
+| Rugi switching dan suhu modul | Lebih rendah, modul lebih dingin | Lebih tinggi, suhu modul naik |
+| Lonjakan tegangan saat memutus | Lebih tinggi, berisiko melewati rating modul | Lebih rendah |
+| Gangguan EMI | Lebih besar | Lebih kecil |
+| Risiko utama | Overvoltage saat beban berat diputus | Dioda freewheeling lengan sebelah stres bila terlalu cepat |
+
 ## Mengapa Mengganti Chip Generasi Baru Mengubah Kebutuhan Gerbang
 
 Saat modul lama berhenti produksi dan diganti dengan modul generasi baru, karakter gerbangnya ikut berubah. Misalnya mengganti seri BSM lama dengan seri SKM berteknologi IGBT4, atau mengganti [FF300R12KT4](/part/ff300r12kt4/) yang memakai chip berbeda dengan varian sebelumnya. Muatan gerbang total, kapasitansi input, dan kecepatan peralihan bawaan chip berubah.
@@ -64,3 +72,25 @@ Kesalahan ketiga adalah menyambung kabel gerbang terlalu panjang setelah menggan
 Ukur resistansi jalur gerbang di semua fase, periksa komponen pelindung di papan driver, dan pastikan bentuk gelombang kontrol bersih. Setelah modul terpasang dan torsi baut sesuai, lakukan uji awal dengan arus terbatas sebelum masuk ke beban motor penuh.
 
 Untuk referensi pemilihan modul pengganti dan keluarga chip, lihat arsip [IGBT Modules](/ca/igbt-modules/), [panduan modul IGBT Semikron SKM dan BSM](/blog/panduan-mengganti-modul-igbt-semikron-skm-dan-bsm/), dan [penyebab modul IGBT inverter meledak](/blog/penyebab-modul-igbt-inverter-meledak-dan-solusi-penggantian/). Hubungi tim Alfa Elektrindo di WhatsApp 0812-682-6672 untuk mencari modul yang sesuai dengan driver inverter Anda.
+
+## Pertanyaan yang sering muncul
+
+### Kenapa resistor gerbang tidak boleh diganti resistor lilit kawat?
+
+Resistor lilit kawat punya induktansi parasit yang menghambat pulsa cepat dan memicu osilasi gerbang. Gunakan resistor film karbon, film logam, atau SMD yang non-induktif.
+
+### Apakah nilai resistor on dan off harus sama?
+
+Tidak harus. Banyak papan driver memakai nilai terpisah. Resistor on sedikit lebih besar untuk meredam puncak arus pemulihan balik dioda freewheeling lengan sebelahnya, sedangkan resistor off disesuaikan agar lonjakan tegangan kolektor-emitor tetap di bawah rating modul.
+
+### Bolehkah resistor gerbang dikecilkan agar modul lebih dingin?
+
+Jangan langsung. Nilai lebih kecil memang menurunkan rugi switching, tetapi menaikkan lonjakan tegangan. Pada inverter dengan busbar panjang, langkah ini bisa membuat modul mati mendadak karena overvoltage saat beban berat diputus meski suhunya terlihat aman.
+
+### Apa yang harus diperiksa setelah modul IGBT meledak?
+
+Periksa seluruh jalur driver sampai resistor gerbang di setiap fase U, V, dan W. Resistor SMD bisa terlihat utuh tetapi nilainya berubah atau putus. Bandingkan resistansi antar kanal dan ganti komponen pelindung seperti dioda zener atau optocoupler yang ikut rusak.
+
+### Sinyal gerbang yang sehat seperti apa saat diuji osiloskop?
+
+Saat inverter diberi daya kontrol tanpa bus DC tinggi, gelombang gerbang sehat biasanya berayun dari sekitar minus 5 V hingga minus 15 V saat mati dan positif 15 V saat menyala. Waktu naik dan turun harus seragam di semua kanal, tanpa ringing berlebihan.

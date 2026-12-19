@@ -96,4 +96,26 @@ Untuk loop yang mengandalkan pengukuran arus sebagai umpan balik kontrol, protek
 
 Lima part number MTL kini tersedia di katalog Alfa Elektrindo, yaitu [MTL TP48](/part/mtl-tp48/), [MTL SD32](/part/mtl-sd32/), [MTL SD55](/part/mtl-sd55/), [MTL SD16](/part/mtl-sd16/), dan [MTL SD07](/part/mtl-sd07/). Seluruh seri dapat dilihat pada halaman brand [MTL](/ma/mtl/) beserta aksesori pendukungnya.
 
-Jika panel instrumen Anda mengalami kegagalan kartu input berulang atau ingin memasang proteksi pada loop yang belum terlindungi, tim CV. Alfa Elektrindo Batam dapat membantu mencocokkan model dengan kondisi lapangan. Kirim daftar titik loop dan tegangan kerjanya melalui WhatsApp 0812-682-6672 atau email mail@elektrindo.co.id untuk penawaran dan ketersediaan stok.
+Jika panel instrumen Anda mengalami kegagalan kartu input berulang atau ingin memasang proteksi pada loop yang belum terlindungi, tim CV. Alfa Elektrindo Batam dapat membantu mencocokkan model dengan kondisi lapangan. Kirim daftar titik loop dan tegangan kerjanya melalui WhatsApp 0812-682-6672 atau email mail@elektrindo.co.id Untuk penawaran dan ketersediaan stok.
+
+## Pertanyaan yang sering muncul
+
+### Apa beda MTL TP48 dan seri MTL SD?
+
+TP48 dipasang langsung di bodi transmitter pada port conduit, sedangkan seri SD07, SD16, SD32, dan SD55 adalah modul selebar 7 mm yang dipasang pada rail DIN 35 mm di panel marshalling. TP48 unggul pada bandwidth 1 MHz dan tanpa resistansi seri, sedangkan seri SD unggul pada kepadatan titik dan kemudahan perawatan.
+
+### Bagaimana memilih rating SD32 atau SD55 untuk loop 4-20 mA?
+
+Rekomendasi MTL untuk loop 4-20 mA konvensional maupun smart transmitter adalah SD32 atau SD55 tergantung tegangan kerja maksimum sistem. Jika catu daya loop teregulasi baik dan tegangan puncak tidak melewati 32 V, SD32 memberi level proteksi lebih rapat. Jika catu daya kurang stabil dan tegangan loop menyentuh 32 sampai 55 V, SD55 mencegah pengkleman palsu yang bisa memutus komunikasi HART.
+
+### Kenapa SD07 tidak dipakai di semua loop?
+
+Arus bocor SD07 sebesar 500 uA, jauh lebih besar dari 5 uA pada seri lain, karena rating tegangannya sangat rendah. Pada sumber milivolt berimpedansi tinggi, arus bocor ini bisa menggeser pembacaan. SD07 hanya untuk jalur yang memang membutuhkan level klem di bawah 12 V.
+
+### Apa kesalahan pemasangan surge protector yang sering terjadi?
+
+Rail DIN tidak terhubung baik ke earth bar panel, sekring 250 mA putus setelah surja tanpa disadari, dan screen kabel diterminasi di kedua ujung sehingga timbul loop arus tanah. Untuk TP48, pemasangan di luar batas loop open circuit 60 V atau daya masukan di atas 1,2 W menghapus jaminan keselamatan area berbahaya.
+
+### Apakah surge protector mengubah pembacaan arus loop?
+
+Modul seri SD memiliki resistansi seri 4,2 ohm per line dan dapat menambah resistansi jalur. Varian X menghilangkan sekring dan loop disconnect demi resistansi lebih rendah, sedangkan varian R menaikkan bandwidth sampai 50 MHz. Periksa pembacaan sebelum dan sesudah modul terpasang untuk menilai pengaruhnya.

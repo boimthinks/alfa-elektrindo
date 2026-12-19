@@ -51,6 +51,13 @@ Periksa bekas pasta pada baseplate saat modul dilepas. Pola pasta yang tidak mer
 
 Untuk heatsink dengan dua modul berdampingan, periksa apakah panas dari satu modul memengaruhi yang lain. Jarak antar modul dan aliran udara perlu cukup. Pada beberapa panel, modul yang paling dekat dengan kipas buang sering lebih panas meskipun bebannya sama.
 
+| Aspek | Sirip rapat | Sirip renggang |
+|---|---|---|
+| Luas permukaan | Lebih besar | Lebih kecil |
+| Kebutuhan aliran udara | Tinggi, celah sempit mudah tertahan udara panas | Lebih longgar |
+| Tanpa kipas | Udara panas tertahan di antara sirip | Pelepasan panas lebih lambat |
+| Posisi modul | Modul dekat ujung masuk udara lebih dingin | Modul dekat ujung buang lebih panas |
+
 ## Tanda Heatsink atau Kipas Sudah Tidak Memadai
 
 Kenaikan suhu case secara bertahap dalam hitungan minggu biasanya karena debu atau kipas melemah. Kalau suhu langsung tinggi setelah modul baru dipasang, masalahnya bisa pada torsi, pasta, atau ukuran heatsink. Bandingkan suhu antar modul pada beban yang sama untuk menemukan anomali.
@@ -64,3 +71,25 @@ Kipas yang berdecit, bergetar, atau berhenti sesaat perlu segera diganti. Jangan
 Periksa suhu case tiap modul, kebersihan sirip, kondisi kipas, dan filter panel. Pastikan arah aliran udara sesuai desain. Catat suhu dan kondisi kipas pada log perawatan. Lihat arsip [IGBT Modules](/ca/igbt-modules/) untuk mencari modul pengganti sesuai torsi dan dimensi housing.
 
 Panduan terkait bisa dibaca di [mengganti modul IGBT Semikron SKM dan BSM](/blog/panduan-mengganti-modul-igbt-semikron-skm-dan-bsm/) dan [penyebab modul IGBT inverter meledak](/blog/penyebab-modul-igbt-inverter-meledak-dan-solusi-penggantian/). Kalau butuh modul IGBT atau kipas pengganti untuk panel, hubungi Alfa Elektrindo melalui WhatsApp di 0812-682-6672.
+
+## Pertanyaan yang sering muncul
+
+### Kenapa heatsink yang terlalu kecil tetap dingin di awal?
+
+Karena panas belum menumpuk. Saat beban penuh, suhu junction naik cepat. Angka thermal resistance junction ke case di datasheet belum termasuk heatsink, sehingga kebutuhan heatsink dihitung dari jumlah resistansi junction ke case, case ke heatsink, dan heatsink ke udara, dibandingkan suhu lingkungan di dalam panel.
+
+### Bagaimana cara memilih kipas yang sesuai?
+
+Jangan hanya melihat aliran udara dalam satuan kubik per menit. Tekanan statis menentukan kemampuan kipas mendorong udara melewati sirip rapat atau filter. Kipas dengan aliran besar tetapi tekanan statis rendah bisa gagal pada heatsink bersirip rapat. Kipas 24 V DC lebih mudah dikontrol dengan thermostat, sedangkan kipas 230 V AC lebih sederhana untuk panel lama.
+
+### Bagaimana menjadwalkan pembersihan filter?
+
+Tentukan jadwal dari kondisi lapangan, bukan hanya jadwal tahunan. Di pabrik dengan serbuk logam atau serat, filter bisa tersumbat dalam beberapa minggu. Filter yang kotor mengurangi aliran udara dan membuat kipas bekerja lebih keras.
+
+### Kenapa modul sering gagal di posisi yang sama?
+
+Kalau modul berulang kali gagal di posisi yang sama, masalahnya ada pada pendinginan, bukan modul. Ganti modul tanpa memperbaiki aliran udara hanya menunda kerusakan. Periksa apakah inverter juga bekerja di atas beban nominal karena pengaturan yang tidak tepat.
+
+### Apakah heatsink boleh dibersihkan dengan udara bertekanan tinggi?
+
+Jangan. Udara bertekanan tinggi bisa mendorong debu lebih dalam atau merusak kipas. Lepas kipas lebih dulu supaya bantalan tidak berputar kencang tanpa pelumasan, lalu gunakan sikat lembut dan udara bertekanan rendah. Pakai masker dan pelindung mata.

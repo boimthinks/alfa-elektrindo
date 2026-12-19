@@ -71,3 +71,25 @@ Untuk unit yang sudah memasuki masa akhir produksi seperti generasi NF lama atau
 Namun penggantian lintas generasi tetap membutuhkan pemeriksaan datasheet dua arah. Periksa nilai VCE(sat), total gate charge, serta ketahanan termal Rth(j-c). Jangan memaksakan substitusi tanpa membandingkan dimensi lubang baut dan posisi terminal busbar.
 
 Tim Alfa Elektrindo membantu pencocokan kode modul Mitsubishi CM dan PM berdasarkan foto label maupun part number mesin. Hubungi WhatsApp 0812-682-6672 untuk pengecekan stok komponen di Batam serta pengiriman ke wilayah Kepulauan Riau dan sekitarnya.
+
+## Pertanyaan yang sering muncul
+
+### Apa beda seri CM dan PM Mitsubishi?
+
+Seri CM adalah modul IGBT polos tanpa rangkaian pengendali di dalamnya, sehingga butuh papan driver terpisah. Seri PM adalah Intelligent Power Module atau Intellimod yang sudah membawa driver gerbang, sensor suhu, dan proteksi overcurrent, undervoltage, serta overheat dalam satu kemasan.
+
+### Bagaimana cara membaca kode CM400DY-24NF?
+
+Angka 400 berarti arus kolektor kontinu 400 A, DY menandakan konfigurasi dual half bridge, angka 24 berarti kelas 1200 V (24 x 50 V), dan NF menandai generasi chip. Untuk kelas 600 V, angka setelah tanda hubung berubah menjadi 12, misalnya CM100DU-12F.
+
+### Apa yang harus diperiksa saat modul CM gagal?
+
+Kegagalan modul CM sering merembet ke papan driver. Periksa resistor gerbang, dioda zener pelindung, dan tegangan keluaran catu daya driver sebelum memasang modul baru. Tanpa pengecekan ini, driver yang rusak bisa langsung menghancurkan modul baru saat pertama dinyalakan.
+
+### Kenapa modul PM terus mengeluarkan sinyal fault?
+
+Periksa catu daya kontrol 15 V DC dan kondisi optocoupler sinyal masuk. Catu daya kontrol yang turun di bawah batas undervoltage akan memicu fault terus-menerus sehingga modul baru terlihat cacat padahal sumber masalahnya di catu daya.
+
+### Apakah modul generasi NF bisa diganti generasi T?
+
+Kadang bisa, misalnya dari seri 24NF ke 24T yang setara, asalkan ukuran fisik, jarak baut, dan karakteristik gate masih masuk toleransi driver. Tetap bandingkan VCE(sat), total gate charge, dan resistansi termal dari datasheet kedua modul sebelum mengganti.

@@ -41,6 +41,14 @@ Panjang program juga perlu diperhitungkan. Program yang rapi dengan banyak fungs
 
 Jangan memilih CPU tercepat hanya karena angka di brosur. CPU cepat dengan program yang berantakan tetap menghasilkan siklus yang tidak stabil. Sebaliknya, CPU kelas menengah dengan struktur program yang baik sering cukup untuk lini produksi yang berjalan delapan jam per shift.
 
+| Aspek | CP2E-E60DR-A | CJ2M-CPU31 |
+|---|---|---|
+| Kecepatan instruksi dasar | Sekitar 0,23 mikrodetik | Sekitar 0,04 mikrodetik |
+| Kapasitas program | Hingga 10K langkah | 5K langkah program + 20K langkah fungsi blok |
+| Ekspansi | Hingga tiga unit ekspansi I/O | Hingga tiga rak, total 2560 titik |
+| Komunikasi | Ethernet perlu varian lain atau modul tambahan | EtherNet/IP dan USB, opsi RS-232C atau RS-485 |
+| Output | Varian esensial dengan output relay | CPU, modul output mengikuti beban |
+
 ## Modul Ekspansi dan Ruang di Dalam Panel
 
 Rencana ekspansi perlu dibaca dari tipe modul, bukan hanya dari jumlah titik. CP2E menerima hingga tiga unit ekspansi I/O, sementara CJ2M bisa dibangun sampai tiga rak dengan kapasitas total 2560 titik. Perbedaan ini menentukan apakah panel masih bisa ditambah tanpa mengganti seluruh sistem.
@@ -74,3 +82,25 @@ Minta datasheet unit yang akan dibeli dan cocokkan dengan gambar panel. Periksa 
 Kalau daftar I/O masih berupa perkiraan, diskusikan dengan teknisi yang memegang mesin setiap hari. Mereka biasanya tahu sensor mana yang sering bermasalah dan output mana yang menanggung beban paling berat. Data dari lapangan lebih berharga daripada asumsi saat merancang.
 
 Butuh bantuan mencocokkan PLC dengan panel yang sudah ada? Tim [Alfa Elektrindo](/contact-us/) dapat membantu membaca nameplate, menghitung kebutuhan I/O, dan mencarikan unit pengganti dari katalog [PLC](/ca/plc/) yang tersedia. Untuk pembahasan dasar otomasi, lihat juga artikel [peralatan input dalam sistem otomasi industri](/blog/peralatan-input-dalam-sistem-otomasi-industri/) dan [bagaimana PLC ABB merevolusi proses industri](/blog/bagaimana-plc-abb-merevolusi-proses-industri/).
+
+## Pertanyaan yang sering muncul
+
+### Bagaimana cara menghitung jumlah titik I/O PLC?
+
+Hitung setiap sensor, tombol, limit switch, dan sinyal peralatan lain sebagai input. Hitung kontaktor, solenoid valve, lampu indikator, dan sinyal ke drive sebagai output. Setelah angka didapat, tambahkan cadangan 15 sampai 20 persen untuk sensor tambahan. Input analog 4 sampai 20 mA dihitung terpisah karena tidak bisa masuk ke terminal input digital.
+
+### Kapan output relay tidak lagi cocok?
+
+Relay cocok untuk kontaktor, lampu indikator, dan solenoid karena kontaknya mampu memutus tegangan AC maupun DC. Namun relay punya umur mekanis dan tidak dirancang untuk switching cepat. Untuk pulsa ke stepper driver atau sinyal PWM, output transistor lebih tepat.
+
+### Apa beda output transistor tipe sink dan source?
+
+Tipe sink menghubungkan beban ke 0 V, sedangkan tipe source memberi 24 V ke beban. Salah memilih tipe membuat indikator menyala tetapi beban tidak bekerja, atau sebaliknya. Beban induktif seperti coil valve tetap membutuhkan dioda freewheeling pada jalur output transistor.
+
+### Berapa kapasitas ekspansi CP2E dan CJ2M?
+
+CP2E menerima hingga tiga unit ekspansi I/O. CJ2M bisa dibangun sampai tiga rak dengan kapasitas total 2560 titik. Perbedaan ini menentukan apakah panel masih bisa ditambah tanpa mengganti seluruh sistem.
+
+### Kapan CJ2M lebih masuk akal daripada CP2E?
+
+Saat aplikasi menghitung pulsa encoder, memotong produk pada kecepatan tinggi, atau mengunci urutan dalam hitungan milidetik. Untuk konveyor, pompa, dan mesin pengemasan biasa, selisih scan time keduanya jarang terasa.

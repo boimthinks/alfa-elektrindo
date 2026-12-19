@@ -47,6 +47,13 @@ Kerataan heatsink memengaruhi umur modul pengganti. Kalau heatsink lama sudah ti
 
 Periksa juga ulir baut dan insert mounting. Ulir yang sudah aus membuat torsi tidak tercapai meskipun kunci menunjukkan angka. Baut dengan panjang berlebih bisa menembus dasar heatsink dan merusak modul. Gunakan baut sesuai spesifikasi dan ring yang disarankan.
 
+| Aspek | Pasta thermal tipis | Pasta thermal tebal |
+|---|---|---|
+| Fungsi | Mengisi mikrocelah antara baseplate dan heatsink | Menjadi hambatan thermal karena konduktivitasnya di bawah aluminium |
+| Ketebalan | Umumnya puluhan mikrometer setelah modul ditekan | Berlebih, keluar ke tepi saat baut dikencangkan |
+| Risiko | Tidak menutup celah mikro bila terlalu tipis | Udara terjebak, kontak tidak konsisten, pasta mengering dan memompa keluar |
+| Pola oles | Disarankan tipis merata, bisa garis tipis di beberapa titik untuk baseplate besar | Gumpalan besar di tengah |
+
 ## Tanda Pemasangan yang Gagal
 
 Suhu case yang naik cepat saat beban menengah adalah tanda awal kontak thermal buruk. Bandingkan dengan modul lain di panel yang sama. Kalau satu modul lebih panas, periksa torsi dan pasta sebelum menyimpulkan modul rusak. Termokamera membantu melihat titik panas, tetapi jangan hanya mengandalkan gambar visual.
@@ -62,3 +69,25 @@ Sebelum panel ditutup, periksa torsi semua baut mounting dan terminal. Pastikan 
 Catat tanggal pemasangan, tipe modul, dan nilai torsi yang dipakai. Catatan ini berguna saat perawatan berikutnya. Teknisi berikutnya tidak perlu menebak apakah modul sudah pernah dibuka. Untuk kebutuhan modul pengganti, lihat arsip [IGBT Modules](/ca/igbt-modules/) dan brand [Semikron](/ma/semikron/), [Infineon](/ma/infineon/), serta [Mitsubishi Electric](/ma/mitsubishi-electric/).
 
 Baca juga panduan [mengganti modul IGBT Semikron SKM dan BSM](/blog/panduan-mengganti-modul-igbt-semikron-skm-dan-bsm/) untuk urutan pelepasan modul dari panel. Kalau butuh modul pengganti atau konsultasi torsi sesuai datasheet, hubungi tim Alfa Elektrindo melalui WhatsApp di 0812-682-6672.
+
+## Pertanyaan yang sering muncul
+
+### Kenapa baut modul tidak boleh langsung dikencangkan ke torsi akhir?
+
+Baut yang dikencangkan langsung atau dari satu sisi membuat baseplate melengkung dan hanya sebagian bidang menyentuh heatsink. Kencangkan bertahap dalam pola silang: mulai sekitar setengah torsi akhir, ulangi pola yang sama, lalu naik ke torsi penuh agar baseplate turun merata.
+
+### Berapa tebal pasta thermal yang benar?
+
+Lapisan yang dibutuhkan sangat tipis, umumnya puluhan mikrometer setelah modul ditekan. Pasta bukan perekat dan bukan pengganti permukaan yang tidak rata. Kalau pasta keluar berlebihan di tepi baseplate saat baut dikencangkan, berarti takaran awal terlalu banyak.
+
+### Bagaimana memeriksa baseplate atau heatsink yang melengkung?
+
+Letakkan penggaris baja atau straight edge di permukaan heatsink dan lihat apakah ada celah. Heatsink bekas bongkaran sering tergores, teroksidasi, atau tidak rata. Kalau sudah tidak rata, modul baru akan mengulang masalah yang sama; pasta tebal tidak menyelesaikan itu.
+
+### Apakah pasta thermal boleh dicampur mereknya?
+
+Jangan. Mencampur dua merek pasta berbeda dalam satu pemasangan bisa mengubah sifat pasta. Pilih produk yang tahan suhu kerja dan tidak cepat mengering, lalu oleskan merata dengan spatula tipis atau kartu plastik.
+
+### Tanda apa yang menunjukkan modul gagal karena pemasangan?
+
+Suhu case naik cepat saat beban menengah, dibandingkan modul lain di panel yang sama. Pada modul bekas bongkaran, bekas pasta yang tidak merata menunjukkan area yang tidak pernah kontak dengan heatsink. Periksa torsi dan pasta sebelum menyimpulkan modulnya rusak.

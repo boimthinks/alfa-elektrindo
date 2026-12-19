@@ -34,6 +34,15 @@ Kabel coklat difungsikan sebagai kutub positif suplai daya DC 24 Volt. Kabel bir
 
 Untuk transmisi data pulsa, kabel hitam menyalurkan pulsa fase A dan kabel putih menyalurkan pulsa fase B. Kabel oranye berfungsi menyalurkan pulsa fase Z atau pulsa indeks penanda satu putaran penuh, sedangkan serabut pelindung luar tanpa isolasi wajib disambungkan ke terminal grounding sasis panel.
 
+| Warna kabel | Fungsi | Keterangan |
+|---|---|---|
+| Coklat | Positif suplai daya DC | Sesuai rentang operasi 10,8 sampai 26,4 V DC |
+| Biru | Negatif atau nol volt ground daya | Jalur balik catu daya encoder |
+| Hitam | Pulsa fase A | Salah satu kanal kuadratur |
+| Putih | Pulsa fase B | Beda fasa 90 derajat listrik dari fase A |
+| Oranye | Pulsa fase Z | Satu pulsa indeks per putaran poros |
+| Serabut pelindung luar | Grounding sasis panel | Wajib disambungkan ke terminal grounding |
+
 ## Pemanfaatan sinyal kuadratur fase A dan B pada modul PLC
 
 Dua kanal keluaran fase A dan fase B menghasilkan gelombang kotak dengan selisih pergeseran fasa sebesar 90 derajat listrik. Pergeseran ini memungkinkan kartu high speed counter pada PLC menentukan arah pergerakan mekanis mesin.
@@ -55,3 +64,21 @@ Gunakan flexible coupling tipe heliks atau bellow yang lentur untuk menyerap get
 Kebutuhan sensor putar pengganti dengan spesifikasi akurat sangat penting untuk menjaga kesinambungan lini produksi manufaktur. Kesalahan memilih resolusi pulsa atau tipe keluaran sinyal dapat mengakibatkan kegagalan sinkronisasi mesin secara menyeluruh.
 
 CV. Alfa Elektrindo menyediakan produk rotary encoder original Koyo dan merek otomasi ternama lainnya dengan jaminan mutu dan spesifikasi terverifikasi. Kami siap mendukung kebutuhan suku cadang sensor dan otomasi pabrik untuk kawasan industri di Batam, Jabodetabek, dan seluruh wilayah Indonesia.
+
+## Pertanyaan yang sering muncul
+
+### Apa keunggulan output totem pole pada encoder?
+
+Rangkaian totem pole memadukan dua transistor internal yang bekerja bergantian, sehingga sensor dapat langsung dihubungkan ke input PLC tipe sink maupun source pada rentang tegangan operasi 10,8 sampai 26,4 V DC tanpa resistor pull-up eksternal.
+
+### Bagaimana PLC membaca arah putaran dari encoder?
+
+Fase A dan fase B menghasilkan gelombang kotak dengan beda fasa 90 derajat listrik. Saat poros berputar searah jarum jam, fase A naik mendahului fase B. Saat berlawanan arah, fase B mendahului fase A. Kartu high speed counter pada PLC memanfaatkan urutan ini untuk menentukan arah gerakan.
+
+### Berapa resolusi yang bisa dihitung dari TRD-2T100BF-2M?
+
+Encoder ini menghasilkan 100 pulsa per putaran. Dengan metode evaluasi 4x kuadratur, PLC dapat menghitung 400 perubahan kondisi pulsa setiap putaran poros. Sinyal fase Z muncul sekali per putaran sebagai titik acuan awal.
+
+### Mengapa sambungan poros encoder tidak boleh kaku?
+
+Poros encoder berdiameter 8 mm dengan batas beban radial 50 Newton dan beban aksial 30 Newton. Ketidaksejajaran sekecil pecahan milimeter membuat bearing internal cepat aus. Gunakan flexible coupling tipe heliks atau bellow untuk menyerap getaran dan ketidaksejajaran poros.

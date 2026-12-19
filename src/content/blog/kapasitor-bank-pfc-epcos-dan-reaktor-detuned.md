@@ -41,6 +41,13 @@ Tanpa reaktor, kapasitor dan induktansi jaringan bisa membentuk resonansi di sek
 
 Reaktor juga menurunkan tegangan efektif di kapasitor. Karena sebagian tegangan jatuh di reaktor, kapasitor sebaiknya dipilih pada rating tegangan lebih tinggi, misalnya 440 V atau 480 V untuk sistem 400 V. Memakai kapasitor 400 V dalam rangkaian detuned membuatnya bekerja di atas rating dan memperpendek umur.
 
+| Aspek | Tanpa reaktor | Dengan reaktor detuned |
+|---|---|---|
+| Frekuensi resonansi | Berisiko resonansi dengan harmonisa orde 5 atau 7 | Digeser ke bawah harmonisa dominan, misalnya 189 Hz dengan detuning 7 persen |
+| Suhu dan umur kapasitor | Arus harmonisa mempercepat pemanasan dan kegagalan | Arus harmonisa dibatasi, umur kapasitor lebih panjang |
+| Rating tegangan kapasitor | Kapasitor 400 V cukup untuk sistem 400 V | Sebaiknya 440 V atau 480 V karena sebagian tegangan jatuh di reaktor |
+| Gejala kegagalan | Kapasitor menggelembung meski tegangan jala-jala normal | Tetap perlu pemeriksaan berkala pada terminal dan suhu panel |
+
 ## Menentukan Besaran kvar dan Jumlah Step
 
 Perhitungan kebutuhan kvar dimulai dari data pengukuran, bukan asumsi. Ambil data arus, tegangan, dan faktor daya pada jam sibuk dan jam sepi. Dari data ini, hitung daya reaktif yang harus dikompensasi untuk mencapai target faktor daya yang diinginkan, umumnya 0,95 atau lebih.
@@ -67,3 +74,25 @@ Perawatan rutin mencakup pemeriksaan suhu panel, pengencangan terminal, dan peng
 - Periksa kontaktor, sekring, dan kabel sebelum kapasitor baru dipasang.
 
 Kapasitor Epcos untuk panel faktor daya tersedia di halaman [Capacitors](/ca/capacitors/), [Power Factor Correction](/ca/power-factor-correction/), dan [Epcos](/ma/epcos/) Alfa Elektrindo. Untuk konsultasi penggantian kapasitor bank dan pemilihan reaktor, hubungi WhatsApp 0812-682-6672 dengan melampirkan data panel serta foto kapasitor lama. Pengiriman melayani Batam, Kepulauan Riau, dan wilayah sekitarnya.
+
+## Pertanyaan yang sering muncul
+
+### Berapa besar kapasitas satu kapasitor Epcos di katalog?
+
+Contohnya B44066T3850E408, kapasitor koreksi faktor daya tiga fasa dengan nilai 50 kvar pada 400 V dan 50 Hz. Kapasitor ini memakai film metalisasi kering, terminal stud 8 mm, rentang suhu operasi -40 sampai 55 °C, dan umur acuan hingga 100.000 jam.
+
+### Kenapa kapasitor bank perlu reaktor detuned?
+
+Reaktor menggeser frekuensi resonansi rangkaian LC ke bawah harmonisa dominan, misalnya ke kisaran 189 Hz pada harmonisa orde 5 dengan detuning 7 persen. Tanpa reaktor, kapasitor dan induktansi jaringan bisa beresonansi dengan harmonisa orde 5 atau 7 lalu mempercepat kegagalan.
+
+### Kenapa rating tegangan kapasitor harus lebih tinggi saat memakai reaktor?
+
+Karena sebagian tegangan jatuh di reaktor. Pada sistem 400 V, kapasitor sebaiknya dipilih rating 440 V atau 480 V. Memakai kapasitor 400 V dalam rangkaian detuned membuatnya bekerja di atas rating dan memperpendek umur.
+
+### Bagaimana menentukan jumlah step kapasitor?
+
+Bagi total kebutuhan kvar ke beberapa step agar mengikuti perubahan beban. Panel satu step besar akan berkedip antara kompensasi penuh dan nol, sedangkan banyak step kecil mengikuti beban lebih halus tetapi menambah biaya kontaktor dan pengendali. Kapasitansi tidak boleh melebihi kebutuhan karena kompensasi berlebih menaikkan tegangan.
+
+### Kapan kapasitor bank perlu diganti?
+
+Saat kapasitor menggelembung, terminal menghitam, atau kontaktor berulang kali menghitam akibat arus kapasitif besar. Periksa juga tahun produksi karena kapasitor yang disimpan terlalu lama kehilangan sebagian kemampuannya, dan jangan mencampur kapasitor baru dengan yang sudah beroperasi bertahun-tahun dalam satu step.

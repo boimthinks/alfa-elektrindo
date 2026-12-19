@@ -84,3 +84,25 @@ Halaman [power supplies](/ca/power-supplies/) memuat daftar lengkap, dan halaman
 Dua volt pada label tidak boleh diabaikan saat mengganti power supply. Hal yang wajib dicocokkan ada tiga: tegangan keluaran, dimensi bodi, dan rentang tegangan input.
 
 Jika unit lama sudah tidak terbaca labelnya, kirim foto nameplate dan foto posisi pemasangan di kabinet ke WhatsApp [0812-682-6672](https://wa.me/628126826672) atau email mail@elektrindo.co.id. Kami akan bantu memilih varian Hengfu yang sesuai, lalu mengirimkannya dari Batam.
+
+## Pertanyaan yang sering muncul
+
+### Kenapa power supply HF150W-SDR-26A memakai 26 V, bukan 24 V?
+
+Karena susut tegangan di kabel panjang. Beban 6 A pada kabel 10 meter berpenampang 1,5 mm persegi bisa kehilangan lebih dari 1 V. Jika catu 24 V, beban di ujung kabel menerima sekitar 23 V dan sebagian perangkat bisa bekerja tidak konsisten. Dengan catu 26 V, beban masih menerima sekitar 25 V. Pastikan seluruh beban panel memang dirancang untuk 26 V.
+
+### Apa beda HF150W-SDR-26A dan HF150W-SDR-26C?
+
+Keduanya 26 V dan 150 watt. Varian A memiliki arus keluaran 6 A, daya 156 W, rentang input 187 sampai 264 V AC, dimensi 108,4 x 84 x 109 mm, dan proteksi IP20. Varian C memiliki arus 5,77 A, daya 150 W, rentang input 90 sampai 264 V AC, frekuensi 47 sampai 63 Hz, efisiensi di atas 88 persen, dimensi 159 x 97 x 38 mm, serta perlindungan OVP, OCP, dan short circuit dengan MTBF di atas 50.000 jam.
+
+### Berapa jarak bebas ventilasi yang disarankan di kabinet?
+
+Beri jarak minimal 20 mm di atas dan bawah unit, pastikan ventilasi kabinet tidak tertutup debu, dan jangan memasang unit di atas komponen yang memancarkan panas seperti kontaktor atau inverter. Suhu udara di kabinet tertutup bisa 10 sampai 15 derajat lebih tinggi dari suhu ruangan, sementara rentang operasi HF150W-SDR-26A -10 sampai 50 derajat Celsius.
+
+### Apakah proteksi internal power supply menggantikan sekring sisi DC?
+
+Tidak. Jika satu jalur DC mengalami hubung singkat di ujung kabel, unit akan membatasi arus tetapi jalur lain ikut turun tegangannya. Setiap jalur keluaran sebaiknya punya pengaman sendiri berupa sekring berating tegangan DC yang memadai, bukan sekring AC, karena pada DC tidak ada titik nol alami yang memadamkan busur.
+
+### Varian Hengfu apa yang cocok untuk kebutuhan 24 V murni?
+
+Untuk panel yang memerlukan catu 24 V murni, pilih HF240W-SF-24 dengan keluaran 24 V DC 10 A dan input 100 sampai 240 V AC, bukan memaksa HF150W-SDR-26A turun ke 24 V. Pilihan lain di katalog meliputi HF100W-S (12 V DC 8,5 A), HF35W-D-B (12 V DC 2,9 A), HF350W-S-68 (68 V, 350 W), HF55W-T-B (triple, 220 V, 0,9 A), dan FSP250-60ATV(PF) (250 watt, PFC aktif di atas 0,95, pendinginan pasif).

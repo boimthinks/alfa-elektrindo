@@ -51,6 +51,16 @@ Resistor gerbang juga harus disesuaikan per modul. Satu resistor bersama untuk d
 
 Pendinginan harus simetris. Dua modul pada heatsink yang sama perlu jarak dan aliran udara yang setara. Menempatkan satu modul di depan kipas dan satu di belakang membuat suhu keduanya berbeda. Torsi baut dan pasta thermal juga harus sama di kedua modul.
 
+| Aspek | Satu modul kelas arus lebih tinggi | Dua modul diparalel |
+|---|---|---|
+| Pembagian arus | Tidak ada pembagian, seluruh arus lewat satu modul | Tidak pernah tepat sama karena selisih VCE(sat), resistor gerbang, induktansi jalur, dan kontak thermal |
+| Risiko kegagalan | Housing dan driver harus mendukung | Modul yang lebih panas gagal lebih dulu, lalu modul pasangannya menanggung seluruh beban |
+| Kebutuhan busbar | Mengikuti satu modul | Jalur ke kedua modul harus punya induktansi dan resistansi hampir sama |
+| Resistor gerbang | Satu nilai sesuai modul | Resistor terpisah per modul, periksa bentuk gelombang dengan osiloskop |
+| Pendinginan | Simetris pada satu modul | Dua modul harus punya jarak dan aliran udara setara |
+| Derating total | Sesuai datasheet modul | Umumnya 0,8 sampai 0,9 dari total arus nominal |
+| Contoh | FF900R12IP4 untuk menggantikan dua modul 300 A paralel | Dua modul identik dengan tata letak simetris |
+
 ## Alternatif yang Lebih Aman
 
 Cara paling aman menambah kemampuan arus adalah memakai satu modul dengan kelas arus lebih tinggi. Misalnya mengganti dua modul 300 A paralel dengan satu modul 600 A atau 900 A seperti [FF900R12IP4](/part/ff900r12ip4/), selama dimensi housing dan driver mendukung. Satu modul menghilangkan masalah pembagian arus.
@@ -66,3 +76,25 @@ Periksa suhu case setiap modul pada beban penuh, bandingkan dengan kurva deratin
 Untuk modul pengganti dengan kelas arus lebih tinggi, lihat arsip [IGBT Modules](/ca/igbt-modules/) dan brand [Infineon](/ma/infineon/), [Semikron](/ma/semikron/), [Mitsubishi Electric](/ma/mitsubishi-electric/), serta [Fuji Electric](/ma/fuji-electric/). Baca juga [panduan modul PIM Infineon FP Series](/blog/panduan-memilih-modul-pim-infineon-fp-series/) dan [penyebab modul IGBT inverter meledak](/blog/penyebab-modul-igbt-inverter-meledak-dan-solusi-penggantian/).
 
 Kalau butuh bantuan memilih modul dengan kelas arus yang tepat untuk panel Anda, hubungi Alfa Elektrindo melalui WhatsApp di 0812-682-6672.
+
+## Pertanyaan yang sering muncul
+
+### Apakah dua modul 300 A yang diparalel menjadi 600 A?
+
+Tidak otomatis. Pembagian arus tidak pernah tepat sama karena perbedaan VCE(sat), resistor gerbang, induktansi jalur, dan kontak thermal. Banyak desain memakai faktor derating 0,8 sampai 0,9 dari total arus nominal, dan angka akhirnya tetap harus diuji dengan pengukuran suhu dan arus per modul.
+
+### Kapan arus nominal modul bisa dipakai penuh?
+
+Hanya pada kondisi pengujian datasheet, biasanya pada suhu case 25 atau 80 derajat Celsius tergantung produsen. Di panel tertutup, suhu case saat beban penuh bisa 70 sampai 90 derajat Celsius sehingga kemampuan arus menurun mengikuti kurva derating.
+
+### Faktor apa yang membuat paralel gagal?
+
+Tata letak busbar yang tidak simetris, satu resistor gerbang bersama, dan pendinginan yang tidak seimbang. Modul yang jalurnya lebih pendek atau lebih dekat kapasitor DC link mengambil arus lebih besar. Kalau modul itu gagal, modul pasangannya langsung menanggung seluruh beban.
+
+### Apa alternatif yang lebih aman daripada memparalel?
+
+Memakai satu modul dengan kelas arus lebih tinggi, misalnya FF900R12IP4 sebagai pengganti dua modul 300 A paralel, selama dimensi housing dan driver mendukung. Alternatif lain adalah memperbaiki pendinginan dan menurunkan frekuensi switching agar suhu case turun.
+
+### Kenapa frekuensi switching memengaruhi derating?
+
+Rugi switching bertambah seiring frekuensi carrier. Inverter 4 kHz membuat modul lebih dingin daripada inverter 12 kHz pada arus yang sama. Kalau frekuensi carrier dinaikkan tanpa menambah heatsink dan kipas, derating arus harus lebih agresif.

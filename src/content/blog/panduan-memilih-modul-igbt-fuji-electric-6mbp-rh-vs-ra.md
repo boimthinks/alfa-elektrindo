@@ -123,3 +123,25 @@ Kesalahan keempat adalah mengabaikan setting PWM. Batas 1 kHz sampai 20 kHz pada
 Enam part 6MBP Fuji Electric kini tersedia di katalog Alfa Elektrindo, yaitu [6MBP15RH060](/part/6mbp15rh060/), [6MBP20RH060](/part/6mbp20rh060/), [6MBP30RH060](/part/6mbp30rh060/), [6MBP50RA060](/part/6mbp50ra060/), [6MBP75RA060](/part/6mbp75ra060/), dan [6MBP100RA060](/part/6mbp100ra060/). Seluruh part ini bisa dilihat pada halaman brand [Fuji Electric](/ma/fuji-electric/) bersama modul 2MBI dan 6DI untuk kebutuhan rectifier dan penggerak yang lebih besar.
 
 Kalau Anda sedang menentukan modul pengganti untuk inverter yang ada, kirimkan data motor, tegangan bus DC, dan kode alarm yang muncul. Tim CV. Alfa Elektrindo Batam akan membantu pencocokan seri, paket, dan ukuran heatsink yang sesuai sebelum pesanan dikirim. Hubungi WhatsApp 0812-682-6672 atau email mail@elektrindo.co.id untuk ketersediaan stok dan penawaran terbaru.
+
+## Pertanyaan yang sering muncul
+
+### Apa beda seri RH dan RA pada modul Fuji Electric 6MBP?
+
+Seri RH mencakup arus 15 A, 20 A, dan 30 A dengan paket P617 berbobot 50 gram serta alarm pada lengan bawah saja. Seri RA mencakup 50 A, 75 A, dan 100 A dengan paket P610/P611 berbobot 440 gram, alarm pada lengan atas dan bawah, serta proteksi overheat case TcOH 110 sampai 125 derajat Celsius.
+
+### Bagaimana membaca kode 6MBP30RH060?
+
+6MBP menandakan paket 6 in 1, RH adalah platform, 30 berarti rating arus 30 A, dan 060 berarti kelas 600 V. Keduanya memakai bus DC maksimum 450 V dengan lonjakan 500 V sehingga tidak cocok untuk bus DC 500 V.
+
+### Apakah modul seri RH dan RA bisa saling menggantikan?
+
+Tidak. Selain ukuran housing berbeda, pinout dan level alarm kedua platform bisa berbeda, dan board driver lama belum tentu kompatibel. Modul 100 A seri RA juga tidak muat di soket heatsink seri RH.
+
+### Berapa torsi baut yang dibutuhkan modul 6MBP?
+
+Seri RH memakai baut M4 dengan torsi 2,0 N·m dan terminal sinyal 1,3 sampai 1,7 N·m. Seri RA memakai baut M5 dengan torsi 2,5 sampai 3,0 N·m dan nilai acuan datasheet 3,5 N·m. Selalu gunakan torque wrench.
+
+### Apa beda kelompok 2MBI dan 6DI?
+
+Kelompok 2MBI adalah IGBT 2 in 1, satu modul berisi dua sakelar IGBT dan dua dioda freewheeling, untuk penggerak motor besar. Kelompok 6DI adalah modul dioda tiga fasa enam pack untuk rectifier bridge, bukan IGBT. Mengganti IPM dengan diode module adalah kesalahan fatal karena topologinya tidak sama.

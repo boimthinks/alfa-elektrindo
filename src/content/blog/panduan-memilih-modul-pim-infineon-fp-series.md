@@ -113,3 +113,25 @@ Gunakan daftar berikut sebelum menghubungi penyalur, agar penggantian tidak gaga
 7. Siapkan pasta termal dan kunci torsi untuk pemasangan yang benar.
 
 Semua part FP series di katalog ini tersedia melalui CV. Alfa Elektrindo di Batam dengan pengiriman ke seluruh Indonesia, bersama arsip brand Infineon dan kategori IGBT Modules untuk referensi part lainnya. Untuk bantuan pencocokan modul lama atau cek ketersediaan, hubungi WhatsApp 0812-682-6672.
+
+## Pertanyaan yang sering muncul
+
+### Apa saja isi modul PIM Infineon FP series?
+
+PIM adalah Power Integrated Module yang memuat tiga blok dalam satu baseplate keramik: penyearah enam dioda (B6), brake chopper satu lengan, dan inverter enam IGBT tiga fasa, ditambah NTC thermistor. Karena semua terpadu, satu blok rusak membuat seluruh modul harus diganti.
+
+### Bagaimana membaca kode FP50R12KT4G?
+
+FP menandakan Power Integrated Module, angka 50 adalah arus nominal 50 A, R12 berarti kelas tegangan 1200 V, KT4 menandakan chip IGBT4, dan akhiran G menandai teknologi chip lebih baru dengan VCE(sat) lebih rendah. Kode R06 atau R07 menunjukkan kelas 600 V atau 650 V.
+
+### Kenapa modul FP50R12KT4 dan FP50R12KT4G tidak saling menggantikan?
+
+Meskipun arusnya sama 50 A, FP50R12KT4 memakai housing EconoPIM 2 (45,0 x 107,0 mm) sedangkan FP50R12KT4G memakai EconoPIM 3 (62,0 x 122,0 mm). Keduanya tidak bisa ditukar tanpa modifikasi mekanis. Modul EasyPIM 2B (48,0 x 56,7 mm) juga memakai pin solder atau ScrewClamp, bukan terminal sekrup.
+
+### Kenapa drive bisa trip padahal modul PIM masih sehat?
+
+Periksa brake chopper dan braking resistor. Saat motor mengerem, energi regeneratif dinaikkan ke resistor rem; kalau resistor putus, tegangan bus naik dan drive trip overvoltage. Uji dioda penyearah, jalur chopper, dan enam junction inverter dengan multimeter sebelum memutuskan membeli modul.
+
+### Apa saja kesalahan pemesanan modul FP yang sering terjadi?
+
+Membeli berdasarkan arus dan tegangan tanpa mengecek housing, mengira akhiran seperti _B11 atau -B15 sebagai kode stok padahal itu menandai varian pin atau paket, serta mengganti modul tanpa memeriksa brake chopper dan braking resistor. Selalu ukur panjang dan lebar modul lama serta foto posisi pin sebelum memesan.

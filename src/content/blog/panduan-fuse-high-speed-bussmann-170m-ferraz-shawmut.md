@@ -141,3 +141,25 @@ CV. Alfa Elektrindo melayani kebutuhan suku cadang proteksi semikonduktor indust
 Tim teknis kami siap membantu menganalisis kesesuaian part number, membaca kurva integral termal, hingga mencarikan part pengganti ekuivalen untuk sekring tipe lama yang mulai langka di pasaran. Ketersediaan komponen proteksi yang presisi meminimalkan risiko kerusakan berantai pada modul inverter berharga mahal.
 
 Konsultasikan kebutuhan suku cadang proteksi kelistrikan dan permintaan penawaran harga resmi melalui WhatsApp di 0812-682-6672 atau kirimkan daftar kebutuhan Anda melalui email ke mail@elektrindo.co.id. Dapatkan komponen pengaman industri original dengan dukungan pengiriman cepat ke fasilitas produksi Anda.
+
+## Pertanyaan yang sering muncul
+
+### Kenapa MCB atau sekring gG tidak cukup melindungi modul semikonduktor?
+
+MCB membutuhkan 10 sampai 30 milidetik untuk membuka kontak, sedangkan modul semikonduktor hanya tahan sekitar 10 mikrodetik saat hubung singkat. Sekring gG atau gL sengaja dibuat lambat agar tidak putus oleh arus start motor, sehingga tidak cocok untuk proteksi semikonduktor.
+
+### Apa arti kelas aR pada sekring semikonduktor?
+
+Kelas aR adalah sekring dengan jangkauan pemutusan parsial yang dirancang khusus untuk semikonduktor. Huruf a berarti sekring hanya memutus arus hubung singkat ekstrem, bukan beban lebih ringan. Beban lebih termal ditangani relai beban lebih eksternal atau proteksi perangkat lunak inverter.
+
+### Bagaimana prinsip pemadaman busur pada square body fuse?
+
+Pita perak bertakik di dalam bodi keramik menguap serentak saat arus hubung singkat melewatinya. Rongga berisi pasir kuarsa menyerap panas busur dan meleleh menjadi kaca isolator bernama fulgurit, sehingga busur padam tanpa percikan keluar.
+
+### Kenapa sekring baru bisa putus lagi beberapa hari kemudian?
+
+Bisa karena kelelahan termal siklik pada pita perak akibat akselerasi dan deselerasi motor yang berulang, baut busbar yang longgar sehingga menimbulkan panas kontak, atau distorsi harmonik tinggi yang menaikkan suhu kerja internal. Periksa juga bank kapasitor peredam dan ventilasi panel.
+
+### Berapa torsi baut sekring square body?
+
+Untuk baut metrik M8 umumnya 10 sampai 12 Newton meter, sedangkan baut M10 membutuhkan 20 sampai 25 Newton meter. Pengencangan yang terlalu longgar memicu hotspot, sedangkan pengencangan berlebih bisa meretakkan isolator keramik sekring. Gunakan kunci torsi terkalibrasi.

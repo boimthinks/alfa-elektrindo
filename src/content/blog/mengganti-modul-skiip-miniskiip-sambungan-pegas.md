@@ -39,6 +39,12 @@ Pada SKiiP 13AC12T4V1, angka 13 menandai kelas arus, AC menunjukkan konfigurasi 
 
 Untuk SKiiP 37AC12T4V1, kelas arusnya lebih tinggi dengan arus nominal 75 A pada 1200 V. Modul ini dipakai pada drive yang lebih besar dan biasanya memiliki kebutuhan pendinginan berbeda. Selalu cocokkan kode lengkap, termasuk akhiran versi, sebelum memesan.
 
+| Part | Housing | Ukuran | Kelas tegangan | Arus chip | Arus nominal |
+|---|---|---|---|---|---|
+| SKiiP 13AC12T4V1 | MiniSKiiP II 1 | 42 x 40 x 16 mm | 1200 V | 41 A | 25 A |
+| SKiiP 23AC12T4V1 | MiniSKiiP II 2 | 59 x 52 x 16 mm | 1200 V | 41 A | 25 A |
+| SKiiP 37AC12T4V1 | Housing lebih besar, tidak dijelaskan di artikel | Tidak disebutkan | 1200 V | Tidak disebutkan | 75 A |
+
 ## Prosedur Melepas dan Memasang Modul
 
 Matikan panel dan tunggu bus DC benar-benar kosong. Modul MiniSKiiP terhubung langsung ke kapasitor DC link melalui PCB, sehingga sisa muatan bisa tetap ada di jalur meski lampu indikator sudah mati. Ukur tegangan pada terminal P dan N sebelum menyentuh papan.
@@ -75,3 +81,25 @@ Kesalahan ketiga adalah mengabaikan kebersihan pad. Debu, sisa fluks, atau lapis
 - Periksa kondisi pad dan kerataan PCB sebelum modul baru dipasang.
 
 Modul MiniSKiiP yang tepat adalah yang housing-nya cocok, bukan yang angkanya paling besar. Untuk pengecekan stok seri SKiiP dan modul IGBT Semikron lainnya, hubungi tim Alfa Elektrindo melalui WhatsApp 0812-682-6672. Layanan pengiriman mencakup Batam, Kepulauan Riau, dan wilayah sekitarnya.
+
+## Pertanyaan yang sering muncul
+
+### Kenapa housing menentukan saat memilih modul MiniSKiiP?
+
+Karena sambungan daya berupa pegas yang menekan pad PCB. Dua modul bisa punya rating listrik identik tetapi housing berbeda. SKiiP 13AC12T4V1 dan 23AC12T4V1 sama-sama 1200 V dengan arus chip 41 A dan arus nominal 25 A, tetapi housing-nya MiniSKiiP II 1 (42 x 40 x 16 mm) dan MiniSKiiP II 2 (59 x 52 x 16 mm). Housing yang lebih besar tidak akan duduk di pola pad housing kecil.
+
+### Bagaimana urutan melepas dan memasang modul?
+
+Pastikan bus DC benar-benar kosong, lalu lepas baut housing dengan urutan menyilang. Angkat modul perlahan secara vertikal, jangan mencongkel dengan obeng karena pegas bisa bengkok atau merusak pad. Saat memasang, letakkan modul tepat di atas pola pad, kencangkan baut bertahap dengan pola menyilang memakai kunci torsi sesuai datasheet.
+
+### Apakah pegas modul bekas masih bisa dipakai?
+
+Pegas yang sudah tertekan terlalu lama bisa kehilangan elastisitas, terutama pada modul bekas atau stok lama tanpa kemasan. Pegas yang lemah tidak memberi tekanan cukup sehingga kontak menjadi panas saat beban naik. Periksa ketinggian pegas sebelum modul baru dipasang.
+
+### Kenapa pad PCB bisa menghitam?
+
+Pad yang menghitam menandakan sambungan sebelumnya panas, misalnya karena pegas tidak tepat di tengah pad, tekanan tidak merata, atau pasta termal berlebih. Masalah ini tidak hilang hanya dengan mengganti modul. Bersihkan pad dengan alkohol isopropil dan sikat halus, lalu periksa kerataan PCB sebelum memasang modul baru.
+
+### Kapan PCB sebaiknya diganti daripada hanya mengganti modul?
+
+Kalau papan melengkung cukup parah akibat panas, sebagian pegas akan menekan lebih kuat dan sebagian lain longgar. Dalam kondisi itu mengganti modul tidak menyelesaikan masalah.

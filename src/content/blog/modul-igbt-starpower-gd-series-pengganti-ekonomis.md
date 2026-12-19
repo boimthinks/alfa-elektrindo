@@ -80,3 +80,25 @@ Informasi ini mempercepat verifikasi teknis di sisi kami dan menurunkan risiko s
 Modul IGBT Starpower GD series memberi jalan ekonomis untuk perbaikan inverter tanpa menunggu stok modul Eropa yang langka. Kunci keberhasilannya ada pada pencocokan tegangan, arus, dan topologi, disusul pengujian bertahap setelah pemasangan.
 
 CV. Alfa Elektrindo Batam menyediakan modul Starpower GD series dan juga modul asli Infineon serta Mitsubishi untuk kebutuhan perbandingan. Hubungi 0812-682-6672 untuk konsultasi pencocokan tipe sebelum memesan.
+
+## Pertanyaan yang sering muncul
+
+### Apakah modul Starpower GD bisa langsung menggantikan modul Infineon atau Mitsubishi?
+
+Tidak selalu drop in replacement. Tegangan, arus, dan topologi harus cocok, lalu posisi terminal, jarak lubang baut, dan tinggi bodi tetap harus dicek. Terkadang perlu penyesuaian busbar atau adapter pelat tembaga.
+
+### Apa saja yang harus dicocokkan sebelum mengganti modul IGBT?
+
+Cocokkan kelas tegangan (1200 V tidak boleh turun ke 600 V), arus kontinu dan arus puls pada suhu pendinginan yang sama, serta topologi (dual half bridge, sixpack, atau PIM dengan rectifier). Jangan memaksakan penggantian pada aplikasi kritikal tanpa pengujian beban bertahap.
+
+### Mengapa karakteristik gerbang modul pengganti perlu diuji?
+
+Muatan gerbang dan VCE(sat) Starpower GD tidak identik dengan chip Eropa atau Jepang. Pada drive berfrekuensi switching tinggi, arus dan suhu modul harus diuji setelah pemasangan. Untuk drive dengan proteksi desat, respons hubung singkat modul baru juga harus diverifikasi.
+
+### Bagaimana prosedur pemasangan yang aman?
+
+Kosongkan muatan bus DC dan ukur tegangan nol, foto posisi terminal dan kabel, bersihkan sisa pasta termal, oleskan pasta baru 50 sampai 100 mikrometer, kencangkan baut dengan kunci torsi sesuai datasheet dalam pola silang bertahap, lalu uji tanpa beban dan uji beban bertahap 25 sampai 100 persen sambil memantau suhu heatsink.
+
+### Part Starpower GD apa saja yang ada di katalog?
+
+Contohnya GD35PIY120C5SN (35 A, sixpack PIM), GD50HCU120C8S (50 A, sixpack CIB), GD75FFY120C5S (75 A, dual half bridge), GD100PIY120C6SN (100 A, sixpack PIM), GD300HFY120C6S (300 A, dual half bridge), dan GD600HFY120C2S (600 A, dual half bridge).
