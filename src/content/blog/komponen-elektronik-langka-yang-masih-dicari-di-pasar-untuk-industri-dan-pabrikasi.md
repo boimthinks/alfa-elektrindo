@@ -1,12 +1,13 @@
 ---
 title: "Komponen Elektronik Langka yang Masih Dicari"
 slug: "komponen-elektronik-langka-yang-masih-dicari-di-pasar-untuk-industri-dan-pabrikasi"
-long_title: "Komponen Elektronik Langka yang Masih Dicari di Pasar untuk Industri dan Pabrikasi"
+long_title: "Komponen Elektronik Langka yang Masih Dicari Pasar Industri"
 date: "2025-02-24T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixM-cKGdlMCkiThS4LfVBuuJYvlgkX-9SaPblhkxq0I9Popj1UEj7gYzhoR2uOWDPRnRpnfZ5iwQnHu__PlJasxUNd-d-zedlhoAV5W2DrGSGRQPpc7pT-GQ8wF1KrAqtnlUcmhc9dmV_BR4T5ItPIK6DdMTyE1SzsrM_6FqE4EgVovUswgcFZgO4DFAPG/s600/komponen-elektronik-langka-yang-masih-dicari-di-pasar-untuk-industri-dan-pabrikasi.webp"
 img_prompt: "Photorealistic wide 16:9 industrial photography. Rare and obsolete industrial electronic components in antistatic packaging on a workshop desk: vintage microcontrollers, power IGBT modules, and ceramic capacitors with part number tags, shallow depth of field, high detail, no text, no watermark."
 pendahuluan: "Mesin industri tidak selalu bisa diganti begitu ada komponennya yang rusak. Banyak pabrik di Indonesia, termasuk di kawasan industri Batam, masih menjalankan mesin produksi yang sudah berumur belasan atau puluhan tahun karena performanya masih stabil. Tantangannya muncul saat ada komponen yang rusak dan statusnya di pabrikan sudah end-of-life (EOL) atau obsolete. Komponen langka ini tetap dicari di pasar sekunder demi menjaga mesin tetap berputar."
+meta_description: "Komponen elektronik langka yang masih dicari pabrik: microcontroller seri lama, modul daya IGBT khusus, dan sensor industri generasi lama."
 ---
 
 ## Microcontroller dan IC Seri Lama

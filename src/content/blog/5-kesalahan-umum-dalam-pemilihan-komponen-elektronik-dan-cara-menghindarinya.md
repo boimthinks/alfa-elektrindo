@@ -1,12 +1,13 @@
 ---
 title: "5 Kesalahan Pemilihan Komponen"
 slug: "5-kesalahan-umum-dalam-pemilihan-komponen-elektronik-dan-cara-menghindarinya"
-long_title: "5 Kesalahan Umum dalam Pemilihan Komponen Elektronik dan Cara Menghindarinya"
+long_title: "5 Kesalahan Umum Memilih Komponen Elektronik dan Solusinya"
 date: "2025-03-05T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEii5JcJMobjZVzZMv5plLBUsU1g7nwo7y_BsuhdF1TEPoF-Mjxr9zw7af68KrrGLDTBD1kPLO-ZxlLDWYmeH1C9bKTFt61j2nkN2xwsT99g-vv5xqYH_VUj6X5K5f-NA3V5nuRee4S5lh8QE1C4KDeP6mvxdI-jQbBXXsi4HSdJxhx27pR7wxo8xGu0CP9H/s600/5-kesalahan-umum-dalam-pemilihan-komponen-elektronik-dan-cara-menghindarinya.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. An Indonesian technician's hands comparing two electronic components next to an open component datasheet on a factory workbench, capacitors, resistors, relays, and an IGBT module arranged neatly on the table, blurred industrial shelves in the background, warm workshop lighting, shallow depth of field, high detail, no text, no watermark."
 pendahuluan: "Memilih komponen elektronik seperti memilih material untuk konstruksi. Kalau salah pilih bisa langsung terlihat saat pertama dipasang, tapi lebih sering baru membawa masalah beberapa bulan kemudian, tepatnya ketika jadwal produksi sedang padat. Kami di Alfa Elektrindo sering menerima pertanyaan dari teknisi dan pembeli di Batam serta Kepulauan Riau tentang kenapa komponen yang baru diganti cepat rusak lagi. Jawabannya hampir selalu berulang ke lima kesalahan berikut."
+meta_description: "5 kesalahan umum memilih komponen elektronik industri: abaikan spesifikasi lingkungan, hanya fokus harga, salah hitung daya, dan cara menghindarinya."
 ---
 
 ## 1. Mengabaikan Spesifikasi Lingkungan Operasional

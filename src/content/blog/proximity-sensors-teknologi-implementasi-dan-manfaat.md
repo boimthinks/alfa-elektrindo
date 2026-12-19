@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgVz4klkak2nHmoJIm355NxCxoGX431px2NnovNE5vtMWesTJpMsppj8Z56AdKI1pUKtSi9YL-XJMPo4e1u6mrvbbeA7lLUCTxQF4Hyr-D3wlCGP6RwHW3xsL8JD1TTiO9EHBeULdQjrsnX-xApJw19gNZFFdu4BnTZ94vZ2a3PxhtHZdi8ld9WIwKjuBvn/s600/proximity-sensors-teknologi-implementasi-dan-manfaat.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. An inductive proximity sensor mounted on an automated assembly line detecting a metal part, glowing LED status indicator, blurred mechanical production equipment in the background, sharp detail, cool lighting, no text, no watermark."
 pendahuluan: "Proximity sensor atau sensor jarak adalah perangkat yang mendeteksi keberadaan objek tanpa perlu kontak fisik. Sensor ini bekerja dengan memancarkan energi, bisa berupa medan elektromagnetik, cahaya, atau suara, lalu mendeteksi perubahan atau gangguan pada medan tersebut saat objek mendekat."
+meta_description: "Proximity sensor: jenis-jenisnya, cara kerja tanpa kontak fisik, implementasi di industri, dan manfaatnya untuk otomasi pabrik."
 ---
 
 ## Jenis-Jenis Proximity Sensor

@@ -1,12 +1,13 @@
 ---
 title: "Elektrolit"
 slug: "elektrolit-dalam-elektronik"
-long_title: "Elektrolit dalam Elektronik"
+long_title: "Elektrolit dalam Elektronik: Fungsi dan Jenis Kapasitor"
 date: "2023-11-03T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPFH_JBi8nCC03xpy3ujJd6cti_-td9iiLFbe1LTjsixWXJ0Nr9Fsw4hRwUqddfD-M1QFKSTssrIRNqgK1rVbcAeL65y75gy7uRz55lTL7OEk5W9_YUaLvkZQxD6jNfmazSQ6m4DztT_fehyJ7mKDBK_vBgBNo0PJwDHuv3Cerab67Q0cI9HjovAKOXLvN/s600/elektrolit-dalam-elektronik.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. Electrolytic capacitors and a cutaway battery cell showing liquid electrolyte and metal electrodes on a workbench, a voltmeter and small beaker of saltwater with wires connected in the background, laboratory bench lighting, high detail, no text, no watermark."
 pendahuluan: "Elektrolit adalah zat yang menghantarkan arus listrik saat terlarut dalam air atau pelarut lain. Keberadaannya ada di balik banyak komponen yang kita pakai sehari-hari, dari kapasitor elektrolit di power supply sampai baterai yang menghidupkan perangkat elektronik dan kendaraan listrik."
+meta_description: "Elektrolit di dalam elektronik: cara menghantarkan arus, jenis elektrolit kuat dan lemah, sampai perannya di kapasitor dan baterai."
 ---
 
 ## Mengapa Elektrolit Bisa Menghantarkan Arus

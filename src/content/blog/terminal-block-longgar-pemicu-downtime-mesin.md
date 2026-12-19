@@ -1,11 +1,12 @@
 ---
 title: "Terminal Block Longgar Bikin Mesin Mati"
 slug: "terminal-block-longgar-pemicu-downtime-mesin"
-long_title: "Terminal Block Longgar: Pemicu Downtime Mesin Pabrik yang Jarang Disadari"
+long_title: "Terminal Block Longgar: Pemicu Downtime yang Jarang Disadari"
 date: "2026-08-16T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKt6un42uJL_ApEvvNXKzQ7vH4S7zvo8SvVzsIz1XSxL62MmeYNfRn6h4NNlB9DNkAZtqUxeUk64atfJsn-pAeNbCqyAfUQIKRHB8Fl6A8M6bcHkmQIOglR8a5ABxWqWzq9cVoSRALPtXnuBwr9JEHU-oCa_VTd0Gq6md_y_hIL0w-g2ghioVKJFTmaBk8/s600/terminal-block-longgar-pemicu-downtime-mesin.webp"
 pendahuluan: "Mesin produksi di lini pabrikasi terkadang berhenti mendadak tanpa muncul pesan error di layar PLC. Setelah pemeriksaan berjam-jam, penyebabnya ternyata masalah sepele: baut pada terminal block pengendali sinyal mengalami kelonggaran. Sambungan kabel yang kendur menciptakan resistansi kontak tinggi, memicu korsleting intermiten, atau bahkan melelehkan bodi isolasi terminal."
+meta_description: "Terminal block longgar bisa memicu downtime mesin tanpa pesan error di PLC: risiko kekencangan baut, gejala awal, dan langkah pencegahannya."
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph of an Indonesian maintenance engineer using a thermal imaging camera to inspect screw terminal blocks inside an electrical control panel in a factory. Sharp detail on wire terminations, industrial enclosure lighting."
 ---
 

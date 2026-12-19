@@ -1,12 +1,13 @@
 ---
 title: "Mengenal Diode"
 slug: "memahami-diode-secara-mendalam"
-long_title: "Memahami Diode Secara Mendalam"
+long_title: "Memahami Diode Secara Mendalam: Fungsi, Jenis, dan Prinsip"
 date: "2023-10-30T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglBK0tpejR0YQCMb7pEe5a0fE-CsG0Ygv35gIV2YZRJLi6osvuAVp48g5Md5c8QveSvUI-OXTwf5x7CGSG7UPZKG-WZKNUEpORQouYMiBz_cMB-I_Jbe-DNztFaxNi0j2rri36PHeWh7gkMCtgJNaItWL236gHVwl0eqLnCZS-DgdRVjlYnExr_WIGY9tr/s600/memahami-diode-secara-mendalam.webp"
 img_prompt: "Photorealistic wide 16:9 macro photograph of assorted diodes on an electronics workbench: glass and epoxy rectifier diodes, a Zener diode, a Schottky diode, a red LED, and a photodiode, with a digital multimeter testing one component, dark workbench background, warm lighting, high detail, no text, no watermark."
 pendahuluan: "Diode adalah komponen semikonduktor yang membiarkan arus listrik mengalir hanya ke satu arah. Fungsinya seperti katup atau pengatur lalu lintas: arus boleh lewat dari anoda ke katoda, tapi dihentikan saat arahnya terbalik. Sifat sederhana ini menjadi dasar dari penyearah, proteksi polaritas, dan pengendalian sinyal di hampir semua perangkat elektronik."
+meta_description: "Memahami diode secara mendalam: kenapa arus hanya mengalir satu arah, fungsi utamanya di rangkaian, dan keunggulan LED sebagai penerangan."
 ---
 
 ## Kenapa Diode Bisa Satu Arah

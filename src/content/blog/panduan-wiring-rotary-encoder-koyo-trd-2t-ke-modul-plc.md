@@ -1,11 +1,12 @@
 ---
 title: "Panduan Wiring Rotary Encoder Koyo TRD-2T ke Modul PLC"
 slug: "panduan-wiring-rotary-encoder-koyo-trd-2t-ke-modul-plc"
-long_title: "Panduan Wiring Rotary Encoder Koyo TRD-2T100BF-2M ke Modul PLC Industri"
+long_title: "Panduan Wiring Rotary Encoder Koyo TRD-2T ke Modul PLC"
 date: "2026-10-27T08:30:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/panduan-wiring-rotary-encoder-koyo-trd-2t-ke-modul-plc_poco.webp"
 pendahuluan: "Pelajari diagram wiring Koyo TRD-2T100BF-2M, perbedaan output Totem Pole, dan integrasi input PLC berkecepatan tinggi. Solusi sensor di Alfa Elektrindo."
+meta_description: "Panduan wiring rotary encoder Koyo TRD-2T100BF-2M ke modul PLC: kode warna kabel, output totem pole, dan integrasi input PLC berkecepatan tinggi."
 img_prompt: "Automation engineer wiring a Koyo incremental rotary encoder into an industrial PLC control panel enclosure with colored wires."
 ---
 

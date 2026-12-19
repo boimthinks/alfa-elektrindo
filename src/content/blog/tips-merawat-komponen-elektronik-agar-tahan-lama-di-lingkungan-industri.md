@@ -1,12 +1,13 @@
 ---
 title: "Merawat Komponen Elektronik"
 slug: "tips-merawat-komponen-elektronik-agar-tahan-lama-di-lingkungan-industri"
-long_title: "Tips Merawat Komponen Elektronik agar Tahan Lama di Lingkungan Industri"
+long_title: "Tips Merawat Komponen Elektronik agar Tahan Lama di Industri"
 date: "2025-03-15T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1yrwpVyr_UZaWXRU8lN1lIO2cIQLJgGedOycRMc_rM5U05ei7DsJgKf5c3J2b-nKIq7f3BsukWYAryuJNTbkU-Enyii0ost2xn2xpdQCg1jn8Z0mJyeuJBJ23J4xzNr6PF795efPG_rJ_b10y4LEVDTR6O12kNornWqLXwop0QnG-uIlUTnUGytBfa6uJ/s600/tips-merawat-komponen-elektronik-agar-tahan-lama-di-lingkungan-industri.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. An Indonesian maintenance engineer in a clean factory environment using a soft brush to clean a PLC electrical panel, checking temperature with an infrared thermometer on a drive module, blurred industrial machines in the background, warm factory lighting, high detail, no text, no watermark."
 pendahuluan: "Komponen elektronik seperti PLC, drive motor, dan relay adalah jantung yang membuat mesin industri tetap beroperasi. Tapi lingkungan industri sering kali keras: debu, suhu panas, kelembapan, dan getaran konstan adalah musuh yang perlahan memotong umur komponen. Tanpa perawatan yang tepat, downtime tak terduga dan biaya perbaikan akan terus menghantui."
+meta_description: "Tips merawat komponen elektronik agar tahan lama di lingkungan industri: perawatan rutin, mengatasi debu, dan mengontrol suhu operasional."
 ---
 
 ## Pentingnya Perawatan Rutin

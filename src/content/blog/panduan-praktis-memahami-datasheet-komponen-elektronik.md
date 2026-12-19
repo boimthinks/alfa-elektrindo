@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg82HHJxnQcfLIuMv23iLT92x2PWiVRI1xxytWhLYmWangvsnpJa-WInEmINDJEhCZGPUOQFXZ1pIaQs44U2szZXIzLmmTEazuWvUT_NsHOGYGBMwBjfnGzM85jnpYzeeCvA5r2L9iUxB-xIfSBtEwWLEFNtc00hP-cBr1jViBq3mxlKnqat5VVBT0_i9y0/s600/panduan-praktis-memahami-datasheet-komponen-elektronik.webp"
 img_prompt: "Photorealistic wide 16:9 photograph of a component datasheet document on a workbench with printed specifications, graphs, and pinout diagrams, next to an IGBT transistor and a magnifying glass, an Indonesian engineer's hands pointing at a table of absolute maximum ratings, warm lighting, high detail, no text, no watermark."
 pendahuluan: "Datasheet adalah dokumen resmi dari produsen yang menjelaskan kemampuan dan batas sebuah komponen. Di dalamnya tercatat tegangan maksimum, arus yang bisa dialirkan, suhu kerja, dan susunan pin. Tanpa membaca datasheet, memilih komponen hanya mengandalkan tebakan, dan di industri, tebakan sering berakhir dengan mesin yang berhenti."
+meta_description: "Panduan praktis membaca datasheet komponen elektronik: bagian utama seperti tegangan, arus, suhu, dan susunan pin, serta langkah membacanya."
 ---
 
 ## Kenapa Datasheet Penting

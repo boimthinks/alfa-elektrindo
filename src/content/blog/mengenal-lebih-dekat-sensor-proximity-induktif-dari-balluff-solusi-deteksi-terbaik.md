@@ -1,12 +1,13 @@
 ---
 title: "Sensor Proximity Induktif BALLUFF"
 slug: "mengenal-lebih-dekat-sensor-proximity-induktif-dari-balluff-solusi-deteksi-terbaik"
-long_title: "Mengenal Lebih Dekat Sensor Proximity Induktif dari BALLUFF Solusi Deteksi Terbaik"
+long_title: "Mengenal Lebih Dekat Sensor Proximity Induktif dari BALLUFF"
 date: "2024-04-23T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiLfeolRWkEOp3NRqYEAzv3wuowyYjN5a5b-Gni-8AYy76yvjfFq2EGflwZSrnKdw9J2U1gJ7TIU9kmzdxExyQBjBs24RIAdjHUqcobYitjlOAHi4A1QZxgXZhiSOSWlYqYTfMHAGqiopurNuT2AF8yzLP3MDnD4ifyaTav3aCVL1eRvPOtlillfa_NNi0R/s600/mengenal-lebih-dekat-sensor-proximity-induktif-dari-balluff-solusi-deteksi-terbaik.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A Stainless steel inductive proximity sensor mounted on a machine measuring detection of a metal part, glowing amber/green status LED, machine frame and automation equipment in the background, industrial lighting, high detail, no text, no watermark."
 pendahuluan: "Di lini produksi yang sibuk, mendeteksi posisi benda kerja secara cepat dan akurat bisa menjadi pembeda antara produksi lancar dan downtime berkepanjangan. Salah satu solusi yang banyak dipakai adalah sensor proximity induktif. Sensor jenis ini mendeteksi benda logam tanpa menyentuhnya, sehingga tidak mengalami keausan kontak dan bisa bekerja bertahun-tahun di lingkungan pabrik yang keras."
+meta_description: "Mengenal sensor proximity induktif Balluff: cara kerja deteksi logam tanpa sentuhan, keunggulan produk, dan aplikasinya di lantai produksi."
 ---
 
 ## Cara Kerja Sensor Proximity Induktif

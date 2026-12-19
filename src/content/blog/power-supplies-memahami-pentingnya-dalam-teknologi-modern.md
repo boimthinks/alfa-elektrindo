@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgsHyWbGwHWpXvRx0XHOkm-zYwZ68Dx88amqeVZYQieFm8filGrZ49ZtecC6EEz5iCbW5sHPTfSPerueAGx409CMduVLJmT3pxpNrBGgX4brki85fHi61DIml9OSYHkb8wiXTmfliK0Nv_YJYRAVw5v2d3yaPB8j6nXUvNy5tM-mSnwvJRHLCRf8EJHjutp/s600/power-supplies-memahami-pentingnya-dalam-teknologi-modern.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A 24V DIN rail power supply unit mounted in an electrical cabinet with terminal blocks and wiring, green LED indicator glowing, industrial automation equipment in the background, cool lighting, high detail, no text, no watermark."
 pendahuluan: "Power supply atau catu daya adalah perangkat yang mengubah arus listrik dari satu bentuk ke bentuk lain sesuai kebutuhan peralatan. Tugas paling umumnya mengubah arus AC dari jaringan listrik menjadi arus DC yang dibutuhkan sebagian besar perangkat elektronik. Tanpa power supply, perangkat modern tidak bisa bekerja dengan aman dan stabil."
+meta_description: "Power supply atau catu daya: tujuan utama mengubah AC ke DC, perannya di mesin industri, dan cara power supply dibuat agar stabil."
 ---
 
 ## Tujuan Utama Power Supply

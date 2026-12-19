@@ -1,11 +1,12 @@
 ---
 title: "Mengatasi Gangguan Noise Pemicu Thyristor Infineon eTD630N16"
 slug: "mengatasi-gangguan-noise-pemicu-thyristor-infineon-etd630n16"
-long_title: "Mengatasi Gangguan Noise EMI Pemicu Thyristor Infineon eTD630N16P60 SFH756V"
+long_title: "Mengatasi Gangguan Noise Pemicu Thyristor Infineon eTD630N16"
 date: "2026-10-27T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/mengatasi-gangguan-noise-pemicu-thyristor-infineon-etd630n16_poco.webp"
 pendahuluan: "Simak penyebab misfire thyristor daya akibat noise EMI dan solusi isolasi serat optik SFH756V pada Infineon eTD630N16P60. Konsultasi Alfa Elektrindo Batam."
+meta_description: "Penyebab misfire thyristor Infineon eTD630N16P60 akibat noise EMI dan solusi isolasi serat optik SFH756V, plus arsitektur modul ECOBLOCK."
 img_prompt: "High-power industrial electrical cabinet showing technician inspecting Infineon ECOBLOCK thyristor modules with fiber optic cables and busbars."
 ---
 

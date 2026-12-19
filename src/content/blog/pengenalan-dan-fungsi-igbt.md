@@ -1,12 +1,13 @@
 ---
 title: "IGBT dan Fungsinya"
 slug: "pengenalan-dan-fungsi-igbt"
-long_title: "Pengenalan dan Fungsi IGBT"
+long_title: "Pengenalan dan Fungsi IGBT: Komponen Semikonduktor Daya"
 date: "2024-02-29T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg31HcwPlMUadPe9bI7SHn67OBp1TQHwVHM37eSz6BHkWp_F4cNHNK9NhGQEcLMk0AzGbieXpT6qBDp8QHZlSnb_h4Kepw8U-G6Hjz-Y-mmoEKJj5ILHTfx5QdLdHxRCWJ-9XVEuIdax_02LW6f8UDqcoNcZgI7Z47-DTkSv9DKEPao-CPLDARMxXvzwsUM/s600/pengenalan-dan-fungsi-igbt.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. Close-up of an IGBT power module and discrete IGBT TO-247 transistors on a workbench, multimeter test probe touching one component, blurred power electronics lab with capacitors in the background, blue accent lighting, high detail, no text, no watermark."
 pendahuluan: "IGBT atau Insulated Gate Bipolar Transistor adalah komponen semikonduktor yang menggabungkan kemudahan kontrol MOSFET dengan kemampuan arus besar dari transistor bipolar (BJT). Sejak populer di era 1980-an, IGBT menjadi pilihan utama untuk aplikasi daya tinggi seperti pengendali motor, inverter, dan konverter daya."
+meta_description: "Pengenalan dan fungsi IGBT: struktur dan cara kerja, tipe yang perlu diketahui, perbandingan dengan MOSFET, dan aplikasinya di daya tinggi."
 ---
 
 ## Struktur dan Cara Kerja

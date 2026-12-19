@@ -1,12 +1,13 @@
 ---
 title: "EATON BUSSMAN"
 slug: "perusahaan-eaton-bussmann-pelopor-perlindungan-sirkuit-listrik"
-long_title: "Perusahaan Eaton Bussmann: Pelopor Perlindungan Sirkuit Listrik"
+long_title: "Perusahaan Eaton Bussmann: Pelopor Perlindungan Sirkuit"
 date: "2024-07-17T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEive5PYb-JLFYQlZDbU1HPKfb0FiREOyYr7F-ifzRPwpyxJbzkTY5Wr1_QTEwSQ-EXc0UOIIuF-iHgT3I8E133XKJHiw34CjQlU8ZWBeEoekt3pqOGdyT0RE9-hTPjuztlo8nMLjpggfMW5tC4_hAc4QaOHQB_lmWPiRDDlBaSTjVBukJTWGZBOnRWb58y4/s600/perusahaan-eaton-bussmann-pelopor-perlindungan-sirkuit-listrik.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. An array of Eaton Bussmann industrial fuses: high-speed fuses, cartridge fuses, and fuse blocks mounted in a grey electrical panel, visible part numbers, cool lighting, high detail, no text, no watermark."
 pendahuluan: "Eaton Bussmann adalah salah satu nama yang paling sering ditemui saat membicarakan sekring industri. Berdiri tahun 1914 di St. Louis, Missouri, oleh dua bersaudara Al dan Otto Bussmann dengan nama Bussmann Manufacturing, perusahaan ini tumbuh menjadi standar global untuk perlindungan sirkuit."
+meta_description: "Perusahaan Eaton Bussmann: sejarah dari bengkel kecil pada 1914 sampai standar global perlindungan sirkuit, produk utama, dan penggunaannya."
 ---
 
 ## Sejarah dari Bengkel Kecil sampai Bagian dari Eaton

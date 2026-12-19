@@ -1,12 +1,13 @@
 ---
 title: "Mengoptimalkan Efisiensi Daya dengan STGSB200M65DF2AG"
 slug: "mengoptimalkan-efisiensi-daya-dengan-stgsb200m65df2ag-igbt-berkinerja-tinggi-untuk-aplikasi-industri-dan-otomotif"
-long_title: "Mengoptimalkan Efisiensi Daya dengan STGSB200M65DF2AG: IGBT Berkinerja Tinggi untuk Aplikasi Industri dan Otomotif"
+long_title: "Mengoptimalkan Efisiensi Daya dengan IGBT STGSB200M65DF2AG"
 date: "2025-02-16T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjxAwBtJUmb9KCDZkQv5hM5wvWjwvuLynX53WnZ8hGAO1WKLEGDP1Ined3MnrgPoqxp2UFCC2uAmtaQhdv93eazJY1oKdEICayg4jWZXDDOEUQVYNUDC2r6qx4Ai-c0ZddDIqSVpw0olDk9Mc-uxmuuOJ8on-qXeAEjX0sgYPl2WfQo0Rkd0tu71GtFtviR/s600/bc78657da1fd98ab21fbfe086f336a64_high.webp"
 img_prompt: "Photorealistic wide 16:9 product photography. An STGSB200M65DF2AG IGBT power module in an ACEPACK SMIT package mounted on a copper heatsink, internal DBC substrate structure partially visible, electrical leads connected to an inverter circuit board, clean high-tech workbench lighting, high detail, no text, no watermark."
 pendahuluan: "Efisiensi daya dan keandalan komponen menjadi faktor utama di sektor industri dan otomotif. Salah satu komponen yang menentukan efisiensi konversi daya adalah Insulated Gate Bipolar Transistor (IGBT). Untuk aplikasi daya tinggi yang menuntut performa ketat, modul STGSB200M65DF2AG dari STMicroelectronics menjadi salah satu pilihan utama di pasar."
+meta_description: "Modul IGBT STGSB200M65DF2AG dari STMicroelectronics: teknologi, fitur utama, keunggulan di aplikasi daya tinggi, dan penerapannya di industri."
 ---
 
 ## Teknologi dan Fitur Utama

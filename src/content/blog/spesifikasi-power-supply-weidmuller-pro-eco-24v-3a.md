@@ -6,6 +6,7 @@ date: "2026-10-29T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/spesifikasi-power-supply-weidmuller-pro-eco-24v-3a_poco.webp"
 pendahuluan: "Power supply Weidmuller PRO ECO 72W 24V 3A dengan nomor order 1469470000 menawarkan kestabilan tegangan tinggi untuk panel kontrol otomasi pabrik."
+meta_description: "Spesifikasi power supply Weidmuller PRO ECO 72W 24V 3A nomor order 1469470000: desain kompak, fleksibilitas tegangan input, dan diagnostik visual."
 ---
 
 Modul catu daya [Weidmuller PRO ECO 72W 24V 3A 1469470000](/part/weidmuller-pro-eco-72w-24v-3a-1469470000/) merupakan unit switch-mode power supply yang dirancang untuk instalasi rel TS 35 pada lemari kontrol industri. Kestabilan suplai DC 24 volt sangat menentukan kelancaran operasional PLC, transmitter instrumen, dan rangkaian modul kendali. Gangguan suplai daya akibat penurunan tegangan seketika atau panas berlebih di dalam kabinet sering menjadi akar persoalan mesin mendadak berhenti.

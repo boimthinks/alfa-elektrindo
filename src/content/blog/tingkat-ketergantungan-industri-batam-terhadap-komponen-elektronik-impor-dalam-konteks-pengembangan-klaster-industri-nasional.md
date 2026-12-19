@@ -1,12 +1,13 @@
 ---
 title: "Ketergantungan Industri Batam terhadap Komponen Elektronik Impor"
 slug: "tingkat-ketergantungan-industri-batam-terhadap-komponen-elektronik-impor-dalam-konteks-pengembangan-klaster-industri-nasional"
-long_title: "Tingkat Ketergantungan Industri Batam terhadap Komponen Elektronik Impor dalam Konteks Pengembangan Klaster Industri Nasional"
+long_title: "Ketergantungan Industri Batam pada Komponen Elektronik Impor"
 date: "2025-02-19T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjumgD6ibh4-2pfKidlIKVlSWqTVaOdAvk7rnw5hQo-oMKcnZ8ccb2BkI3M-Y4osCbCyJ1OTmdzoiUDjsh0ZYq46RMkj1WVaP7cZs7f7CVNL5NDo1D0DEBCLZoPHY84OKCmborzc9030Z5c7DrYG5VSQJV65prH5tWE-nkBXx_26zkl8HvQTs_R_UYcqL2o/s600/tingkat-ketergantungan-industri-batam-terhadap-komponen-elektronik-impor-dalam-konteks-pengembangan-klaster-industri-nasional.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. Wide view of an electronics manufacturing facility in Batam Indonesia, factory buildings and a busy port with cargo ships and shipping containers, emphasizing industrial import and export logistics, clear sky, high detail, no text, no watermark."
 pendahuluan: "Batam tumbuh menjadi salah satu pusat industri elektronik strategis di Indonesia. Berstatus kawasan perdagangan bebas, kota ini menarik banyak perusahaan manufaktur yang memanfaatkan kemudahan impor dan lokasinya di jalur pelayaran internasional. Namun di balik pertumbuhannya, ada tantangan struktural yang belum tuntas: ketergantungan yang tinggi pada komponen elektronik impor."
+meta_description: "Ketergantungan industri Batam pada komponen elektronik impor: klaster industri elektronik, penyebab ketergantungan, dan dampaknya pada daya saing."
 ---
 
 ## Klaster Industri Elektronik di Batam

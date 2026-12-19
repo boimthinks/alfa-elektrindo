@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjf6of81m1nClb6a5OEIN8NGrZvvmxmlhR8SMl-BfjB_AsU405dTolZB2GJpvikMvfBabQFe9j6Vsx8tfeWFkFAlsCbvwWjT2RoGMLGc6axzfT6ZLEDBNg60dugHiI_-Q36uqK-SUgg_cqVc7EF1iAzN3iHosDUoTZv3gmIbCE9b42fAbMxt6Rx0p2U4U8O/s600/datasheet-komponen-langka-solusi-untuk-mesin-usang.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. An Indonesian engineer's hands holding a yellowed vintage semiconductor datasheet with schematic diagrams next to old through-hole electronic components on a workbench, vintage industrial machinery partially visible in a blurred background, warm dramatic lighting, high detail, no text, no watermark."
 pendahuluan: "Mesin tua di pabrik sering menjadi aset yang sulit dilepas. Perawatannya terbilang murah dan hasilnya sudah terbukti bertahun-tahun, sampai satu komponen di dalamnya rusak dan ternyata tidak ada penggantinya di pasaran. Situasi seperti ini membuat downtime berlarut-larut, padahal solusinya sebenarnya bisa dimulai dari selembar dokumen yang sering dilupakan: datasheet."
+meta_description: "Mesin usang butuh komponen langka. Pelajari cara memakai datasheet sebagai peta jalan untuk mencari komponen pengganti agar downtime tidak berlarut."
 ---
 
 ## Kenapa Komponen Langka Menjadi Masalah

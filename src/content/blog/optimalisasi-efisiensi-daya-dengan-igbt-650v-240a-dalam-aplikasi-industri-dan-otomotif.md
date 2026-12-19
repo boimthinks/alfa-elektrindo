@@ -1,12 +1,13 @@
 ---
 title: "IGBT 650V 240A dalam Industri dan Otomotif"
 slug: "optimalisasi-efisiensi-daya-dengan-igbt-650v-240a-dalam-aplikasi-industri-dan-otomotif"
-long_title: "Optimalisasi Efisiensi Daya dengan IGBT 650V 240A dalam Aplikasi Industri dan Otomotif"
+long_title: "Optimasi Efisiensi Daya dengan IGBT 650V 240A di Industri"
 date: "2025-02-16T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipToo1LrKSfWf5D0WU6cuYdVmceX67X6hNP388MhlduIo1PdKZAOHIadQHaugAyfw9Lnr4xRI9AnOriDOueEyMAjqnRtCwHiLPonJ70EOaIagPhcQlvdnqJgNchsipTX6JE2rtKhpv5Q5xZvPLg8vHA_GjK3P1MsfMp96HPerXLsgZsJjzZQ9OKZ6-qvs_/s600/optimalisasi-efisiensi-daya-dengan-igbt-650v-240a-dalam-aplikasi-industri-dan-otomotif.webp"
 img_prompt: "Photorealistic wide 16:9 product photography. An IGBT power module in a SOT-227 package mounted on an aluminum heatsink with copper baseplate and screw terminals, inside an inverter drive housing, glowing blue accent lighting, high detail, no text, no watermark."
 pendahuluan: "IGBT (Insulated Gate Bipolar Transistor) menggabungkan keunggulan kontrol MOSFET dengan kemampuan arus besar dari transistor bipolar. Kombinasi ini memungkinkan IGBT menangani beban daya tinggi dengan efisiensi yang baik. Salah satu spesifikasi yang banyak dipakai di industri adalah IGBT dengan tegangan 650 volt dan arus 240 ampere."
+meta_description: "Optimasi efisiensi daya dengan IGBT 650V 240A: keunggulan, spesifikasi utama, dan aplikasi di lapangan untuk industri serta otomotif."
 ---
 
 ## Keunggulan IGBT 650V 240A

@@ -1,12 +1,13 @@
 ---
 title: "Kebutuhan Komponen Elektronik Industri di Karawang"
 slug: "komponen-elektronik-yang-paling-dibutuhkan-untuk-perawatan-mesin-pabrik-di-karawang"
-long_title: "Komponen Elektronik yang Paling Dibutuhkan untuk Perawatan Mesin Pabrik di Karawang"
+long_title: "Komponen Elektronik Paling Dibutuhkan untuk Perawatan Mesin"
 date: "2025-02-17T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg4sfbyCsVLMMMw0UTn5S1-qtoPv-cDqj_6wxs8Kx51roJp75_pJm2Yj-HRRhLJSAEIRyGvdVUOR9EsQAc2NheEofY5HzB09Oc5vO6g-s-prkllump8pdiD2klAJcnevwlOsjSmk5j19haADh39mswnQaOcntw31esjVoRMCsrpOclK9WGf9qRAeP9x5aYQ/s600/152b8ef5d0d04d7d9436e585f621e024_high.webp"
 img_prompt: "Photorealistic wide 16:9 industrial photography. An Indonesian industrial electrical technician's tool tray with replacement parts on a factory floor: Semikron IGBT module, SICK photoelectric sensor, Bussmann fuses, power supply unit, and multimeter, Karawang automotive factory line blurred in the background, sharp details, no text, no watermark."
 pendahuluan: "Kawasan industri Karawang adalah salah satu pusat manufaktur terbesar di Indonesia. Pabrik otomotif, tekstil, dan elektronik beroperasi dalam shift panjang yang menuntut mesin terus menyala. Dalam kondisi kerja seberat ini, beberapa komponen elektronik menjadi bagian yang paling sering diganti saat perawatan dan perbaikan darurat."
+meta_description: "Komponen elektronik yang paling sering diganti saat perawatan mesin pabrik di Karawang: modul IGBT, sensor, dan power supply industri."
 ---
 
 ## Modul IGBT untuk Kontrol Daya

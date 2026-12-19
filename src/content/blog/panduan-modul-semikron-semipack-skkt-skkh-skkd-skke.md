@@ -1,11 +1,12 @@
 ---
 title: "Panduan Modul Semikron SEMIPACK SKKT SKKH SKKD SKKE"
 slug: "panduan-modul-semikron-semipack-skkt-skkh-skkd-skke"
-long_title: "Panduan Modul Semikron SEMIPACK: Membedakan Fungsi SKKT, SKKH, SKKD, dan SKKE"
+long_title: "Panduan Modul Semikron SEMIPACK: Membedakan SKKT dan SKKH"
 date: "2026-10-22T08:30:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/panduan-modul-semikron-semipack-skkt-skkh-skkd-skke_poco.webp"
 pendahuluan: "Pelajari perbedaan modul Semikron SEMIPACK SKKT, SKKH, SKKD, SKKE, serta modul proteksi SKVC di industri. Konsultasi stok di Alfa Elektrindo Batam."
+meta_description: "Panduan modul Semikron SEMIPACK: perbedaan SKKT, SKKH, SKKD, SKKE dan modul proteksi SKVC, plus matriks spesifikasi untuk seleksi cepat."
 img_prompt: "Photorealistic industrial workbench photograph of electrical engineering technician testing Semikron SEMIPACK thyristor and diode modules on aluminum heatsink with digital multimeter."
 ---
 

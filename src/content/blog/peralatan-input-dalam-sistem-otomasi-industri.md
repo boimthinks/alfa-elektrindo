@@ -1,12 +1,13 @@
 ---
 title: "Peralatan Input"
 slug: "peralatan-input-dalam-sistem-otomasi-industri"
-long_title: "Peralatan Input dalam Sistem Otomasi Industri"
+long_title: "Peralatan Input dalam Sistem Otomasi Industri dan Fungsinya"
 date: "2024-02-25T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgSJG4LGe6IoV3nYJ_VSt5v1U82FDETYgNw7w1l3jK_EysKfMjAyEi_8p5veZKhO0zVW3mwy4VoDeqPInxsF2XqKHgsBUnc-diwTVpTkYEhXONVy93khLUNunsRXcL7W4KF1w9FP178GhIn-NWmE2NYDut8jAwjOokFTSagJTyc9hsRfOGVSkl7L6O3JhNP/s600/peralatan-input-dalam-sistem-otomasi-industri.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A row of industrial input devices mounted along an automated production line: a temperature sensor with thermocouple, a pressure transmitter, a humidity sensor, and a motion sensor, with wires leading to a PLC cabinet, bright factory lighting, high detail, no text, no watermark."
 pendahuluan: "Sensor adalah mata dari sistem otomasi industri. Peralatan input ini mendeteksi dan mengukur parameter fisik di lingkungan produksi, lalu mengirim datanya ke kontroler. Tanpa peralatan input yang akurat, PLC dan sistem kontrol hanya bekerja dari informasi yang keliru, dan kualitas proses produksi ikut turun."
+meta_description: "Peralatan input dalam sistem otomasi industri: jenis sensor paling umum, perannya menjaga proses, dan cara integrasi ke kontroler PLC."
 ---
 
 ## Jenis-Jenis Sensor yang Paling Umum

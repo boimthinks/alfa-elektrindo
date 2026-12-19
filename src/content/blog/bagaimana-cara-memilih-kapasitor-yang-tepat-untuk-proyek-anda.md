@@ -1,12 +1,13 @@
 ---
 title: "Memilih Kapasitor"
 slug: "bagaimana-cara-memilih-kapasitor-yang-tepat-untuk-proyek-anda"
-long_title: "Bagaimana Cara Memilih Kapasitor yang Tepat untuk Proyek Anda?"
+long_title: "Cara Memilih Kapasitor yang Tepat untuk Proyek Elektronik"
 date: "2025-03-09T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQ4bMJIagQrAILJkXbKHsVhRipnOYv96i-_bKt0co-quCfhpnx5sh3tjz_FlEjFxA33iR6cIvxi9AlQ1DjPkDPGAYxzY4IiFRwX6hbXrGPiDjxH0yPsNV6llwI1KJVy3-gQnlI4tboaMOlCrTnuC0QnId0lfyj9lYI1fmjDmTtLzFux7yNA14-QtkADk9N/s600/bagaimana-cara-memilih-kapasitor-yang-tepat-untuk-proyek-anda.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. Various electronic capacitors arranged on a workbench: ceramic disc capacitors, blue aluminum electrolytic capacitors, tantalum capacitors, and film capacitors, with a multimeter and an open datasheet beside them, blurred electronics workbench in the background, warm lighting, shallow depth of field, high detail, no text, no watermark."
 pendahuluan: "Kapasitor tampak seperti komponen sepele, padahal sirkuit yang mati mendadak sering berawal dari kapasitor yang salah pilih. Komponen kecil ini bekerja menstabilkan daya, menyaring noise, dan menyimpan energi. Di mesin industri, kapasitor elektrolit pada power supply drive atau filter DC bisa menentukan apakah satu baris produksi jalan atau berhenti. Memilihnya tidak bisa sekadar mengambil yang termurah dari rak."
+meta_description: "Cara memilih kapasitor yang tepat untuk proyek elektronik: fungsi, jenis kapasitor umum, langkah memilih, dan jebakan yang sering terjadi."
 ---
 
 ## Apa Itu Kapasitor dan Perannya

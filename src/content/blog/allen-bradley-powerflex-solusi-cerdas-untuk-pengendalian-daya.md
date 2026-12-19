@@ -1,12 +1,13 @@
 ---
 title: "Allen-Bradley PowerFlex"
 slug: "allen-bradley-powerflex-solusi-cerdas-untuk-pengendalian-daya"
-long_title: "Allen-Bradley PowerFlex: Solusi Cerdas untuk Pengendalian Daya"
+long_title: "Allen-Bradley PowerFlex: Solusi Cerdas Pengendalian Daya"
 date: "2025-03-06T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikHlWG9bnXKnYO7pPZ_W_plPcT6anl61UdvixoPqy7j-Gp92BZsKnuD4W863MuQ5_RxzGYj6cotnTs86BdwsMvL8abhdzI51_qFLwMksjYrY0Yb7mR14-6wBa-uLitWgXmHADd8XX5tBjueERHRdAaQPRd_KdDUZHphaXyBS4eY4jepJ58F_Bj3TaHaKM1/s600/allen-bradley-powerflex-solusi-cerdas-untuk-pengendalian-daya.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. Front panel of a modern variable frequency drive (VFD) with a backlit display and keypad inside an open industrial electrical cabinet, neat color-coded wiring, glowing blue LED indicators, blurred factory floor with conveyor and electric motor in the background, dramatic industrial lighting, high detail, no text, no watermark."
 pendahuluan: "Motor listrik yang dikendalikan dengan baik hampir selalu menjadi dasar pabrik yang efisien. Salah satu perangkat yang paling banyak dipakai untuk itu adalah keluarga VFD Allen-Bradley PowerFlex dari Rockwell Automation. Drive ini mengatur kecepatan dan torsi motor dengan menyesuaikan frekuensi dan voltase yang masuk, dan efeknya langsung terlihat pada konsumsi listrik serta umur peralatan."
+meta_description: "Mengenal keluarga VFD Allen-Bradley PowerFlex: varian, fitur, manfaat konsumsi listrik, dan penerapannya di lantai produksi pabrik."
 ---
 
 ## Varian PowerFlex dan Fungsinya

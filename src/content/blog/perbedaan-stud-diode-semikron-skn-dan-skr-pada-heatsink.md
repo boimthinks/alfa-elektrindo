@@ -1,11 +1,12 @@
 ---
 title: "Perbedaan Stud Diode Semikron SKN dan SKR pada Heatsink"
 slug: "perbedaan-stud-diode-semikron-skn-dan-skr-pada-heatsink"
-long_title: "Membedakan Polaritas Stud Diode Semikron SKN dan SKR agar Heatsink Tidak Short Circuit"
+long_title: "Beda Polaritas Stud Diode Semikron SKN dan SKR pada Heatsink"
 date: "2026-11-05T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/perbedaan-stud-diode-semikron-skn-dan-skr-pada-heatsink_poco.webp"
 pendahuluan: "Panduan membedakan polaritas stud diode Semikron SKN dan SKR pada heatsink penyearah industri guna mencegah hubung singkat dan kerusakan wafer silikon."
+meta_description: "Beda polaritas stud diode Semikron SKN dan SKR pada heatsink: anatomi kemasan, nomenklatur seri, dan pengujian lapangan dengan multimeter."
 img_prompt: "Industrial electrician testing Semikron stud rectifier diode SKN and SKR polarity with digital multimeter on an aluminum heatsink assembly in power panel workshop."
 ---
 

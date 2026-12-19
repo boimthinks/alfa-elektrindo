@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9aiqqMyWn8rfMH4D8ovnh70I35QgVwORludqQeeLfSeXaxN9f15ns0FSPpMolhnozD9qGCHRLguDeenykGoXeiDW1tq-j4Rdc693YnwPYQ8y0G-gsyeJwmhHxWJ58aVbDFaiGylyODtJHz3spECJjsZ29IxWgpKI5wqF004kD8slJHjmRXQaM-vxo-HiS/s600/5-sensor-sick-yang-wajib-dimiliki-untuk-industri-otomasi.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. Five industrial sensors arranged on a factory workbench: a photoelectric sensor emitting a red light beam, inductive proximity sensors, a compact machine vision camera, a rotary encoder, and a red laser safety scanner, blurred automated conveyor line in the background, bright workshop lighting, high detail, no text, no watermark."
 pendahuluan: "Sensor adalah mata dari sistem otomasi. Tanpa sensor yang tepat, PLC hanya menerima data kosong, lini produksi berhenti, atau lebih parah lagi menghasilkan produk cacat tanpa ada yang menyadarinya. SICK adalah salah satu produsen sensor industri asal Jerman yang cukup banyak dipakai di pabrik otomasi di Indonesia, termasuk di Batam. Lima keluarga sensor dari SICK berikut yang paling sering diminta pelanggan kami, beserta cara kerjanya masing-masing."
+meta_description: "5 keluarga sensor SICK yang paling sering dipakai pabrik otomasi: fotolistrik, proximity, vision, encoder, dan sensor mutu untuk lini produksi."
 ---
 
 ## 1. Sensor Fotolistrik untuk Deteksi dan Penghitungan

@@ -1,12 +1,13 @@
 ---
 title: "Era Baru Otomasi Industri"
 slug: "era-baru-otomasi-industri-teknologi-yang-mengubah-cara-kerja-pabrik-di-indonesia"
-long_title: "Era Baru Otomasi Industri: Teknologi yang Mengubah Cara Kerja Pabrik di Indonesia"
+long_title: "Era Baru Otomasi Industri: Teknologi yang Mengubah Pabrik"
 date: "2025-02-25T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeo9WTgkrPEClY8mYe6Ue-otqdQmjZOjwYPau_Ic0xqo5P1-KsIL2NowyciQUPItiq1Mh0zgHecqDZqnkFqe3xDehc9XoZzUOfppsjXKd0IRLDEBb-ARCuwtaKqT76k616U5xvqHcM4C1DXasmjj6iO1zlqUGJKYLDyVPCnpjgJFPGmwNfV-lLvVklaFNK/s600/era-baru-otomasi-industri-teknologi-yang-mengubah-cara-kerja-pabrik-di-indonesia.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A modern Indonesian factory floor with robotic arms and conveyor systems working on a production line, an Indonesian engineer holding a tablet supervising the machines, daylight from industrial windows, dynamic composition, high detail, no text, no watermark."
 pendahuluan: "Otomasi industri di Indonesia sedang berpindah dari mesin yang dioperasikan manual ke sistem yang bisa bekerja sendiri. Mesin tidak lagi sekadar menjalankan perintah tetap, tapi bisa memantau kondisinya sendiri, mendeteksi masalah lebih awal, dan menyesuaikan proses produksi secara real-time. Perubahan ini didorong kebutuhan menekan biaya, menjaga kualitas, dan bersaing dengan produk impor."
+meta_description: "Era baru otomasi industri di Indonesia: dari mesin manual ke sistem yang bisa memantau diri sendiri, dan komponen yang menggerakkannya."
 ---
 
 ## Dari Manual ke Sistem yang Bisa Berpikir

@@ -1,11 +1,12 @@
 ---
 title: "Surge Protector MTL dan Cara Memilihnya untuk Loop 4-20 mA"
 slug: "surge-protector-mtl-loop-instrumen-4-20-ma"
-long_title: "Membedakan Surge Protector MTL TP48 dan SD Series pada Panel Instrumen 4-20 mA"
+long_title: "Membedakan Surge Protector MTL TP48 dan SD Series di 4-20 mA"
 date: "2026-11-11T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/surge-protector-mtl-loop-instrumen-4-20-ma_poco.webp"
 pendahuluan: "Panduan memilih surge protector MTL TP48 dan SD series untuk melindungi loop instrumen 4-20 mA dari surja induksi kabel lapangan di area pabrik."
+meta_description: "Panduan memilih surge protector MTL TP48 dan SD series untuk melindungi loop instrumen 4-20 mA dari surja induksi kabel lapangan di pabrik."
 img_prompt: "Industrial instrument technician inspecting MTL surge protection modules mounted on DIN rail inside a marshalling panel, with 4-20 mA loop wiring and green earth bar visible, realistic industrial photography."
 ---
 

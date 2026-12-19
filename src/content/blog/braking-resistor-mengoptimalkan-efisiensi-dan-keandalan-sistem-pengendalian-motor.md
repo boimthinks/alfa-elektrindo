@@ -1,12 +1,13 @@
 ---
 title: "Braking Resistor"
 slug: "braking-resistor-mengoptimalkan-efisiensi-dan-keandalan-sistem-pengendalian-motor"
-long_title: "Braking Resistor: Mengoptimalkan Efisiensi dan Keandalan Sistem Pengendalian Motor"
+long_title: "Braking Resistor: Efisiensi dan Keandalan Pengendalian Motor"
 date: "2024-07-17T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbQvws_JUUktE-re14C04YKvB3UdnGrTABVXX559QP-FG7aavugQGvLstpl3gYj5dwim_3VwlWUoVs_0srLLbDJkULVOWNHzvIZTqub_NdikjlNwdavP-5-1ThFkgybxMbMP54nxstzyQndv0dyNrDSI35hDOR3pyVkKSJxq6WXvbsMzdDL0zWoGGsPQ_B/s600/braking-resistor-mengoptimalkan-efisiensi-dan-keandalan-sistem-pengendalian-motor.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A large wire-wound braking resistor with heat-dissipating fins mounted on the inside of a motor drive cabinet, electrical terminals and a warning label visible, glowing LED on the drive beside it, blurred industrial background, cool dramatic lighting, high detail, no text, no watermark."
 pendahuluan: "Saat motor listrik diperlambat atau dihentikan, energi kinetik yang dikandungnya tidak hilang begitu saja. Energi itu kembali ke sistem dalam bentuk tegangan lebih yang bisa mengganggu drive dan komponen elektronik di sekitarnya. Braking resistor ada untuk menangkap energi berlebih tersebut dan membuangnya sebagai panas."
+meta_description: "Braking resistor menangkap energi kinetik saat motor diperlambat agar tidak mengganggu drive. Simak cara kerja, keunggulan, dan cara memilihnya."
 ---
 
 ## Kenapa Pengereman Membutuhkan Resistor

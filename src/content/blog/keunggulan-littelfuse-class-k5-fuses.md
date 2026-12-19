@@ -1,12 +1,13 @@
 ---
 title: "Class K5 Fuses"
 slug: "keunggulan-littelfuse-class-k5-fuses"
-long_title: "Keunggulan Littelfuse Class K5 Fuses"
+long_title: "Keunggulan Littelfuse Class K5 Fuses untuk Panel Listrik"
 date: "2023-11-04T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaeyRUm6pQlYozfJGVLRznhSy3NCZLeDa7ZehW5ppoCRzrCSVvARyjnqa3My4o2GOsodueTAQ-jmg-E3OeeYjjSxgSEknQBRw0VNZysLAOyz4bLH2bFgH5vDYvK0FGdhnR6A5A7N3QfahmZdob7WoDs2XkL_JYygsW12x7LTZ27L66lZJEL-yOFLx4AgQ6/s600/Class%20K5%20Fuses.webp"
 img_prompt: "Photorealistic wide 16:9 product photograph of Littelfuse-style K5 cartridge fuses arranged on a workbench in an industrial control environment, cylindrical fuse cartridges with metal end caps beside a multimeter testing a fuse holder, blurred electrical panel in the background, cool lighting, high detail, no text, no watermark."
 pendahuluan: "Sekring adalah pengaman sirkuit yang paling sederhana sekaligus paling penting. Tugasnya memutus aliran listrik saat terjadi arus berlebihan atau korsleting. Kalau sekring tidak bekerja, yang terbakar bukan hanya satu komponen, tapi bisa seluruh panel dan peralatan yang terhubung. Kelas K5 dari Littelfuse menjadi salah satu pilihan umum untuk proteksi sirkuit karena kemampuan interruptinya yang tinggi dengan harga yang relatif terjangkau."
+meta_description: "Keunggulan kelas K5 dari Littelfuse: kemampuan interrupti tinggi, seri NLS 600 volt dan NLN 250 volt, serta perlindungan panel industri."
 ---
 
 ## Apa Itu Kelas K5

@@ -1,12 +1,13 @@
 ---
 title: "PLC ABB Merevolusi Industri"
 slug: "bagaimana-plc-abb-merevolusi-proses-industri"
-long_title: "Bagaimana PLC ABB Merevolusi Proses Industri"
+long_title: "Bagaimana PLC ABB Merevolusi Proses Industri dan Otomasi"
 date: "2025-04-17T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg6-kJrJbkwhJEgGp40gFJn37yXXXNVMOIBpcvrHgDf8KZyrpKtuSz2CZa1KFcpW1niCzQSMbmC-kfKuIVDWHbJs25hJL5sPeLHTHGW60K7anqpwz6BFxq5YC4AlqqXna9HjW8MsoVnHpsJGJLxYhg-K6F86HYJoBJvifymyNljOpztpBOO1NOZUmAXNmbZ/s600/bagaimana-plc-abb-merevolusi-proses-industri.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. An Indonesian engineer in a clean factory environment programming an ABB AC500 PLC inside a control cabinet, a rugged laptop displaying ladder logic software, glowing green and orange status LEDs on the PLC modules, modern industrial factory in the background, sharp detail, no text, no watermark."
 pendahuluan: "Di balik mesin pabrik yang bergerak sinkron dan proses produksi yang berjalan tanpa henti, ada Programmable Logic Controller (PLC) yang bekerja sebagai otak kendali. PLC ABB adalah salah satu pilihan yang paling banyak dipakai di sektor manufaktur, energi, dan logistik karena arsitekturnya yang modular dan tahan banting."
+meta_description: "Bagaimana PLC ABB menjadi otak kendali pabrik: arsitektur modular, konektivitas standar terbuka, dan efisiensi pengendalian konsumsi energi."
 ---
 
 ## Fondasi Otomasi dengan PLC ABB

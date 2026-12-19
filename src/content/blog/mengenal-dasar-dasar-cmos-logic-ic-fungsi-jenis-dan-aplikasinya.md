@@ -1,12 +1,13 @@
 ---
 title: "CMOS Logic IC"
 slug: "mengenal-dasar-dasar-cmos-logic-ic-fungsi-jenis-dan-aplikasinya"
-long_title: "Mengenal Dasar-Dasar CMOS Logic IC: Fungsi, Jenis, dan Aplikasinya"
+long_title: "Mengenal Dasar-Dasar CMOS Logic IC: Fungsi dan Jenisnya"
 date: "2025-02-10T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7HQIBM0-VUBvrhfk7gHChxwRZYa9BscRdmMEEvVa5I3rh0RwIef4dYGkaAGC5Bkae7_Na5-q_Jg4K9gUngzqA8Xvt0l0r9qCzFZ2_BxewtlazmiQNmLj1Y59iSEgsxzmRKzlcYQs46JKJHuqZDo_QQU09b-2Hcyl9FkLT_TR0j-WUkG8mo2Jf2tom-XlI/s600/mengenal-dasar-dasar-cmos-logic-ic-fungsi-jenis-dan-aplikasinya.webp"
 img_prompt: "Photorealistic wide 16:9 macro photograph of CMOS logic IC integrated circuits in DIP and SMD packages on a green printed circuit board, close-up of IC marking and pins, an Indonesian engineer's hand using tweezers to place one IC, workbench with oscilloscope in the background, high detail, no text, no watermark."
 pendahuluan: "CMOS (Complementary Metal-Oxide-Semiconductor) adalah teknologi yang dipakai untuk membuat logic IC, yaitu chip yang menjalankan operasi logika dasar pada sinyal digital. Nilai sinyal ini hanya dua: high (1) dan low (0). Berbagai operasi seperti AND, OR, NAND, dan NOT dijalankan di dalam chip sekecil ini. CMOS menjadi pilihan utama karena konsumsi dayanya rendah dan kecepatannya tinggi."
+meta_description: "Mengenal CMOS logic IC: fungsi, jenis seperti AND, OR, NAND, dan NOT, perbedaan TTL, CMOS, dan BiCMOS, serta aplikasinya di rangkaian digital."
 ---
 
 ## Jenis Logic IC dan Kemampuan Dasarnya

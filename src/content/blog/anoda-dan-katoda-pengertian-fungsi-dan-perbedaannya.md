@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTbElZ6YiZ_mK9EH2Bc0j_GG6HjvhhgB4b3E1tlUZzfa0jks1QD_UOOy9fskUj-VmyRZVCdbRZsk1WEk3EkgWLuwwCGif416f6eLGhl08d30utZDjIc-Kl-XSDYZG3GEKxxw-a3dfGHesjMF0TytV-IR-my_z_uJJRkrSvUr52eKOWclYlOx2S33KzZceD/s600/anoda-dan-katoda-pengertian-fungsi-dan-perbedaannya.webp"
 img_prompt: "Photorealistic wide 16:9 technical illustration. A clean 3D render of a battery cell cross-section showing clearly separated anode and cathode terminals with glowing electrons flowing between them, plus a small electroplating setup with metal parts in liquid, dark blue technical background, high detail, no text, no watermark."
 pendahuluan: "Anoda dan katoda adalah dua kata yang muncul di hampir semua buku kimia, tapi jarang dijelaskan dengan contoh yang langsung terasa di dunia komponen elektronik. Padahal kedua elektrode ini ada di baterai yang menghidupkan ponsel Anda, di proses pelapisan logam, sampai di komponen industri seperti kapasitor dan dioda. Memahami keduanya membantu teknisi membaca datasheet dan memasang komponen dengan benar."
+meta_description: "Pengertian anoda dan katoda, perbedaan mendasarnya, contoh reaksi di masing-masing elektrode, dan penerapannya di komponen elektronik seperti dioda."
 ---
 
 ## Perbedaan Mendasar Anoda dan Katoda

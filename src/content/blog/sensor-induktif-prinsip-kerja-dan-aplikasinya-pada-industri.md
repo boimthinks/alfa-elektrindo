@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgTr0f6-MhBjNawPtuXuwvVwG93Rrg1Le_DpZbCn0qhhrJrkZ0LFas4W_jNbflXvZp3CfqW_IjT_VDpO-kGEGObspBAyKszQsSqxC1uEyflEkgkMF7FaAKPatmJdVN0Xj3-QnTbiwx8xyYeAdRgqJCbN2GSAgD5fPFrONNIkGlkusQ-EPxBESvxmRb370XR/s600/sensor-induktif-prinsip-kerja-dan-aplikasinya-pada-industri.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A cylindrical inductive proximity sensor with a glowing LED detecting a metal gear on a machine assembly line, cutaway view showing the internal coil winding, blurred factory background, cool lighting, high detail, no text, no watermark."
 pendahuluan: "Sensor induktif adalah perangkat yang terlihat sederhana tapi memegang peran besar di lini produksi. Ia mendeteksi keberadaan benda logam tanpa menyentuhnya, dan karena tidak ada kontak fisik, sensor ini awet dan toleran terhadap lingkungan pabrik yang keras. Memahami cara kerjanya membantu teknisi memilih sensor yang tepat dan mendiagnosis masalah dengan cepat."
+meta_description: "Sensor induktif: prinsip kerja deteksi logam tanpa sentuhan, keunggulan karena awet, aplikasi di dunia industri, dan tips memilih sensor yang tepat."
 ---
 
 ## Prinsip Kerja Sensor Induktif

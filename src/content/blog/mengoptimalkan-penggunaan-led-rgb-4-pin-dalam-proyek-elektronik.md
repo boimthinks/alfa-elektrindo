@@ -1,12 +1,13 @@
 ---
 title: "Optimalkan LED RGB 4-Pin"
 slug: "mengoptimalkan-penggunaan-led-rgb-4-pin-dalam-proyek-elektronik"
-long_title: "Mengoptimalkan Penggunaan LED RGB 4-Pin dalam Proyek Elektronik"
+long_title: "Mengoptimalkan Penggunaan LED RGB 4-Pin di Proyek Elektronik"
 date: "2025-03-17T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgITfE69AsKknGc5ze2T3ZLlTKZ-spTg73DXSx934HjE6WrV5v4mE8M6OYlpjOVksy4LTDeTb5Z4gjw5BGMbm3GiRsdgRWVUfYafeM9sCJ8zXkuXh9fJZxtzvTBzQ8qhAdI4V_G7mRwcQ2e27ysbsQXNl_XWtLMTfmXsv9Y6GXEfSB334ei0n649MhpzrPG/s600/mengoptimalkan-penggunaan-led-rgb-4-pin-dalam-proyek-elektronik.webp"
 img_prompt: "Photorealistic wide 16:9 photograph of a small breadboard project with a 4-pin RGB LED glowing green connected by jumper wires to an Arduino board, current-limiting resistors in line, blurred electronics workbench with components in the background, warm lighting, high detail, no text, no watermark."
 pendahuluan: "LED RGB 4-pin adalah komponen yang bisa membuat jutaan kombinasi warna dari tiga warna dasar: merah, hijau, dan biru. Karena harganya murah dan mudah dikendalikan, komponen ini dipakai dari proyek hobi sampai indikator status mesin di pabrik. Agar hasilnya maksimal dan komponen tidak cepat rusak, ada beberapa hal teknis yang perlu dipahami."
+meta_description: "Mengoptimalkan penggunaan LED RGB 4-pin: karakteristik komponen, cara mengendalikan warna, dan komponen pendukung yang diperlukan agar awet."
 ---
 
 ## Karakteristik LED RGB 4-Pin

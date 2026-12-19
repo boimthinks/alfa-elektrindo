@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEipiG4y2Cpa3wsUNynwqvkwLuYkoagcJCrGuy2aUwA4PrcmP6HBZnitX48M3ePtq5iHaY4m-lGuC0PFyNHnx8T1uIR9wrN2uY1p4nqtAX2r_brA16qamkm4_tsRpf5kQdZkPZThLljoWZcLZ2uHXplX3lSBpWsY8APaQpTDS5mNqFLKrIr4u1Qga0kPZS1b/s600/mengurai-kerugian-tersembunyi-akibat-downtime-mesin-pabrik.webp"
 img_prompt: "Photorealistic wide 16:9 industrial photograph. A manufacturer's production line at a standstill, an Indonesian engineer inspecting a control panel with a multimeter while conveyor machines are idle, dim factory floor lighting conveying urgency, high detail, no text, no watermark."
 pendahuluan: "Mesin yang berhenti mendadak adalah salah satu kejadian yang paling menekan di lantai pabrik. Dampaknya tidak berhenti pada jalur produksi yang berhenti, tapi menjalar ke jadwal pengiriman, reputasi, dan biaya yang terus berjalan meski tidak ada output. Banyak perusahaan baru menyadari besar kerugiannya setelah downtime selesai, padahal seharusnya sudah bisa dihitung sejak awal."
+meta_description: "Mengurai kerugian tersembunyi akibat downtime mesin pabrik: akar penyebab, kerugian langsung yang bisa dihitung, dan dampak yang sering terlupakan."
 ---
 
 ## Akar Penyebab Downtime

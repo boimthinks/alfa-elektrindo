@@ -1,12 +1,13 @@
 ---
 title: "Omron Mendorong Inovasi di Dunia Elektronik"
 slug: "teknologi-sensor-canggih-dari-omron-mendorong-inovasi-di-dunia-elektronik"
-long_title: "Teknologi Sensor Canggih dari Omron: Mendorong Inovasi di Dunia Elektronik"
+long_title: "Teknologi Sensor Canggih dari Omron untuk Inovasi Elektronik"
 date: "2025-02-27T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOEUr7zCijWErKhj2aOGl39EqTC1fuK12n2nJyvFw8iymaHVHdKvNX9ezSOfCym4S6ESD6wZrDFUhcdV7LrwcgP8nKQifvZUSlPbTvxCDl0ICRB7bdZjHefWS1DH6TiwNubuyImwVEJCYfJiKAF_QkHPEB2xd-xwnFlYawfCCO_dQcAtWvdWzc5H5sj47C/s600/teknologi-sensor-canggih-dari-omron-mendorong-inovasi-di-dunia-elektronik.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. Omron style industrial sensors arranged on a workbench: a photoelectric sensor, an ultrasonic sensor, a MEMS pressure sensor module, and a laser displacement sensor, automated production line blurred in the background, cool lighting, high detail, no text, no watermark."
 pendahuluan: "Omron adalah salah satu nama yang paling sering muncul saat membicarakan sensor industri. Berdiri di Jepang sejak 1933, perusahaan ini berkembang menjadi pemimpin global di bidang otomasi dan sensor. Produknya banyak dipakai di lini produksi di seluruh dunia, termasuk di kawasan industri Indonesia, untuk mendeteksi objek, mengukur jarak, dan menjaga kualitas proses."
+meta_description: "Teknologi sensor Omron: jenis sensor utama, inovasi yang membuatnya lebih cerdas, dan dampaknya di berbagai sektor industri termasuk Indonesia."
 ---
 
 ## Jenis Sensor Utama dari Omron

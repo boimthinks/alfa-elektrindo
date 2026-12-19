@@ -1,11 +1,12 @@
 ---
 title: "Sensor Arus Closed-Loop LEM LF Series Proteksi Inverter"
 slug: "sensor-arus-closed-loop-lem-lf-series-proteksi-inverter"
-long_title: "Sensor Arus Closed-Loop LEM LF Series Proteksi Inverter Industri"
+long_title: "Sensor Arus Closed-Loop LEM LF Series Proteksi Inverter"
 date: "2026-10-22T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/sensor-arus-closed-loop-lem-lf-series-proteksi-inverter_poco.webp"
 pendahuluan: "Pelajari keunggulan sensor arus closed loop LEM LF Series untuk proteksi modul IGBT dan inverter motor industri. Konsultasi stok di Alfa Elektrindo Batam."
+meta_description: "Keunggulan sensor arus closed loop LEM LF Series untuk proteksi modul IGBT dan inverter motor industri: keterbatasan open loop dan kompensasi fluks nol."
 img_prompt: "Photorealistic industrial wide photograph of an electrical engineer inspecting a LEM LF current transducer installed on high power copper busbar inside motor drive panel."
 ---
 

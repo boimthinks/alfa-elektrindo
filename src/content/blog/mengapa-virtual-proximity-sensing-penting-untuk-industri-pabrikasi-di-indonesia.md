@@ -1,12 +1,13 @@
 ---
 title: "Virtual Proximity Sensing untuk Industri Pabrikasi"
 slug: "mengapa-virtual-proximity-sensing-penting-untuk-industri-pabrikasi-di-indonesia"
-long_title: "Mengapa Virtual Proximity Sensing Penting untuk Industri Pabrikasi di Indonesia"
+long_title: "Mengapa Virtual Proximity Sensing Penting untuk Industri"
 date: "2025-05-04T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlTT8-xc1P44DK-y7GsuqZOtZ6gQkJ_RaTz_p-ZoVVqQwNDxYV2Dev_v1MCu5f-f52xp3vTaK0Z6hxpM-T37zzHgQUkxdQMuUncQG8HqBgf-Dvf3jP5_lvlmvxlulqHaOvkAkv7jhzLco9dlDcPSAzDWy6BJ7-5VqkjFIQZEFPjuKKpW4lnQQvf1b0aSpO/s600/mengapa-virtual-proximity-sensing-penting-untuk-industri-pabrikasi-di-indonesia.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A modern Indonesian factory floor with robotic arms and conveyor systems, an Indonesian engineer in a safety helmet supervising operations via a tablet showing digital proximity maps of the factory, bright daylight through industrial windows, high detail, no text, no watermark."
 pendahuluan: "Virtual Proximity Sensing bukan sekadar teknologi deteksi baru, melainkan cara cerdas untuk memahami kedekatan dan interaksi di pabrik tanpa mengandalkan sensor fisik di setiap titik. Di tengah kebutuhan keselamatan kerja yang tinggi dan efisiensi produksi yang ketat, teknologi ini menjadi kunci untuk membawa pabrikasi di Indonesia ke arah yang lebih aman dan terhubung."
+meta_description: "Mengapa virtual proximity sensing penting untuk industri Indonesia: cara kerja, manfaat keselamatan dan efisiensi, serta komponen pendukungnya."
 ---
 
 ## Apa Itu Virtual Proximity Sensing

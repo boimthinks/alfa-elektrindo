@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJPwiy4eK6gexKdptSqJvg_5aak1SFapNg73qhg3GE2pa-gzAF5fKxwac2x8aczKgGTRyiXJDspI4dY5RDh9hpgvDI62I8d6Z2G5289jCdpGcjh7faoJqQowDgUnWAZIqd0ohBS4WDORp4aqDgSXwodcUccRalyOPLLc7J-_eT0FQjgzGcta5OET82xab4/s600/mengapa-semikron-mendominasi-aplikasi-igbt-di-pabrik.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. An Indonesian technician inspecting a Semikron IGBT module mounted on a power converter inside an industrial factory, tools on a wooden workbench, industrial machinery in the blurred background, blue accent lighting, high detail, no text, no watermark."
 pendahuluan: "Tiap kali mencari komponen daya untuk pelanggan pabrikasi di Batam, modul IGBT Semikron selalu masuk daftar teratas. Pertanyaan yang sering kami dengar bukan soal spesifikasinya, melainkan kenapa merek ini begitu dipercaya. Dari pengalaman menyalurkan komponen ke berbagai pabrikan, jawabannya ternyata berlapis, mulai dari teknologi hingga kebiasaan tim pemeliharaan."
+meta_description: "Mengapa modul IGBT Semikron mendominasi aplikasi pabrik: sejarah kepercayaan industri, teknologi di balik kinerja, dan komponen yang sering dicari."
 ---
 
 ## Sejarah dan Kepercayaan Industri

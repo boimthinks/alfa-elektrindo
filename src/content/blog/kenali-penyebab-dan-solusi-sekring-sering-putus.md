@@ -1,12 +1,13 @@
 ---
 title: "Solusi Sekring Sering Putus"
 slug: "kenali-penyebab-dan-solusi-sekring-sering-putus"
-long_title: "Kenali Penyebab dan Solusi Sekring Sering Putus"
+long_title: "Kenali Penyebab dan Solusi Sekring Sering Putus di Panel"
 date: "2025-03-27T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjUWsGD3gquHeWRuLnKPiwENjn2HHnKe6X85qnWr9lnMdnu20sir5ztNsvMGZiQiMhrgvDrDUlulwQKj-vJiu3N-HPIUT64fbaw2L0IufHe_L-fkN4nCM-ZejpoudLlhU5bbrjaEJi0QU2wZoMtZEZircmcrXH8DJAWz2mDiPXjAsjkLu_oqWMc5Dwn2-kO/s600/kenali-penyebab-dan-solusi-sekring-sering-putus.webp"
 img_prompt: "Photorealistic wide 16:9 photograph of a home electrical distribution panel with an open fuse box, an Indonesian homeowner's gloved hand replacing a cartridge fuse, visible copper wiring and labels, warm indoor lighting, shallow depth of field, high detail, no text, no watermark."
 pendahuluan: "Sekring sering putus bukan kejadian acak. Setiap kali kawat di dalamnya meleleh, ada alasan di baliknya. Di rumah-rumah dengan instalasi listrik lama atau pemakaian daya yang tidak merata, masalah ini muncul berulang sampai penyebabnya benar-benar ditemukan."
+meta_description: "Kenali penyebab sekring sering putus: cara kerja, penyebab umum seperti instalasi listrik lama, tanda sekring bermasalah, dan solusinya."
 ---
 
 ## Cara Kerja Sekring

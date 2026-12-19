@@ -1,12 +1,13 @@
 ---
 title: "Circuit Protection"
 slug: "panduan-lengkap-tentang-circuit-protection-pentingnya-dan-perkembangannya"
-long_title: "Panduan Lengkap tentang Circuit Protection: Pentingnya dan Perkembangannya"
+long_title: "Panduan Lengkap tentang Circuit Protection dan Perkembangan"
 date: "2024-07-22T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiuIJVerm3AR0iDyKqQkkJKH572qvcjE3WS68IBplGSR9L82-NqMVTdLjkUorxhj2hcX2qUVc8Zs89YLo2dZhlQ3LNlCy_O2DX1sc_Lncx_zbNHIfZ5r8mHVQN9Oi1C8FwzKTzXKWE-wlOztX2FSQb4niW0XnVE5BkH_fM-rAS69t8_B5qeDNcFTdzITH_i/s600/panduan-lengkap-tentang-circuit-protection-pentingnya-dan-perkembangannya.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. Various circuit protection devices arranged on a workbench: glass and ceramic fuses, miniature circuit breakers, a surge protection device, and an RCD, mounted beside an electrical distribution panel, cool lighting, high detail, no text, no watermark."
 pendahuluan: "Circuit protection adalah cara melindungi sistem listrik dari kondisi abnormal seperti arus berlebih, lonjakan tegangan, dan hubungan pendek. Tanpa perlindungan ini, peralatan rusak, kabel memanas, dan risiko kebakaran naik. Komponen pelindung bekerja memutus aliran listrik lebih awal, sebelum api atau kerusakan menyebar."
+meta_description: "Panduan circuit protection: pentingnya melindungi sistem listrik, perjalanan dari sekring sampai pemutus sirkuit, dan jenis pelindung paling umum."
 ---
 
 ## Perjalanan dari Sekring sampai Pemutus Sirkuit

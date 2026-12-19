@@ -1,12 +1,13 @@
 ---
 title: "Inverter drive siemens"
 slug: "inverter-drive-siemens-solusi-kontrol-motor-canggih-untuk-industri"
-long_title: "Inverter Drive Siemens: Solusi Kontrol Motor Canggih untuk Industri"
+long_title: "Inverter Drive Siemens: Solusi Kontrol Motor Canggih"
 date: "2024-07-22T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6dJV7PgtjwM1iDc5gwUAaf58_AmTnLTntOEuPRkHcfh5FPuaPt-XcisqO-VXs1CRTSgUOO5eAG8y51CNctCTiKOeJjYWbTF-98_3symr_HgOrVxSmEVXaEBHJ8Rq9WwT9dh9gbR7RsgOSBfibfowZvioNMPtfsH-lUsxr-62KJfLQLW4FaeEJVa0ZW6UN/s600/inverter-drive-siemens-solusi-kontrol-motor-canggih-untuk-industri.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A sleek Siemens SINAMICS inverter drive unit mounted inside a grey control panel with visible cooling fins and status screen, industrial factory environment in the background with blurred machinery, cool cinematic blue lighting, high detail, no text, no watermark."
 pendahuluan: "Inverter drive atau Variable Frequency Drive (VFD) adalah komponen yang mengatur kecepatan dan torsi motor listrik dengan mengubah frekuensi serta tegangan yang masuk. Siemens, sebagai salah satu pemain otomasi global, menghadirkan seri SINAMICS sebagai solusi untuk kebutuhan kontrol motor industri, mulai dari aplikasi sederhana sampai yang sangat kompleks."
+meta_description: "Inverter drive Siemens SINAMICS: fungsi utama, evolusi teknologi, proses pengembangan produk, dan penerapannya untuk kontrol motor industri."
 ---
 
 ## Fungsi Utama dalam Sistem Industri

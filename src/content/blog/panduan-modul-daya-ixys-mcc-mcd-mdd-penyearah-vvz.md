@@ -6,6 +6,7 @@ date: "2026-10-23T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/panduan-modul-daya-ixys-mcc-mcd-mdd-penyearah-vvz_poco.webp"
 pendahuluan: "Panduan memilih modul daya IXYS MCC, MCD, MDD, dan penyearah VVZ industri. Pelajari topologi sirkuit dan proteksi komponen di Alfa Elektrindo Batam."
+meta_description: "Panduan modul daya IXYS MCC, MCD, MDD, dan penyearah VVZ: nomenklatur, arsitektur isolasi keramik, topologi sirkuit, dan tabel perbandingannya."
 img_prompt: "Photorealistic industrial electrical laboratory photograph of a maintenance engineer testing IXYS power thyristor and diode modules with digital multimeter and heatsink assembly."
 ---
 

@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh9-YluC_UtC_GSoV5qKdqFlTYB9c6z1mbL5AmeqzahG5AnYQR4AsQBZAX-J5a7EISR-iL6licwMS_WiSn4WNnZ12EPkOuh9OAs0mmaPNiCPN6KngRB6MufW11RDc6sXG5klHEWkU-sgRX4zODIcnPrFfJ0o45YMMVKlSIPuexhpTxKZh35IOVzYAZ4utUL/s600/rekayasa-ulang-komponen-solusi-cerdas-atasi-obsolescence.webp"
 img_prompt: "Photorealistic wide 16:9 photograph of an electronics reverse-engineering workbench, an Indonesian technician using a microscope and multimeter to analyze a dismantled PCB, circuit schematic displayed on a computer monitor in the background, electronic components laid out on the table, warm lighting, high detail, no text, no watermark."
 pendahuluan: "Saat mesin vital berhenti karena satu komponen elektronik usang, dan pabrikan aslinya sudah menghentikan produksi, banyak manajer pemeliharaan merasa buntu. Mengganti seluruh mesin sering terlalu mahal. Ada solusi yang sering terlewat: rekayasa ulang komponen. Pendekatan ini tidak hanya menghidupkan mesin lawas, tapi juga memberi peluang meningkatkan performanya."
+meta_description: "Rekayasa ulang komponen sebagai solusi atasi obsolescence: tahapan proses, keunggulan dibanding ganti mesin, dan peluang meningkatkan performa."
 ---
 
 ## Apa Itu Rekayasa Ulang Komponen

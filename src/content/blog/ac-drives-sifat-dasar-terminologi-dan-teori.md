@@ -1,12 +1,13 @@
 ---
 title: "AC Drives"
 slug: "ac-drives-sifat-dasar-terminologi-dan-teori"
-long_title: "AC Drives - Sifat Dasar, Terminologi, dan Teori"
+long_title: "AC Drives: Sifat Dasar, Terminologi, dan Teori Pengendalian"
 date: "2023-10-27T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi9_dnwGvvTizfwH-Mhe6Eg3DAwg6-sKCQ6bPwywlKAmfNssR1dNoI87th7TBSPQr_OPPj_e7G1IP7uifa-eZg1ih_tk37lAysonCazR3oC4TFSOQLFELvWFnn0uta2sYZtmBylCmUDLEwjaOWBQ2MrW9NuFL1pgccJGLlgXfFg7tJrM7kaJEV2jDBs0mW6/s600/ac-drives-sifat-dasar-terminologi-dan-teori.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. An array of ABB ACS drives including ACS355 and ACS880 mounted inside a grey steel industrial control panel, yellow and black caution labels, neat wiring ducts, illuminated LCD keypads on drive fronts, soft overhead factory lighting, shallow depth of field, high detail, no text, no watermark."
 pendahuluan: "Mengatur kecepatan motor AC langsung dari jaringan listrik standar dulu nyaris tidak mungkin. Motor induksi tiga fase hanya berputar pada kecepatan yang ditentukan frekuensi jaringan, yaitu 50 Hz atau 60 Hz. AC Drive atau Variable Frequency Drive (VFD) mengubah keadaan itu. Perangkat ini mengatur frekuensi dan tegangan yang masuk ke motor, sehingga kecepatan dan torsi bisa diatur sesuai kebutuhan proses."
+meta_description: "Sifat dasar AC drive atau VFD: komponen utama, teori kontrol Volt per Hertz, manfaat di pabrik, dan pilihan seri ABB AC Drive untuk motor industri."
 ---
 
 ## Sifat Dasar dan Komponen Utama AC Drive

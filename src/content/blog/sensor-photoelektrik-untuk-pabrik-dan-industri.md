@@ -1,12 +1,13 @@
 ---
 title: "Sensor Photoelektrik"
 slug: "sensor-photoelektrik-untuk-pabrik-dan-industri"
-long_title: "Sensor Photoelektrik untuk Pabrik dan Industri"
+long_title: "Sensor Photoelektrik untuk Pabrik: Jenis dan Penggunaannya"
 date: "2023-11-02T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjomYE17PN1eM8wnWZV90xw4p-buEerwZk6o3b-cZvjTeTstjVIdUtrWApd_jbRHiN8aruye1f0qHwMNo22XoRvuIwb4YG2zgh8TqyuWnx3yh5WXKK491BgXdKWLaj5xmdKThyphenhyphen8LhfsCV0ys0cPG0mfdwkpEtNj49_4eDrMeHCXJ0sWiiubhddpHsm0zl2Z/s600/sensor-photoelektrik-untuk-pabrik-dan-industri.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A photoelectric sensor emitting a visible red light beam detecting packages on a conveyor in a packaging factory, sensor LED glowing, blurred production line in the background, bright industrial lighting, high detail, no text, no watermark."
 pendahuluan: "Sensor fotoelektrik adalah perangkat yang mendeteksi objek lewat perubahan intensitas cahaya. Ia bekerja memakai prinsip efek fotolistrik yang dijelaskan Albert Einstein pada 1905, kemudian menjadi dasar dari berbagai sistem deteksi di pabrik. Karena responsnya cepat dan akurasinya tinggi, sensor ini banyak dipakai untuk mengontrol konveyor, mendeteksi posisi, dan menjaga kualitas produk."
+meta_description: "Sensor fotoelektrik untuk pabrik: cara kerja, mode operasi, jenis-jenisnya, dan keuntungannya di lini produksi karena respons cepat dan akurat."
 ---
 
 ## Cara Kerja dan Mode Operasi

@@ -1,12 +1,13 @@
 ---
 title: "Sejarah dan Prestasi Allen Bradley"
 slug: "jejak-sejarah-dan-prestasi-allen-bradley-di-bawah-rockwell-automation"
-long_title: "Jejak Sejarah dan Prestasi Allen Bradley di Bawah Rockwell Automation"
+long_title: "Jejak Sejarah dan Prestasi Allen-Bradley di Bawah Rockwell"
 date: "2025-03-26T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEkpFKzddeij4lJFxaSSNGoJNidwwC_f9JMymY6yxpsir6ybB1Swgkz0lE9AWJDevprN-5W4AFSQczCSfYJbgB1YxC_KBkduI1xlHiycQ-AD6YCR_e5AIxG2O-t9XfHa_A4wJwEtTiaLyXIM6z95ou9vO9k7EpuiaIK6mwJxX-sf8Xgu8W_EL8OTh8XK3b/s600/jejak-sejarah-dan-prestasi-allen-bradley-di-bawah-rockwell-automation.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A row of dark grey Rockwell Automation ControlLogix PLC modules and an Allen Bradley PanelView HMI screen mounted in a modern control cabinet, glowing status LEDs, neat wiring, blurred automated factory line in the background, cool industrial lighting, high detail, no text, no watermark."
 pendahuluan: "Allen-Bradley dan Rockwell Automation adalah dua nama yang sering muncul bersamaan di dunia otomasi industri. Tidak semua orang paham bedanya. Allen-Bradley adalah merek pionir yang berdiri sejak 1903, sedangkan Rockwell Automation adalah perusahaan modern yang kini mengelola merek tersebut. Keduanya adalah dua bab dari cerita panjang yang sama."
+meta_description: "Beda Allen-Bradley dan Rockwell Automation: sejarah merek pionir sejak 1903, peran Rockwell sebagai induk, dan perbandingannya dengan ABB."
 ---
 
 ## Sejarah Allen-Bradley dan Hubungannya dengan Rockwell

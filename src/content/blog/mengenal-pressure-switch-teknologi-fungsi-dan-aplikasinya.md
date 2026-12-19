@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY1kpfOl_dEuphbmqrRnFO6FyIbguejAtr1zK43hQ3UtlY3lftu3DmJtWYebyQIIlWLlCPCHVN0dab7APVggcH2T__gw22ylOnuNzB5VChx1HAOxDlAYUyb21tBR13A01ryop8c3k9JWzyT7mHsGjhIM6jXcYSrRUggnSlMbIIyER846rpItSruouccxGK/s600/mengenal-pressure-switch-teknologi-fungsi-dan-aplikasinya.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A pressure switch with an orange case and adjustment screw mounted on a pipe system with pressure gauge, air or hydraulic line fittings, industrial plant background with pipes and valves, cool lighting, high detail, no text, no watermark."
 pendahuluan: "Pressure switch adalah komponen yang mengubah tekanan fluida atau gas menjadi sinyal on-off untuk mengontrol peralatan. Ia bekerja seperti saklar otomatis: ketika tekanan melewati nilai tertentu yang diatur di set point, saklar bekerja dan sistem merespons. Komponen ini ada di mana-mana, dari pompa air rumah sampai sistem hidrolik pabrik besar."
+meta_description: "Mengenal pressure switch: cara kerja, jenis-jenisnya, dan fungsinya sebagai saklar otomatis pada sistem hidrolik pabrik sampai pompa air."
 ---
 
 ## Cara Kerja Pressure Switch

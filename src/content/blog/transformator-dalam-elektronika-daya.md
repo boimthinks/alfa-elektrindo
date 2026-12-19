@@ -1,12 +1,13 @@
 ---
 title: "Transformator"
 slug: "transformator-dalam-elektronika-daya"
-long_title: "Transformator dalam Elektronika Daya"
+long_title: "Transformator dalam Elektronika Daya: Prinsip dan Jenisnya"
 date: "2023-11-02T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgGy1egs5wnRCpR2D9tNCwOxrbe46jsS3197-nROqc7zpTLGd4SzsJa4y2qvD_2wD0rPoZ53WK3hppbCUJuVGA_hRN2bh8pGv8to6wCML_PiGZI-qJRSdO7qsH2fKEG_5pAQj7Ru8nnAETx1YMAtneUM5BuLGJOx-XzrCojALkd57_8jLzWtNqqzdKyMVUd/s600/transformator-dalam-elektronika-daya.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. Industrial power transformers in a substation yard, large distribution transformer units with bushings and radiator fins, overhead power lines in the background, clear sky, high detail, no text, no watermark."
 pendahuluan: "Transformator atau trafo adalah komponen yang mengubah tegangan listrik dari satu tingkat ke tingkat lain. Prinsip kerjanya sederhana tapi dampaknya sangat besar: dari pembangkit listrik sampai elektronika daya, transformator memungkinkan tenaga listrik dikirim jarak jauh dan digunakan dengan aman."
+meta_description: "Transformator dalam elektronika daya: cara kerja, fungsi utama mengubah tegangan listrik, dan jenis-jenis transformator yang dipakai di industri."
 ---
 
 ## Cara Kerja Transformator

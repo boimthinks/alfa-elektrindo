@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDDc73X51jRIWAtzc2Re16QjeCIMERaU0T31vNnlfOtzC5LtuAuwVN3sbWMGOWHDtFnMCtOj2yMK-hGaa3Vvy5WLYAJn6YqSKDdfOrLBbMBn7t7jBndlZ1vJB7DwJhAdn4nlMhQ6JdLpcMPUvpf8xF4dja17GbZKdzC5IcGK5-z8HKBJlA0a4qBa3ELyMl/s600/strategi-jitu-mengelola-risiko-komponen-elektronik-usang.webp"
 img_prompt: "Photorealistic wide 16:9 industrial photograph. An Indonesian engineer documenting part numbers of obsolete electronic components in a factory maintenance room, clipboard and old IC modules on a workbench, large production machine in the blurred background, warm lighting, high detail, no text, no watermark."
 pendahuluan: "Banyak pabrik masih mengandalkan mesin yang telah beroperasi bertahun-tahun, dan keandalannya sering menjadi tulang punggung produksi. Di balik ketangguhan itu ada risiko tersembunyi: komponen elektronik yang sudah usang. Mengabaikan isu ini berarti membiarkan ancaman downtime menggantung di atas operasional, dan masalah baru muncul saat komponen itu akhirnya gagal bekerja."
+meta_description: "Strategi mengelola risiko komponen elektronik usang: ancaman tersembunyi, dampak nyata di pabrik, dan langkah proaktif manajemen keusangan."
 ---
 
 ## Ancaman dari Komponen Usang

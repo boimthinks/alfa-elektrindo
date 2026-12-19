@@ -7,6 +7,7 @@ kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEht8uL6yE9_xNvfLpA3yrWa44hW73jXZmex1hwfIVel2uVJqsRc7VAKe_Dmcd5edDYFO_M9bb1rVRHYjcrDo1pjvdzzBaujbF1cr-B_WJDjCweM8z8arSs-WwAsevoZ57H8VPjkn-y7U_JoT8FgkV6zIPPoQUaeLPE3XKS7_PU2dNZPDREBls_3fQusu_Ex/s600/eksperimen-faraday-kunci-pintu-gerbang-dunia-elektronika.webp"
 img_prompt: "Photorealistic wide 16:9 historical science illustration. Michael Faraday's laboratory apparatus in 19th-century style: copper wire coil wrapped around an iron ring, a bar magnet, a galvano-meter with a moving needle, dark mahogany table, warm gaslamp illumination, high detail, no text, no watermark."
 pendahuluan: "Hampir setiap komponen listrik dan elektronik yang bekerja hari ini mengandalkan prinsip yang ditemukan Michael Faraday pada abad ke-19. Dari generator pembangkit listrik, transformator, relay industri, sampai motor listrik di pabrik, semuanya lahir dari rangkaian eksperimen Faraday tentang elektromagnetik dan elektrolisis."
+meta_description: "Eksperimen Faraday yang menjadi kunci pintu gerbang elektronika: induksi elektromagnetik, hukum elektrolisis, dan penerapannya di relay serta motor."
 ---
 
 ## Induksi Elektromagnetik

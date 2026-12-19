@@ -1,12 +1,13 @@
 ---
 title: "Sensor Proximity Kapasitif"
 slug: "cara-kerja-sensor-proximity-kapasitif"
-long_title: "Cara Kerja Sensor Proximity Kapasitif"
+long_title: "Cara Kerja Sensor Proximity Kapasitif dan Aplikasinya"
 date: "2023-11-02T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhH8sLpyEnqkPXolHUFjn1NzKn9QFu3h31Uk6D74kuokwSmL0MF5GR2H0h_z91bcKF-8rDMshM5jHcHL3FL7b5vTMbz6D3hImW6Bo35I-EFeLxGoJP1e73cFlX2eN2e_gxnXNOdeyTly4AAE5XLTaCyQxCZ6UYa0trlPMNneXum5v6QAy9nWwt_IOlNJiJV/s600/cara-kerja-sensor-proximity-kapasitif.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A capacitive proximity sensor with a blue LED indicator detecting liquid level through a glass tank on an industrial filling line, visible electrostatic field visualization as a soft glow around the sensor head, modern factory background, cool lighting, high detail, no text, no watermark."
 pendahuluan: "Sensor proximity kapasitif adalah salah satu sensor yang paling sering kami rekomendasikan saat pelanggan kesulitan mendeteksi objek non-logam. Berbeda dengan sensor induktif yang hanya menangkap logam, sensor kapasitif bisa mendeteksi plastik, kaca, kayu, dan bahkan cairan. Inilah yang membuatnya banyak dipakai di lini pengisian, pengepakan, dan kontrol level tangki."
+meta_description: "Cara kerja sensor proximity kapasitif yang bisa mendeteksi plastik, kaca, kayu, dan cairan. Simak bedanya dengan sensor induktif dan aplikasinya."
 ---
 
 ## Prinsip Dasar Kapasitansi

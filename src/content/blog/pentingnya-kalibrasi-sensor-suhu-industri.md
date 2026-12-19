@@ -1,11 +1,12 @@
 ---
 title: "Pentingnya kalibrasi sensor suhu industri"
 slug: "pentingnya-kalibrasi-sensor-suhu-industri"
-long_title: "Pentingnya Kalibrasi Sensor Suhu dalam Menjaga Kualitas Produk Industri"
+long_title: "Pentingnya Kalibrasi Sensor Suhu demi Kualitas Produk"
 date: "2026-08-15T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjrVRqZxuzAa8m6yXf04y0JB_-E7CY5jYdp2TgLrOF-tnD_04MNtTYFns_63fNs5ESfM5SQ81ecYm_3RXVYL54Usg6Lmwb7edqpoy0Bd1RLHKr4M5DrHO1F0Wifht3IYXE8L_rz7DHiq6R7nZC3LzBnQ8dIO5uEVwTxCjF9kevkLVEqIMgqAcnxQGdEIpaV/s600/kalibrasi-sensor-suhu-industri.webp"
 pendahuluan: "Proses pemrosesan termal di pabrik menuntut akurasi tingkat tinggi pada setiap derajat Celsius. Sensor suhu yang mengalami pergeseran pembacaan (drift) sering kali menjadi penyebab tersembunyi di balik tingginya tingkat cacat produk dan keborosan energi. Kalibrasi berkala merupakan langkah krusial untuk menjamin keandalan sistem kontrol dan mencegah kegagalan produksi."
+meta_description: "Pentingnya kalibrasi sensor suhu industri: penyebab sensor drift, dampaknya pada cacat produk dan boros energi, serta prosedur kalibrasi preventif."
 img_prompt: "Photorealistic wide 16:9 industrial close-up photograph of an industrial RTD temperature probe tip held by a gloved hand next to a precise digital calibration thermometer, showing a workshop setting with blurred industrial heating panels in the background, warm studio lighting, crisp focus on the probe tip, no text, no watermark."
 ---
 

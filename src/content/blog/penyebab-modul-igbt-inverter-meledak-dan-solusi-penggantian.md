@@ -6,6 +6,7 @@ date: "2026-10-24T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/penyebab-modul-igbt-inverter-meledak-dan-solusi-penggantian_poco.webp"
 pendahuluan: "Ketahui penyebab modul IGBT inverter meledak dan solusi penggantian seri Infineon serta Mitsubishi di Alfa Elektrindo Batam."
+meta_description: "Penyebab modul IGBT inverter meledak dan solusi penggantiannya: mekanisme perusakan, karakteristik seri Infineon dan Mitsubishi, plus komparasi."
 img_prompt: "Photorealistic industrial electrical maintenance photograph of an engineer inspecting a damaged and replacement high power IGBT module on an inverter heatsink with a multimeter and oscilloscope."
 ---
 

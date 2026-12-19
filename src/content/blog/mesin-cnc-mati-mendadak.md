@@ -6,6 +6,7 @@ date: "2026-08-14T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj_0Xn6BZ-9USD-7T_LamKpAcYdLUd0gV5i5dEWfPKBekoqjdvFmJOr3htW-utTZzTUbtfIiVw202XJK6r0-0iDc0ZVSuCWlXMJLJx9HHBaxQRfwz8B0HlAhzMepqNw61_Vdm89Mv4eBOgDzkt7KgNzRq-WMvEBL3afbo9FFan5o4yvGFd0OJPlvyepegXp/s600/mesin-cnc-mati-mendadak.webp"
 pendahuluan: "Mesin CNC Fanuc mati mendadak di tengah proses adalah salah satu masalah yang paling sering diskusikan di kalangan engineer dan maintenance pabrik. Penyebab paling umum berada pada servo amplifier yang sudah menyelesaikan masa pakai normalnya. Ujian menyebutkan hampir 40 persen kegagalan mesin CNC di batam yang dipakai di pabrik kayu dan otomotif berhubungan dengan modul ini. Hal ini tidak terjadi tiba-tiba tapi pemburuan alarm gejala awal jarang diperhatikan."
+meta_description: "Mesin CNC Fanuc mati mendadak karena modul servo usang: peran servo amplifier, gejala awal, kode alarm khas Fanuc, dan langkah perbaikannya."
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph of a Fanuc A06B-6079-H20 servo amplifier module removed from a CNC machine control panel showing its internal PCB board and connectors, with technical labels indicating worn electrolytic capacitors, dark dust inside the cooling vents, and slight discoloration on the surface, placed on a clean industrial workbench next to a multimeter and spare replacement module, studio lighting with warm highlight, no text, no watermark."
 ---
 

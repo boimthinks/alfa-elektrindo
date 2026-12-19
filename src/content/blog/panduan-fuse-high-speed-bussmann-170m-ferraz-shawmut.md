@@ -6,6 +6,7 @@ date: "2026-10-26T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/panduan-fuse-high-speed-bussmann-170m-ferraz-shawmut_poco.webp"
 pendahuluan: "Pelajari panduan memilih fuse high speed Bussmann 170M dan Ferraz Protistor untuk proteksi modul inverter. Dapatkan produk original di Alfa Elektrindo Batam."
+meta_description: "Panduan memilih fuse high speed Bussmann 170M dan Ferraz Protistor untuk proteksi modul inverter: kelas aR, struktur square body, dan pemadaman busur."
 img_prompt: "Photorealistic industrial electrical maintenance photograph of an engineer holding a square body Eaton Bussmann 170M high speed fuse next to an open variable frequency drive power panel."
 ---
 

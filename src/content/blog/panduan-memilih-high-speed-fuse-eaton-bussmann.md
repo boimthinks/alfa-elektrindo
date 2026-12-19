@@ -1,12 +1,13 @@
 ---
 title: "Memilih High Speed Fuse Bussmann"
 slug: "panduan-memilih-high-speed-fuse-eaton-bussmann"
-long_title: "Panduan Memilih High Speed Fuse Eaton Bussmann untuk Perlindungan Panel Industri"
+long_title: "Panduan Memilih High Speed Fuse Eaton Bussmann Panel Listrik"
 date: "2026-08-13T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhlJX2GM1zR69Zc0jo_8VRdHvgnp8fCs3MD1yUNVu7x8vdMWiqCNoPFtujFG9szf8x9JgwNXT65XjsnRiHzq-7BWt6BV8VoxDs2O3MPXxfk4sMzSgpu5NC96zgCTVCtNe-63_x-RBGdozFon4AZykmT0lTqRoFgggSfSy3JS9itPjEXoX63P7j4QcuFNwI4/s600/panduan-memilih-high-speed-fuse-eaton-bussmann.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph of an Eaton Bussmann high speed fuse on an electrical panel terminal, with clean wiring, terminal blocks, an Indonesian maintenance technician holding a multimeter nearby, soft industrial workshop lighting, highly detailed texture, no text, no watermark."
 pendahuluan: "Memilih sekring berkecepatan tinggi atau high speed fuse untuk panel kontrol industri membutuhkan ketelitian tingkat tinggi. Salah menentukan spesifikasi arus atau nilai I2t (ampere kuadrat detik) dapat berujung pada kerusakan fatal pada komponen semikonduktor seperti diode dan IGBT. High speed fuse dirancang khusus untuk memutus sirkuit dalam waktu milidetik sebelum arus pendek merusak modul elektronik yang sensitif."
+meta_description: "Cara memilih high speed fuse Eaton Bussmann untuk panel kontrol industri: parameter arus, nilai I2t, dan contoh kasus pemilihan model fuse."
 ---
 
 ## Mengapa High Speed Fuse Sangat Krusial untuk Semikonduktor

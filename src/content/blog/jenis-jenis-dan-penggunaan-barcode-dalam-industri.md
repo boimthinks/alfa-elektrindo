@@ -1,12 +1,13 @@
 ---
 title: "Barcode dalam Industri"
 slug: "jenis-jenis-dan-penggunaan-barcode-dalam-industri"
-long_title: "Jenis-Jenis dan Penggunaan Barcode dalam Industri"
+long_title: "Jenis-Jenis dan Penggunaan Barcode dalam Industri Manufaktur"
 date: "2023-10-26T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhldWGptRxpuahlVCPN86k7EwEAS1e5UH3WhW-vmuslTEFkKM4_EIP5dGmxj4l168bFRe6qzIMkeceMuJFohPqNCuMalgl35I6Au7k_aGhYCdIP3GXI3ooAArajk2v1JUP7cufQx9sB2ZtejEZg1hGvkmrdlfqUdogEB7vKrTX_PBzqztY7ob51UmYJz9q2/s600/jenis-jenis-dan-penggunaan-barcode-dalam-industri.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A barcode scanner reading a QR code on a carton box moving along a conveyor in a modern warehouse, red laser scanning beam visible, shelves of products in the background, cool neutral lighting, high detail, no text, no watermark."
 pendahuluan: "Barcode sering dianggap sekadar garis hitam putih untuk kasir di toko. Di industri, barcode adalah jembatan data yang menghubungkan gudang, lini produksi, dan sistem informasi. Pelacakan yang akurat, pengendalian stok, dan penelusuran produk semuanya bertumpu pada kode kecil yang harus terbaca secara konsisten."
+meta_description: "Jenis barcode yang umum di industri dan kegunaannya untuk pelacakan data gudang, lini produksi, dan penelusuran produk agar tetap konsisten."
 ---
 
 ## Apa Itu Barcode

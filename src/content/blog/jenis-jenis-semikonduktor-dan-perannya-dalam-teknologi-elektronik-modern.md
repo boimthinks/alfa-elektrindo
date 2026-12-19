@@ -1,12 +1,13 @@
 ---
 title: "Semikonduktor"
 slug: "jenis-jenis-semikonduktor-dan-perannya-dalam-teknologi-elektronik-modern"
-long_title: "Jenis-jenis Semikonduktor dan Perannya dalam Teknologi Elektronik Modern"
+long_title: "Jenis-jenis Semikonduktor dan Perannya di Elektronika Modern"
 date: "2023-10-30T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgCDVXqnb1YTmuOci-5DZlBrzgr2fEmOm3XRGFjk2bl5QEwk3UjiFlSUkGZAdPyhx1Sw-EgVM6rk0zsbaQdgSPjFYnh9t_fAfIluIrs6xOx02JSYB8XCMtFZkCFTYc_aRgtBay6xBLGmot4DuxraxaCnK3KxX43Klk0Ymb1MsfZlsfRq9kYZER8Ip1Hpqby/s600/jenis-jenis-semikonduktor-dan-perannya-dalam-teknologi-elektronik-modern.webp"
 img_prompt: "Photorealistic wide 16:9 macro photograph of a printed circuit board with integrated circuits, transistors, diodes, and LEDs under a microscope light, silicone wafer in the background, dramatic lighting highlighting the circuit traces, high detail, no text, no watermark."
 pendahuluan: "Semikonduktor adalah bahan yang berada di tengah antara konduktor dan isolator dalam menghantarkan listrik. Sifatnya bisa diubah, baik lewat suhu, tegangan, maupun penambahan unsur tertentu yang disebut doping. Kemampuan inilah yang membuat semikonduktor menjadi dasar hampir semua perangkat elektronik modern. Jika semikonduktor tidak ada, transistor, dioda, dan Integrated Circuit (IC) tidak pernah ada. Ponsel, komputer, motor industri, sampai perangkat medis semuanya bergantung pada bahan ini."
+meta_description: "Jenis-jenis semikonduktor: intrinsik dan silikon, doping tipe N dan P, sampai semikonduktor eksotik untuk kebutuhan khusus elektronik modern."
 ---
 
 ## Semikonduktor Intrinsik dan Silikon

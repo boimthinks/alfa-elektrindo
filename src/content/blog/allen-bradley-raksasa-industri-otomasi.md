@@ -1,12 +1,13 @@
 ---
 title: "Allen-Bradley"
 slug: "allen-bradley-raksasa-industri-otomasi"
-long_title: "Allen-Bradley Raksasa Industri Otomasi"
+long_title: "Allen-Bradley: Raksasa Industri Otomasi di Balik Rockwell"
 date: "2024-03-24T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjTMIsorTCDLUyapG3T8XwFLvu7yBSzWFwMGgoTGjArdNtaMIFXTFzbLrmcsOkepD3mcO869dI-Fs-o8VGF0lubBw0sfQkq-yE5UXNcvShAJtw0vhytdDOGAZffOzh4kphnG-IG8tAK-uFSHboJOJDjMAr2N6gGKU9SsH8NSuaml6bT9GXphHOrASNNRbHq/s600/allen-bradley-raksasa-industri-otomasi.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. An industrial automation control cabinet filled with dark grey PLC modules and contactors, glowing status LEDs, neatly routed wiring ducts, blurred automated factory line in the background, moody blue industrial lighting, high detail, no text, no watermark."
 pendahuluan: "Sedikit nama di dunia industri yang dikenal selama lebih dari satu abad seperti Allen-Bradley. Perusahaan ini tumbuh dari bengkel kecil menjadi salah satu nama terbesar di otomasi, dan banyak mesin yang berjalan di pabrik Batam serta Kepulauan Riau masih mengandalkan produknya. Memahami perjalanan Allen-Bradley juga membantu saat memilih produk otomasi, sekaligus menjelaskan kenapa PLC dan kontrol motornya dianggap standar di banyak lini produksi."
+meta_description: "Sejarah Allen-Bradley dari bengkel kecil sampai jadi raksasa otomasi di bawah Rockwell Automation, dan produk yang menjadi standar industri."
 ---
 
 ## Sejarah Panjang Sebuah Nama Besar

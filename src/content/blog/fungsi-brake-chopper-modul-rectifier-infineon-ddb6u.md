@@ -6,6 +6,7 @@ date: "2026-11-09T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/fungsi-brake-chopper-modul-rectifier-infineon-ddb6u_poco.webp"
 pendahuluan: "Pelajari arsitektur modul penyearah Infineon DDB6U, fungsi proteksi brake chopper IGBT, dan NTC termal pada inverter VFD industri bersama Alfa Elektrindo."
+meta_description: "Arsitektur modul penyearah Infineon DDB6U: fungsi proteksi brake chopper IGBT, NTC termal pada inverter VFD, dan perbandingan seri EconoBRIDGE."
 img_prompt: "An Indonesian industrial electrical engineer examining an Infineon DDB6U diode bridge module on a disassembled VFD inverter panel in a factory maintenance workshop."
 ---
 

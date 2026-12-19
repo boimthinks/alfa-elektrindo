@@ -1,11 +1,12 @@
 ---
 title: "Menjaga Konverter Turbin Angin Hangat"
 slug: "menjaga-konverter-turbin-angin-hangat"
-long_title: "Menjaga Konverter Turbin Angin Hangat: Rahasia Efisiensi IGBT7 dan Arus Reaktif"
+long_title: "Menjaga Konverter Turbin Angin Tetap Dingin: Efisiensi IGBT7"
 date: "2026-08-17T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiBHcOhnafp46IqXkCdcgfB6nTL99AHHAkJg0tYsPCoNpnlqbgFVBwmHU7BHo36AxgcrRDk9VcB52OO8HBja3R8FHsUIVAiVXublg4azW0mHtHX0NnXrxFXQOVvE37E9Ct_CQvL6PnbXSvxDFPKgTJREtKkfm4SE1uIAg9LL2GYNAJLEI1ZQ1XEvFqHVqSd/s600/menjaga-konverter-turbin-angin-hangat.webp"
 pendahuluan: "Konverter daya di turbin angin mengubah energi mekanik menjadi listrik, tetapi fluktuasi suhu bisa menjadi musuh terbesar. Perubahan suhu yang mendadak memicu retakan pada sambungan solder joint serta deformasi pada bonding wire. Komponen ini menyumbang 13% kegagalan sistem dan 18,4% total downtime operasional."
+meta_description: "Menjaga konverter turbin angin tetap dingin: risiko siklus termal pada semikonduktor daya, inovasi active thermal control, dan peran hardware IGBT7 Infineon."
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph of an Indonesian wind turbine maintenance engineer inspecting a power electronics converter panel inside a nacelle, focusing on high power IGBT semiconductor modules with digital multimeter and infrared thermal camera."
 ---
 

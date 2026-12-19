@@ -6,6 +6,7 @@ date: "2026-11-02T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/troubleshooting-sensor-proximity-telemecanique-osisense-xs_poco.webp"
 pendahuluan: "Panduan troubleshooting sensor proximity Telemecanique OsiSense XS untuk mengatasi false triggering, arus bocor 2-kawat, dan gangguan serbuk logam mesin pabrik."
+meta_description: "Troubleshooting sensor proximity Telemecanique OsiSense XS: false triggering, arus bocor 2-kawat, kontaminasi serbuk besi, dan interferensi EMI."
 img_prompt: "Industrial maintenance technician diagnosing a Telemecanique OsiSense inductive proximity sensor on an automated conveyor line with digital multimeter."
 ---
 

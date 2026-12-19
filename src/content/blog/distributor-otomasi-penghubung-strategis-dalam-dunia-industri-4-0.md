@@ -1,12 +1,13 @@
 ---
 title: "Distributor Produk  Otomasi"
 slug: "distributor-otomasi-penghubung-strategis-dalam-dunia-industri-4-0"
-long_title: "Distributor Otomasi. Penghubung Strategis dalam Dunia Industri 4.0"
+long_title: "Distributor Otomasi: Penghubung Strategis di Industri 4.0"
 date: "2025-04-15T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjLvzuCt0hN9PADtkZ_RqXeLVW0b7pgJdKj9NCjgUoGifido7X4FLGyRy3pNRYURFOPu7pddFRqc1zYWVdgDJII_ZJsTA0ptTqekg-JvUGObZCw2-oKv1ZK8muyS3h1PtfvzFprhvw3VeBZCgoYWSrIVT4GpFajCpFNazPyoEjr-tHZIXtwc7XqJlrH0o9E/s600/distributor-otomasi-penghubung-strategis-dalam-dunia-industri-4-0.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. An industrial automation distributor warehouse with shelves of PLC modules, sensors, inverters, and servo drives in boxes, an Indonesian technician in gloves holding a control module in the foreground, modern warehouse with yellow safety lines, cool lighting, high detail, no text, no watermark."
 pendahuluan: "Industri 4.0 mengubah pabrik menjadi jaringan yang terhubung: mesin berkomunikasi, data mengalir, dan keputusan diambil berdasarkan informasi real-time. Di tengah transformasi itu, ada pemain yang jarang terlihat tapi sangat menentukan: distributor otomasi. Mereka menjadi jembatan antara produsen teknologi global dan pabrik lokal yang butuh komponen tepat untuk lini produksinya."
+meta_description: "Peran distributor otomasi di Industri 4.0: jembatan produsen teknologi global dan pabrik lokal, serta rute komponen sampai ke Indonesia."
 ---
 
 ## Mengapa Otomasi Menjadi Kebutuhan

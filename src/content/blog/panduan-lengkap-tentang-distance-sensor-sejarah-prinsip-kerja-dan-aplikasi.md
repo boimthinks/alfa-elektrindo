@@ -1,12 +1,13 @@
 ---
 title: "DISTANCE SENSOR"
 slug: "panduan-lengkap-tentang-distance-sensor-sejarah-prinsip-kerja-dan-aplikasi"
-long_title: "Panduan Lengkap tentang Distance Sensor: Sejarah, Prinsip Kerja, dan Aplikasi"
+long_title: "Distance Sensor: Sejarah, Prinsip Kerja, dan Aplikasinya"
 date: "2024-07-20T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjSPcNwE2IaT1J61uh20ZmWjmQH8euk4_IegLIavtA8EMu2XvcvxqJWeEka2NxO0gM4ZQwS5NFR8n0ZAqs83BbQfLVMG8TT8_VHJ5zP8LbRoElu-LbfU4boM-fW22I0SHlKH2-WiGA7lHvT_D-zeXRbfPgPV4gPeh-J8j-V4CWd20s-EpM1CpJ6H08KqR1O/s600/panduan-lengkap-tentang-distance-sensor-sejarah-prinsip-kerja-dan-aplikasi.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. Three distance sensors on a workbench: an ultrasonic sensor module, a laser distance sensor with a visible red beam, and an infrared proximity sensor, measuring distance to a small object, factory background, cool lighting, high detail, no text, no watermark."
 pendahuluan: "Distance sensor mengukur jarak antara sensor dengan objek di sekitarnya. Sensor ini menjadi dasar banyak teknologi: otomasi pabrik, sistem keamanan, navigasi robot, dan kendaraan otonom. Ada tiga jenis utama yang paling banyak dipakai, masing-masing dengan prinsip kerja dan keunggulannya sendiri."
+meta_description: "Panduan distance sensor: jenis utama, sejarah singkat teknologi, prinsip kerja, dan aplikasinya di otomasi pabrik sampai kendaraan otonom."
 ---
 
 ## Jenis Distance Sensor

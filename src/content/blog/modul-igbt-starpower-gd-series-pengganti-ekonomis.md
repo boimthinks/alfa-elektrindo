@@ -5,7 +5,7 @@ long_title: "Modul IGBT Starpower GD Series sebagai Pengganti Ekonomis"
 date: "2026-11-18T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "/img/modul-igbt-starpower-gd-series-pengganti-ekonomis_poco.webp"
-meta_description: "Panduan memilih modul IGBT Starpower GD series sebagai pengganti ekonomis Infineon dan Mitsubishi: cara mencocokkan arus, tegangan, dan paket agar retrofit tidak gagal."
+meta_description: "Panduan memilih modul IGBT Starpower GD series sebagai pengganti ekonomis Infineon dan Mitsubishi: cocokkan rating, paket, dan batas penggunaan."
 img_prompt: "Row of industrial IGBT power modules on a workbench beside a screwdriver and torque wrench, inverter drive chassis in the background, realistic workshop photography, no text."
 pendahuluan: "Panduan memilih modul IGBT Starpower GD series sebagai pengganti ekonomis modul Infineon dan Mitsubishi, mencakup cara mencocokkan rating arus dan tegangan, kecocokan paket, batas penggunaan, dan checklist pemesanan."
 ---

@@ -1,12 +1,13 @@
 ---
 title: "Cara Kerja IGBT"
 slug: "cara-kerja-igbt-penjelasan-lengkap-dan-aplikasinya-dalam-inverter-serta-saklar-elektronik"
-long_title: "Cara Kerja IGBT: Penjelasan Lengkap dan Aplikasinya dalam Inverter serta Saklar Elektronik"
+long_title: "Cara Kerja IGBT: Penjelasan Lengkap dan Aplikasinya"
 date: "2025-02-04T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6tokQNuUC3A8g27R8DZpMQ1kuCUvYFlz4zT-MPa6kzYoumk3n9n2XAI6liVl3k-w_sUo8gAu2ydbfQGK3z35AYuxY4eR0YHoSmrypPeX9Acb2iGUshUrCsTcO6lQ9v4a_xg6aDUMC7elvegz_5iqko-EGqUZudHbds82qA0qAWsX3-0HeC-FIDXyh8HoG/s600/cara-kerja-igbt-penjelasan-lengkap-dan-aplikasinya-dalam-inverter-serta-saklar-elektronik.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A close-up of an IGBT power module mounted on a large aluminum heatsink with a cooling fan inside an industrial inverter drive, printed circuit board with electrolytic capacitors in the background, blue accent lighting, high detail, no text, no watermark."
 pendahuluan: "IGBT (Insulated Gate Bipolar Transistor) adalah komponen yang menggabungkan keunggulan dua teknologi semikonduktor: kemudahan kontrol dari MOSFET dan kemampuan arus besar dari BJT. Komponen ini menjadi tulang punggung perangkat daya tinggi, mulai dari inverter, kontrol motor industri, sampai catu daya switching."
+meta_description: "Cara kerja IGBT: tiga terminal, peran di dalam inverter, fungsinya sebagai saklar elektronik, dan masalah yang sering muncul di lapangan."
 ---
 
 ## Tiga Terminal IGBT

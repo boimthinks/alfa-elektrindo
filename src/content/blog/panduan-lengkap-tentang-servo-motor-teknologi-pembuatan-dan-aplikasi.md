@@ -1,12 +1,13 @@
 ---
 title: "SERVO MOTOR"
 slug: "panduan-lengkap-tentang-servo-motor-teknologi-pembuatan-dan-aplikasi"
-long_title: "Panduan Lengkap tentang Servo Motor: Teknologi, Pembuatan, dan Aplikasi"
+long_title: "Panduan Lengkap tentang Servo Motor: Teknologi dan Aplikasi"
 date: "2024-07-19T07:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFrF1-FCDfZNcXvYGjmRajFo9hrs8KrJ6P92XGbZzbpm8THEZL939eQatntpTrnH_ZW9r-RfGxDWBruKOLgN7gdyKw35fX_oc9Bewpir3318dei5XrPfvwH8x7mvpQ1xmmCbJMJRMqHs0gOkACH-rTjmS3d7RxsjTi6VEp5xbjgegp6IgcdFqX09_pVpeY/s600/panduan-lengkap-tentang-servo-motor-teknologi-pembuatan-dan-aplikasi.webp"
 img_prompt: "Photorealistic wide 16:9 industrial banner photograph. A servo motor with an encoder on the back and a gearbox attached, mounted on an automation machine frame, black connector cable, blurred factory production line in the background, cool lighting, high detail, no text, no watermark."
 pendahuluan: "Servo motor adalah motor listrik yang dirancang untuk kontrol posisi, kecepatan, dan torsi secara presisi. Bedanya dengan motor biasa ada pada sistem umpan balik. Servo terus membaca posisi dari sensor, lalu mengoreksi gerakannya sehingga hasil akhir selalu sesuai perintah. Inilah yang membuat servo digunakan di mesin CNC, robot, dan lini otomasi."
+meta_description: "Panduan servo motor: komponen utama, bedanya dengan motor biasa, proses pembuatan, dan aplikasinya di mesin CNC, robot, serta lini otomasi."
 ---
 
 ## Komponen Utama Servo Motor

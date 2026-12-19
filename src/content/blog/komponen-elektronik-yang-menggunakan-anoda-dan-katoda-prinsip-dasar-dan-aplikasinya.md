@@ -1,12 +1,13 @@
 ---
 title: "Komponen yang Menggunakan Anoda dan Katoda"
 slug: "komponen-elektronik-yang-menggunakan-anoda-dan-katoda-prinsip-dasar-dan-aplikasinya"
-long_title: "Komponen Elektronik yang Menggunakan Anoda dan Katoda: Prinsip Dasar dan Aplikasinya"
+long_title: "Komponen Elektronik dengan Anoda dan Katoda: Prinsip Dasar"
 date: "2025-02-24T08:00:00.000Z"
 kategori: "Blog"
 fifu_image_url: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiiEK85hAa6X1Z8ZKFJEr2vho6bwE9OOsSaNqzlo8BhMDKmzren7acaJcDB1B_BEuDMvGYBNsSo1ybCdBucD4Jz2VLwxq1HkhH1w6ne6ptkPmncqU-kisN-IrmNHgyuIGaGICiNQ60KC3MWcIhGdUquj-EXpMI3yodTeEf7_0x1NdChbh7aOoyN9EXyPB9q/s600/b84e4dc45d53de0f9861768138c7734f_high.webp"
 img_prompt: "Photorealistic wide 16:9 technical banner photograph. An array of polarized electronic components on a workbench: a diode with marked anode and cathode stripes, an LED, a bipolar electrolytic capacitor with a polarity strip, and a SCR thyristor, warm workshop lighting, shallow depth of field, high detail, no text, no watermark."
 pendahuluan: "Anoda dan katoda adalah dua terminal yang menentukan arah aliran arus pada komponen elektronik polar. Anoda bermuatan positif dan menjadi tempat elektron dilepaskan, sedangkan katoda bermuatan negatif dan menjadi tempat elektron diterima. Memahami kedua terminal ini penting bukan hanya di kelas kimia, tapi juga dalam pekerjaan harian teknisi yang memasang dioda, LED, kapasitor elektrolit, dan komponen daya lainnya."
+meta_description: "Terminal anoda dan katoda pada komponen polar: prinsip dasar, penerapan di dioda, LED, kapasitor elektrolit, SCR, dan baterai."
 ---
 
 ## Dioda dan LED
