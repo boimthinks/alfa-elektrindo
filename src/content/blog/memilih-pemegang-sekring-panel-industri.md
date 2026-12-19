@@ -55,6 +55,12 @@ Jenis busbar dipakai pada panel arus besar. Pemegangnya dibaut ke busbar tembaga
 
 Untuk panel inverter dengan arus di atas 200 ampere, pemasangan langsung ke busbar lebih aman dibanding pemasangan pada rel DIN. Panas yang dihasilkan pada kontak rel DIN lebih besar, dan sirkulasi udara di dalam kabinet tidak selalu cukup untuk membuangnya.
 
+| Jenis pemasangan | Kontak dan kemampuan arus | Kelebihan | Keterbatasan dan penggunaan |
+|---|---|---|---|
+| Rel DIN | Kontak ke rel bergantung pada pegas penjepit | Posisi mudah diubah saat panel direkondisi | Kemampuan arus terbatas, kurang tepat untuk arus di atas 200 ampere |
+| Plat panel | Dibaut langsung ke plat logam di dalam kabinet | Kontak lebih baik dan kemampuan arus lebih tinggi | Posisi tetap dan sulit diubah |
+| Busbar | Dibaut ke busbar tembaga, sekring terhubung langsung ke busbar | Paling baik untuk arus tinggi | Membutuhkan perencanaan tata letak yang matang |
+
 ## Kesalahan yang membuat pemegang memanas
 
 Pemegang sekring yang memanas hampir selalu disebabkan salah satu dari empat hal berikut.
@@ -104,3 +110,25 @@ Suhu dalam kabinet bisa mencapai 60 derajat Celsius pada siang hari. Pada suhu i
 Periksa juga bahan bodi pemegang. Pemegang berbahan termoplastik murah akan melunak pada suhu tinggi, sementara pemegang dengan bodi keramik atau bahan termoset lebih tahan. Untuk panel di area panas, bahan bodi menjadi pertimbangan yang sama pentingnya dengan rating arus.
 
 Kalau panel Anda memakai sekring semikonduktor untuk melindungi modul dan Anda perlu memastikan pemegang yang dipakai sudah sesuai rating serta tipe sekringnya, tim Alfa Elektrindo bisa membantu pengecekan. Hubungi WhatsApp 0812-682-6672 untuk konsultasi komponen panel industri Anda.
+
+## Pertanyaan yang Sering Diajukan Seputar Pemegang Sekring Panel Industri
+
+### Kenapa pemegang sekring bisa membuat sekring cepat putus?
+
+Karena pemegang yang tidak sesuai menambah resistansi dan panas ke terminal sekring. Suhu sekitar sekring naik, karakteristik arus-waktunya bergeser, dan sekring bisa putus lebih cepat dari seharusnya atau justru tidak putus saat dibutuhkan.
+
+### Berapa rating tegangan pemegang untuk panel inverter DC link 560 sampai 700 volt?
+
+Rating tegangan pemegang harus sama atau lebih tinggi dari tegangan sistem. Pemegang 250 volt tidak layak dipakai walaupun arusnya cukup, karena setelah sekring putus tegangan penuh muncul di antara terminal dan bisa memicu busur listrik bila jarak isolasinya kurang.
+
+### Jenis pemasangan apa yang aman untuk arus di atas 200 ampere?
+
+Pemasangan langsung ke busbar. Kontak rel DIN menghasilkan panas lebih besar dan sirkulasi udara di dalam kabinet tidak selalu cukup membuangnya.
+
+### Apa saja tanda pemegang sekring sudah kepanasan?
+
+Terminal berubah kebiruan atau kehitaman, bodi pemegang berubah warna atau retak, dan suhu satu terminal mencolok dibanding terminal lain pada pemegang yang sama saat beban normal.
+
+### Bagaimana cara memeriksa pemegang yang sudah dipakai bertahun-tahun?
+
+Periksa visual warna dan retak bodi, ukur suhu terminal saat beban normal, periksa torsi baut dengan torque screwdriver, dan cek bekas busur api pada kontak. Saat mengganti, pastikan panjang, diameter, tipe terminal, dan slot mikrosaklar sekring cocok, lalu lakukan uji beban bertahap.

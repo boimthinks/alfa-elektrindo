@@ -23,6 +23,12 @@ Netral adalah konduktor yang membawa arus operasi. Pada sistem tiga fasa, netral
 
 Bodi kabinet adalah bagian dari jalur PE, bukan titik pentanahan itu sendiri. Menyambung kabel PE ke bodi kabinet hanya sah kalau bodi kabinet sendiri terhubung ke sistem pentanahan melalui konduktor yang benar. Kalau sambungan antar panel ke tanah tidak ada, bodi kabinet hanya "mengambang" dan tidak melindungi apa pun.
 
+| Konduktor atau bagian | Fungsi | Membawa arus operasi | Kesalahan umum |
+|---|---|---|---|
+| PE (protective earth) | Menyalurkan arus gangguan ke titik pentanahan, menjaga bodi tetap aman | Tidak | Dicampur dengan netral, ukuran terlalu kecil, atau disambung ke pipa air |
+| Netral | Konduktor pembawa arus operasi, terhubung ke titik bintang transformator | Ya | Disambung ke PE di dalam panel sehingga memicu arus sirkulasi |
+| Bodi kabinet | Bagian dari jalur PE, bukan titik pentanahan itu sendiri | Tidak | Hanya diandalkan sebagai titik pentanahan padahal sambungan ke tanah belum ada |
+
 ## Jalur arus gangguan saat isolasi gagal
 
 Saat isolasi antara bagian bertegangan dan bodi panel gagal, arus gangguan mengalir melalui bodi dan konduktor PE kembali ke sumber. Jalur itu harus punya impedansi cukup rendah agar arus gangguan besar dan pengaman bisa memutus dengan cepat.
@@ -98,3 +104,25 @@ Panel yang baik punya dokumentasi pentanahan: gambar jalur PE, titik sambungan, 
 Saat panel direkondisi, dokumentasi ini menjadi acuan. Teknisi yang mengerjakan rekondisi bisa memastikan jalur PE tidak terputus oleh penambahan komponen baru atau perubahan tata letak kabel.
 
 Kalau panel Anda mengalami kegagalan modul berulang dan perlu memeriksa kesesuaian pentanahan serta spesifikasi modul pengganti, tim Alfa Elektrindo bisa membantu pengecekan. Hubungi WhatsApp 0812-682-6672 untuk konsultasi komponen dan sistem panel Anda.
+
+## Pertanyaan yang Sering Diajukan Seputar Pentanahan Panel Inverter
+
+### Apa beda PE, netral, dan bodi kabinet?
+
+PE menyalurkan arus gangguan ke titik pentanahan dan tidak dialiri arus operasi, netral membawa arus operasi dan terhubung ke titik bintang transformator, sedangkan bodi kabinet adalah bagian dari jalur PE yang hanya sah bila tersambung ke sistem pentanahan melalui konduktor yang benar.
+
+### Kenapa netral tidak boleh disambung ke PE di panel inverter?
+
+Karena sambungan itu membuat arus operasi mengalir melalui bodi panel dan konduktor PE. Akibatnya sambungan memanas, peralatan lain terganggu, dan arus sirkulasi muncul pada jalur PE saat panel beroperasi.
+
+### Berapa ukuran konduktor PE yang layak?
+
+Untuk panel arus besar, ukuran konduktor PE umumnya minimal setengah dari ukuran konduktor fasa dengan batas atas sesuai standar instalasi. Pada panel dengan arus gangguan potensial sangat besar, ukuran dan jalurnya perlu dihitung.
+
+### Kenapa modul pengganti cepat rusak walau mereknya sama?
+
+Karena pentanahan yang buruk membuat arus kapasitif dan medan frekuensi tinggi dari switching IGBT tidak terbuang dengan baik. Modul menerima tegangan lebih pada isolasinya, isolasi melemah, dan kegagalan terjadi lebih cepat.
+
+### Bagaimana cara memeriksa pentanahan panel inverter?
+
+Ukur kontinuitas dari titik PE panel ke titik pentanahan utama, periksa sambungan visual dan baut yang longgar, ukur arus pada konduktor PE saat tanpa beban, lalu periksa perbedaan potensial antara bodi panel dan titik pentanahan. Untuk impedansi loop gangguan, diperlukan alat khusus saat commissioning atau audit kelistrikan.
