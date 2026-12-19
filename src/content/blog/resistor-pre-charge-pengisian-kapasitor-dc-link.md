@@ -2,13 +2,13 @@
 title: "Resistor Pre-Charge DC Link"
 slug: "resistor-pre-charge-pengisian-kapasitor-dc-link"
 long_title: "Resistor Pre-Charge Pengisian Kapasitor DC Link Inverter"
-date: "2026-12-16T08:00:00.000Z"
+date: "2026-12-20"
 kategori: "Blog"
 fifu_image_url: "/img/resistor-pre-charge-pengisian-kapasitor-dc-link.webp"
 meta_description: "Fungsi resistor pre-charge saat inverter pertama kali dinyalakan, cara menghitung nilai dan dayanya, serta gejala yang muncul kalau komponen ini dilewati."
 img_prompt: "Photorealistic photograph of an Indonesian technician in a navy work shirt connecting a ceramic wirewound resistor across a contactor on a DC link capacitor bank inside an industrial inverter panel, screwdriver in hand, capacitor bank and busbar visible behind, cool workshop lighting, no text, no logos."
 pendahuluan: "Saat inverter dinyalakan, kapasitor DC link masih kosong dan bertindak seperti korsleting sesaat. Resistor pre-charge yang menahan arus awal itu sering dianggap komponen pelengkap, padahal tanpanya kontaktor dan sekring bisa rusak dalam hitungan milidetik."
-draft: true
+draft: false
 ---
 
 Inverter yang baru dinyalakan tidak langsung bekerja seperti saat beroperasi. Ada satu momen singkat di mana kapasitor DC link masih kosong, dan pada momen itu arus yang mengalir bisa berkali-kali lipat arus normalnya. Resistor pre-charge adalah komponen yang mengatur momen tersebut.
