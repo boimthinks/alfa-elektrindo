@@ -2,7 +2,7 @@
 import Layout from '../../layouts/Layout.astro';
 import PageHeader from '../../components/PageHeader.astro';
 import ProductCard from '../../components/ProductCard.astro';
-import { getAllData } from '../../lib/data';
+import { getAllData, buildPublicImgLookup, resolvePartImageUrl } from '../../lib/data';
 
 export async function getStaticPaths() {
   const { part } = await getAllData();
@@ -17,7 +17,16 @@ export async function getStaticPaths() {
   });
 }
 
-const { product, relatedProducts } = Astro.props;
+const { product: rawProduct, relatedProducts: rawRelatedProducts } = Astro.props;
+const imgLookup = buildPublicImgLookup();
+const product = {
+  ...rawProduct,
+  fifu_image_url: resolvePartImageUrl(rawProduct.slug, rawProduct.title, rawProduct.fifu_image_url, imgLookup),
+};
+const relatedProducts = rawRelatedProducts.map((p) => ({
+  ...p,
+  fifu_image_url: resolvePartImageUrl(p.slug, p.title, p.fifu_image_url, imgLookup),
+}));
 
 const absoluteImageUrl = product.fifu_image_url
   ? (product.fifu_image_url.startsWith('http') ? product.fifu_image_url : `https://alfa.elektrindo.co.id${product.fifu_image_url}`)

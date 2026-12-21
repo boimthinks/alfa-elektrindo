@@ -1,0 +1,146 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import { getAllData, buildPublicImgLookup, resolvePartImageUrl } from '../../../lib/data';
+
+export async function getStaticPaths() {
+  const { category, part } = await getAllData();
+  return category.map((cat) => {
+    const categoryParts = part.filter(p => p.category === cat.name);
+    return {
+      params: { slug: cat.slug },
+      props: {
+        categoryName: cat.name,
+        categorySlug: cat.slug,
+        categoryParts,
+      },
+    };
+  });
+}
+
+const { categoryName, categorySlug, categoryParts: rawCategoryParts } = Astro.props;
+const imgLookup = buildPublicImgLookup();
+const categoryParts = rawCategoryParts.map((p) => ({
+  ...p,
+  fifu_image_url: resolvePartImageUrl(p.slug, p.title, p.fifu_image_url, imgLookup),
+}));
+
+const placeholderParts = categoryParts
+  .filter(p => !p.fifu_image_url || p.fifu_image_url.includes('placeholder-product'))
+  .sort((a, b) => (a.manufacturer || '').localeCompare(b.manufacturer || '') || a.title.localeCompare(b.title));
+
+const total = placeholderParts.length;
+const totalCategory = categoryParts.length;
+const completed = totalCategory - total;
+
+const byManufacturer = new Map<string, typeof placeholderParts>();
+for (const p of placeholderParts) {
+  const key = p.manufacturer || '(Tanpa Manufacturer)';
+  if (!byManufacturer.has(key)) byManufacturer.set(key, []);
+  byManufacturer.get(key)!.push(p);
+}
+const sortedBrands = [...byManufacturer.entries()].sort((a, b) => b[1].length - a[1].length);
+---
+
+<Layout
+  title={`Placeholder ${categoryName} (${total}) | Internal`}
+  description={`Daftar sementara part ${categoryName} yang masih memakai gambar placeholder.`}
+  noindex={true}
+>
+  <section class="py-12 bg-paper min-h-screen">
+    <div class="container mx-auto px-4">
+      <div class="hard-card p-6 md:p-8 mb-10">
+        <div class="flex flex-wrap items-center justify-between gap-3 mb-4 text-xs font-mono">
+          <div class="flex items-center gap-2 text-gray-500">
+            <a href="/temp/" class="hover:text-primary">Semua Placeholder</a>
+            <span>/</span>
+            <a href={`/ca/${categorySlug}/`} class="hover:text-primary">{categoryName}</a>
+            <span>/</span>
+            <span class="text-navy font-bold">temp</span>
+          </div>
+          <span class="px-2.5 py-1 rounded bg-gray-100 text-gray-600 uppercase tracking-wider">Noindex · Internal</span>
+        </div>
+
+        <h1 class="text-2xl font-mono font-bold text-navy uppercase tracking-widest mb-3">
+          Placeholder Gambar: {categoryName}
+        </h1>
+        <p class="text-gray-600 text-sm mb-5 leading-relaxed">
+          Simpan gambar produk ke folder <code class="bg-gray-100 px-1.5 py-0.5 rounded text-navy">public/img/</code> dengan nama file sesuai slug di bawah (ekstensi <code class="bg-gray-100 px-1 rounded">.webp</code>, <code class="bg-gray-100 px-1 rounded">.png</code>, atau <code class="bg-gray-100 px-1 rounded">.jpg</code>). Begitu file ada di <code class="bg-gray-100 px-1 rounded">public/img/</code>, part otomatis keluar dari halaman ini dan gambar langsung tampil di katalog.
+        </p>
+
+        <div class="flex flex-wrap items-center gap-8 font-mono pt-4 border-t border-divider">
+          <div class="flex items-center gap-3">
+            <span class="text-4xl font-bold text-primary">{total}</span>
+            <span class="text-xs uppercase tracking-widest text-gray-500">masih placeholder<br/>dari {totalCategory} total {categoryName}</span>
+          </div>
+          <div class="flex items-center gap-3">
+            <span class="text-2xl font-bold text-navy">{completed}</span>
+            <span class="text-xs uppercase tracking-widest text-gray-500">sudah punya gambar</span>
+          </div>
+        </div>
+      </div>
+
+      {total === 0 ? (
+        <div class="hard-card p-10 text-center">
+          <p class="font-mono text-sm font-bold text-navy uppercase tracking-wider mb-2">Semua part {categoryName} sudah punya gambar</p>
+          <p class="text-sm text-gray-500 mb-6">Tidak ada part yang tersisa di daftar placeholder untuk kategori ini.</p>
+          <a href={`/ca/${categorySlug}/`} class="inline-block bg-navy text-white px-5 py-2.5 rounded-lg font-mono text-xs uppercase tracking-wider hover:bg-primary transition-colors">
+            Lihat Katalog {categoryName}
+          </a>
+        </div>
+      ) : (
+        sortedBrands.map(([brand, items]) => (
+          <div class="mb-10">
+            <div class="flex items-center gap-4 mb-4">
+              <h2 class="eyebrow text-navy uppercase tracking-widest">{brand}</h2>
+              <span class="text-xs font-mono font-bold text-white bg-primary rounded px-2 py-0.5">{items.length}</span>
+              <div class="h-px flex-grow bg-divider"></div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4">
+              {items.map(p => (
+                <div class="hard-card p-3 flex flex-col justify-between hover:border-primary transition-colors">
+                  <a href={`/part/${p.slug}/`} class="block">
+                    <div
+                      class="w-full h-24 mb-2 rounded bg-gray-100 border border-divider"
+                      style={`background-image: url('${p.fifu_image_url || '/placeholder-product.png'}'); background-size: contain; background-position: center; background-repeat: no-repeat;`}
+                    ></div>
+                    <div class="font-mono text-xs font-bold text-navy break-words hover:text-primary">{p.title}</div>
+                  </a>
+                  <div class="mt-2 pt-2 border-t border-divider flex items-center justify-between gap-2">
+                    <code class="text-[10px] font-mono text-gray-500 truncate" title={`${p.slug}.webp`}>{p.slug}.webp</code>
+                    <button
+                      type="button"
+                      data-copy={`${p.slug}.webp`}
+                      class="copy-filename-btn shrink-0 text-[10px] font-mono px-2 py-0.5 rounded border border-divider text-navy hover:bg-primary hover:text-white hover:border-primary transition-colors cursor-pointer"
+                      title="Salin nama file"
+                    >
+                      Salin
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        ))
+      )}
+    </div>
+  </section>
+
+  <script is:inline>
+    document.addEventListener('astro:page-load', () => {
+      document.querySelectorAll('.copy-filename-btn').forEach((btn) => {
+        btn.addEventListener('click', async () => {
+          const text = btn.getAttribute('data-copy');
+          if (!text) return;
+          try {
+            await navigator.clipboard.writeText(text);
+            const prev = btn.textContent;
+            btn.textContent = 'Tersalin';
+            setTimeout(() => { btn.textContent = prev; }, 1200);
+          } catch {
+            // Abaikan jika clipboard ditolak
+          }
+        });
+      });
+    });
+  </script>
+</Layout>

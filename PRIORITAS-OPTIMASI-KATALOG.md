@@ -10,27 +10,27 @@ Dokumen ini adalah **panduan kerja prioritas utama** di Alfa Elektrindo untuk me
 
 **Keputusan strategis: penjualan IGBT didorong lebih dahulu sebelum brand/kategori lain.** Kategori `IGBT Modules` adalah kategori terbesar (±96 part) dengan nilai transaksi tertinggi, dan 70% konversi B2B berasal dari exact part number. Seluruh kapasitas kerja (input part, gambar, artikel pilar) dialokasikan dulu ke klaster IGBT di bawah ini sebelum kembali ke thyristor, dioda, fuse, sensor, atau SPD.
 
-### 0A. Pembersihan gambar placeholder IGBT (PRIORITAS #1 — 47 part teridentifikasi)
-Audit 2026-11-20: masih ada **47 part kategori `IGBT Modules`** memakai `/placeholder-product.png` (39 part sisa audit sebelumnya + 8 part baru batch 0B 2026-11-20 yang belum ada fotonya). Daftar (per brand):
+### 0A. Pembersihan gambar placeholder IGBT (PRIORITAS #1 — 51 part teridentifikasi)
+Audit 2026-12-21: masih ada **51 part kategori `IGBT Modules`** memakai `/placeholder-product.png` (40 part sebelum batch 2026-12-21 + 11 part baru batch 2026-12-21 yang belum ada fotonya). Daftar (per brand):
 
 | Brand | Part placeholder |
 |:---|:---|
-| **Infineon** | `FF150R12KS4`, `FF200R12KT4`, `FF200R17KE3`, `FF225R12ME4`, `FF300R12KS4`, `FF300R12ME4-B60`, `FF300R17KE3`, `FF400R12KT3`, `FF400R12KT4`, `FF450R12KE4`, `FF900R12IP4`, `FP10R12YT3`, `FP15R12W2T4`*, `FP25R12U1T4`, `FP25R12W2T4`, `FP25R12W2T4_B11`, `FP35R12W2T4`, `FP40R12KE3`, `FP50R12KT3`, `FP50R12KT4`, `FP50R12KT4G`*, `FP75R12KT4-B15`, `FS150R17KE3FG-S1`, `FS225R12KE3`, `FS225R12KE3-AGDR-71C-S`, `FS300R12KE3`, `FS300R12KE3-AGDR-72C`, `FS30R06XE3`, `FS450R12KE3-S1`, `FZ600R12KE3`, `FZ2400R12HP4` |
-| **Semikron** | `BSM15GP120`, `BSM35GP120`, `BSM50GP120-2`, `BSM150GB120DN2`, `BSM300GB120DLC`, `BSM100GD120DN2`, `SKM150GB12T4`*, `SKM200GB12T4`*, `SKM400GB123D`*, `SKM400GB126D`*, `SKiiP 13AC12T4V1`*, `SKiiP 23AC12T4V1`* |
-| **Mitsubishi** | `CM300DY1-24NF` |
-| **Starpower** | `GD50HFU120C1S`, `GD300HFL120C2ST` |
+| **Infineon** | `FF200R12KT4`, `FF200R17KE3`, `FF225R12ME4`, `FF300R12KS4`, `FF300R12ME4-B60`, `FF300R17KE3`, `FF400R12KT3`, `FF400R12KT4`, `FF450R12KE4`, `FF900R12IP4`, `FP10R12W1T4`†, `FP10R12YT3`, `FP15R12W1T4`†, `FP15R12W2T4`*, `FP25R12U1T4`, `FP25R12W2T4`, `FP25R12W2T4_B11`, `FP25R12W2T4P`†, `FP35R12W2T4`, `FP40R12KE3`, `FP50R12KT3`, `FP50R12KT4`, `FP50R12KT4G`*, `FP50R12W2T7`†, `FP75R12KT4-B15`, `FS150R17KE3FG-S1`, `FS225R12KE3`, `FS300R12KE3`, `FS30R06XE3`, `FS450R12KE3-S1`, `FZ2400R12HP4`, `FZ600R12KE3` |
+| **Semikron** | `SKiiP 12AC12T4V1`†, `SKiiP 13AC12T4V1`*, `SKiiP 23AC12T4V1`*, `SKiiP 24AC12T4V1`†, `SKiiP 25AC12T4V1`†, `SKM100GB12T4`†, `SKM150GB12T4`*, `SKM200GB063D`†, `SKM200GB12T4`*, `SKM300GB12T4`†, `SKM400GB123D`*, `SKM400GB126D`*, `SKM75GB063D`† |
+| **ABB** | `FS225R12KE3/AGDR-71C S`, `FS300R12KE3/AGDR-72C` |
 | **IXYS** | `IXGN400N60A3`, `IXXN110N65B4H1` |
-| **Lainnya** | `P830A3203` |
+| **Mitsubishi Electric** | `CM300DY1-24NF` |
+| **VINCOTECH** | `P830A3203` |
 
-Tanda `*` = part baru batch 0B 2026-11-20 yang belum punya foto.
+Tanda `*` = part baru batch 0B 2026-11-20; tanda `†` = part baru batch 0B 2026-12-21. Total placeholder seluruh kategori kini **126 part** (115 sebelum batch + 11 part baru).
 
 Urutan pengerjaan: mulai dari **Infineon FF/FS** (sudah punya artikel pilar `penyebab-modul-igbt-inverter-meledak-dan-solusi-penggantian` sehingga trafiknya sudah berjalan), lalu **FP**, lalu **Semikron BSM/SKM/SKiiP**, **Mitsubishi CM**, **Starpower GD**, **IXYS**. Setiap part yang mendapat foto lokal wajib diperiksa labelnya terhadap part number (pola kerja seperti batch KP dan Fuji 2MBI300U2B-060-50).
 
 ### 0B. Input part number IGBT yang belum ada (PRIORITAS #2)
 - ~~**Fuji Electric**: `6MBP50RTA060`, `6MBP50RTB060`, `7MBP50RA060`, `7MBP100RA060`.~~ ✅ Selesai 2026-11-18 (total Fuji kini 17 part).
-- ~~**Infineon FP**: batch 1 (3 part) — `FP15R12W2T4`, `FP25R12W2T4` (ditulis ulang berbasis datasheet), `FP50R12KT4G`.~~ ✅ Selesai 2026-11-20. Lanjut: varian `FP10R12W1T4`, `FP15R12W1T4`, `FP25R12W2T4P`, `FP50R12W2T7`.
-- ~~**Semikron SKM**: batch 1 (4 part) — `SKM150GB12T4`, `SKM200GB12T4`, `SKM400GB123D`, `SKM400GB126D`.~~ ✅ Selesai 2026-11-20. Lanjut: `SKM100GB12T4`, `SKM300GB12T4`, `SKM75GB063D`, `SKM200GB063D`.
-- ~~**SKiiP / MiniSKiiP**: batch 1 (2 part) — `SKiiP 13AC12T4V1` (housing II 1), `SKiiP 23AC12T4V1` (housing II 2).~~ ✅ Selesai 2026-11-20. Lanjut: `SKiiP 24AC12T4V1`, `SKiiP 25AC12T4V1`, `SKiiP 12AC12T4V1`.
+- ~~**Infineon FP**: batch 1 (3 part) — `FP15R12W2T4`, `FP25R12W2T4` (ditulis ulang berbasis datasheet), `FP50R12KT4G`.~~ ✅ Selesai 2026-11-20. ~~Batch 2 (4 part) — `FP10R12W1T4`, `FP15R12W1T4`, `FP25R12W2T4P`, `FP50R12W2T7`.~~ ✅ Selesai 2026-12-21 (total FP 15 part, Infineon 67 part).
+- ~~**Semikron SKM**: batch 1 (4 part) — `SKM150GB12T4`, `SKM200GB12T4`, `SKM400GB123D`, `SKM400GB126D`.~~ ✅ Selesai 2026-11-20. ~~Batch 2 (4 part) — `SKM100GB12T4`, `SKM300GB12T4`, `SKM75GB063D`, `SKM200GB063D`.~~ ✅ Selesai 2026-12-21 (total SKM 14 part).
+- ~~**SKiiP / MiniSKiiP**: batch 1 (2 part) — `SKiiP 13AC12T4V1` (housing II 1), `SKiiP 23AC12T4V1` (housing II 2).~~ ✅ Selesai 2026-11-20. ~~Batch 2 (3 part) — `SKiiP 24AC12T4V1`, `SKiiP 25AC12T4V1`, `SKiiP 12AC12T4V1`.~~ ✅ Selesai 2026-12-21 (total SKiiP 6 part, Semikron 51 part).
 - **Starpower GD**: varian lanjutan + konten substitusi ekonomis IGBT.
 
 ### 0C. Artikel pilar IGBT (PRIORITAS #3)
@@ -107,17 +107,17 @@ Catatan pengerjaan:
 
 ## 2. Matriks Audit Brand & Series Target
 
-Total katalog awal saat audit: **548 part**. Kondisi akhir **2026-11-20**: **628 part**, **80 artikel blog**, **74 kategori**, **74 brand** (setelah konsolidasi taksonomi kategori & manufacturer, batch MTL, Fuji Electric, KP Thyristor, serta batch 0B IGBT Semikron/Infineon).
+Total katalog awal saat audit: **548 part**. Kondisi akhir **2026-12-21**: **627 part**, **103 artikel blog** (100 terbit, 3 draft), **74 kategori**, **74 brand** (setelah konsolidasi taksonomi kategori & manufacturer, batch MTL, Fuji Electric, KP Thyristor, serta batch 0B IGBT Semikron/Infineon).
 
 | No | Brand | Target Series / Prefix | Status di Website | Part yang Tersedia Saat Ini | Rencana Aksi Bertahap |
 |:---|:---|:---|:---|:---|:---|
 | 1 | **Semikron** | `SKN` (Stud Diode Anoda) | **Ada (3)** | `SKN 100/16`, `SKN 240-16`, `SKN 71/12 UNF` | Artikel pilar Klaster 2 terbit (`perbedaan-stud-diode-semikron-skn-dan-skr-pada-heatsink`) |
 | | | `SKR` (Stud Diode Katoda) | **Ada (3)** | `SKR 100/16`, `SKR 26/16`, `SKR 71/16` | Artikel pilar Klaster 2 terbit (`perbedaan-stud-diode-semikron-skn-dan-skr-pada-heatsink`) |
-| | | `SKM` (IGBT Module) | **Ada (10)** | `SKM75GB12T4`, `SKM150GB12T4`, `SKM200GB12T4`, `SKM195GB066D`, `SKM200GB125D`, `SKM400GAL12E4`, `SKM400GB066D`, `SKM400GB123D`, `SKM400GB125D`, `SKM400GB126D` | Batch 1 selesai 2026-11-20 (seri T4 1200 V 150/200 A + GB123D/GB126D 400 A). Lanjut varian 600 V dan 1700 V |
+| | | `SKM` (IGBT Module) | **Ada (14)** | `SKM75GB063D`, `SKM75GB12T4`, `SKM100GB12T4`, `SKM150GB12T4`, `SKM195GB066D`, `SKM200GB063D`, `SKM200GB12T4`, `SKM200GB125D`, `SKM300GB12T4`, `SKM400GAL12E4`, `SKM400GB066D`, `SKM400GB123D`, `SKM400GB125D`, `SKM400GB126D` | Batch 1 selesai 2026-11-20 (T4 1200 V 150/200 A + GB123D/GB126D 400 A). Batch 2 selesai 2026-12-21 (`SKM100GB12T4`, `SKM300GB12T4`, `SKM75GB063D`, `SKM200GB063D`) |
 | | | `SKKT` (Thyristor Module) | **Ada (5)** | `SKKT 132/16 E`, `SKKT 57/16 E`, `SKKT 106/16 E`, `SKKT 162/16 E`, `SKKT 250/16 E` | Lengkap varian SEMIPACK 1, 2, 3 |
 | | | `SKKH` (Thyristor/Diode) | **Ada (4)** | `SKKH 107/16 E`, `SKKH 72/16 E`, `SKKH 162/16 E`, `SKKH 250/16 E` | Lengkap varian SEMIPACK 1, 2, 3 |
 | | | `SKKD` (Diode Module) | **Ada (3)** | `SKKD 46/16`, `SKKD 100/16`, `SKKD 162/16` | Lengkap varian SEMIPACK 1 & 2 |
-| | | `SKIIP` (IPM / Intelligent) | **Ada (3)** | `SKiiP 37AC12T4V1`, `SKiiP 13AC12T4V1`, `SKiiP 23AC12T4V1` | Batch 1 MiniSKiiP selesai 2026-11-20 (housing II 1 dan II 2, 1200 V / 25 A nom). Lanjut `SKiiP 24AC12T4V1`, `SKiiP 25AC12T4V1` |
+| | | `SKIIP` (IPM / Intelligent) | **Ada (6)** | `SKiiP 12AC12T4V1`, `SKiiP 13AC12T4V1`, `SKiiP 23AC12T4V1`, `SKiiP 24AC12T4V1`, `SKiiP 25AC12T4V1`, `SKiiP 37AC12T4V1` | Batch 1 selesai 2026-11-20 (housing II 1 dan II 2, 1200 V / 25 A nom). Batch 2 selesai 2026-12-21 (`SKiiP 12AC12T4V1`, `SKiiP 24AC12T4V1`, `SKiiP 25AC12T4V1`) |
 | | | `SKKE` (Diode Module) | **Ada (4)** | `SKKE 81/16`, `SKKE 162/16`, `SKKE 380/16`, `SKKE 600/16` | Selesai di-input (SEMIPACK 1, 2, 3, 4) |
 | | | `SKVC` (Varistor Module) | **Ada (1)** | `SKVC 20A-460` | Selesai di-input (Modul proteksi MOV) |
 | | | `SKKQ` (Thyristor Module) | **Ada (2)** | `SKKQ 430/14 E`, `SKKQ 560/14 E` | Selesai di-input (SEMIPACK 5 arus besar) |
@@ -127,7 +127,7 @@ Total katalog awal saat audit: **548 part**. Kondisi akhir **2026-11-20**: **628
 | | | `MCD` (Thyristor/Diode) | **Ada (5)** | `MCD 26-16IO1B`, `MCD 44-16IO1B`, `MCD 95-16IO1B`, `MCD 162-16IO1B`, `MCD 312-16IO1` | Selesai di-input (27A s.d. 320A) |
 | | | `VVZ` (Bridge Rectifier) | **Ada (3)** | `VVZ 40-16IO1`, `VVZ 70-16IO7`, `VVZ 110-16IO7` | Selesai di-input (3-phase half-controlled) |
 | 3 | **Infineon** | `FF` (Dual IGBT Module) | **Ada (15)** | `FF150R12KS4`, `FF200R12KT4`, `FF300R12KT4`, `FF450R12KE4`, dll. | Artikel pilar terbit |
-| | | `FP` (Dual IGBT Module / PIM) | **Ada (12)** | `FP10R12YT3`, `FP15R12W2T4`, `FP25R12W2T4`, `FP25R12U1T4`, `FP25R12W2T4_B11`, `FP35R12W2T4`, `FP40R12KE3`, `FP50R12KT3`, `FP50R12KT4`, `FP50R12KT4G`, `FP75R12KT4-B15` | Batch 1 selesai 2026-11-20 (FP15R12W2T4 baru, FP25R12W2T4 ditulis ulang berbasis datasheet IGBT4, FP50R12KT4G baru). Lanjut varian W1T4, W2T4P, W2T7 |
+| | | `FP` (Dual IGBT Module / PIM) | **Ada (15)** | `FP10R12W1T4`, `FP10R12YT3`, `FP15R12W1T4`, `FP15R12W2T4`, `FP25R12U1T4`, `FP25R12W2T4`, `FP25R12W2T4P`, `FP25R12W2T4_B11`, `FP35R12W2T4`, `FP40R12KE3`, `FP50R12KT3`, `FP50R12KT4`, `FP50R12KT4G`, `FP50R12W2T7`, `FP75R12KT4-B15` | Batch 1 selesai 2026-11-20 (FP15R12W2T4, FP25R12W2T4 ditulis ulang, FP50R12KT4G). Batch 2 selesai 2026-12-21 (`FP10R12W1T4`, `FP15R12W1T4`, `FP25R12W2T4P`, `FP50R12W2T7`) |
 | | | `TT` (Thyristor Module) | **Ada (4)** | `TT120N16SOF`, `TT142N16KOF`, `TT285N16KOF`, `TT500N16KOF` | Tambah varian TT |
 | | | `FS` (Sixpack IGBT) | **Ada (5)** | `FS150R17KE3FG-S1`, `FS225R12KE3`, `FS300R12KE3`, `FS450R12KE3-S1`, `FS30R06XE3` | Artikel pilar terbit |
 | | | `DDB` (Diode Bridge) | **Ada (5)** | `DDB6U84N16RR`, `DDB6U104N16RR`, `DDB6U134N16RR`, `DDB6U145N16L`, `DDB6U205N16L` | Batch 1 selesai di-input (EconoBRIDGE™ + IsoPACK™); lanjut varian `DDB6U50N16W1R`, `DDB6U75N16W1R`, `DDB6U30N08VR` |
@@ -515,3 +515,21 @@ Setelah menambah part atau artikel baru:
   - Lima prompt gambar dicatat ke `_workflow/inbox-gambar/ANTREAN.md` via `gambar.py prompt --rasio 4:3`.
   - Verifikasi: `npm run build` sukses **936 halaman** setelah kelima artikel berubah status menjadi terbit, `dist/` tidak lagi memiliki direktori `jual`, `python3 _workflow/cek_tautan.py --id 1` bersih. `CONTENT_INDEX.md` disinkronkan, `SUMBER-PENGETAHUAN.md` bagian 10.1 diperbarui.
   - Catatan terbuka: kelima gambar `public/img/<slug>.webp` belum ada sehingga `status.py --gambar` melaporkan 5 referensi hilang sampai Fase B menghasilkan gambarnya. Halaman `/blog/` menampilkan `placeholder-blog.png`, sedangkan `terbit.py` tidak lagi relevan untuk artikel ini karena sudah `draft: false`.
+
+- **[2026-12-21]**: Eksekusi lanjutan Prioritas 0B — input **11 part number baru** kategori `IGBT Modules` (Infineon FP, Semikron SKM, dan SKiiP/MiniSKiiP), seluruh angka dari datasheet resmi masing-masing pabrikan:
+  - **Infineon FP** (4 part, PIM EasyPIM):
+    - `FP10R12W1T4` (1200 V, ICnom 10 A, IC 20 A @ Tc 25 °C, ICRM 20 A, Ptot 105 W, VCE(sat) 1,85 V @ 25 °C / 2,15 V @ 125 °C / 2,25 V @ 150 °C, VF 1,75 V, Cies 0,60 nF, tpsc 10 µs, Visol 2,5 kV, EasyPIM 1B, berat 24 g, NTC 5 kΩ, UL E83335).
+    - `FP15R12W1T4` (1200 V, ICnom 15 A, IC 28 A @ Tc 25 °C, ICRM 30 A, Ptot 130 W, VCE(sat) 1,85 V maks 2,25 V, VF 2,00 V maks 2,65 V, Cies 0,89 nF, tpsc 10 µs / 55 A, Visol 2,5 kV, berat 24 g, NTC 5 kΩ/B25-100 3433 K, UL E83335).
+    - `FP25R12W2T4P` (1200 V, ICnom 25 A @ TH 90 °C, ICRM 50 A, VCE(sat) 1,85 V / 2,15 V / 2,25 V, VF 1,75 V, Cies 1,45 nF, tpsc 10 µs / 90 A, dioda rectifier VRRM 1600 V/IFSM 450 A, RthJH 1,19 K/W dengan TIM pra-terpasang, EasyPIM 2B, berat 39 g).
+    - `FP50R12W2T7` (1200 V, ICnom 50 A, ICRM 100 A, TRENCHSTOP IGBT7 + Emitter Controlled 7, VCE(sat) 1,50 V @ 25 °C / 1,64 V @ 125 °C / 1,72 V @ 175 °C data awal, VF 1,72 V @ 25 °C, Cies 11,1 nF, ISC 190 A, brake chopper ICDC 35 A / ICRM 70 A, RthJH 0,91 K/W, EasyPIM 2B, berat 39 g, Visol 2,5 kV AC, NTC 5 kΩ).
+  - **Semikron SKM** (4 part):
+    - `SKM100GB12T4` (1200 V, IC 160 A @ Tc 25 °C / 123 A @ Tc 80 °C, ICnom 100 A, ICRM 300 A, VCE(sat) 1,80 V maks 2,05 V @ 25 °C / 2,20 V maks 2,40 V @ 150 °C, VF 2,20 V maks 2,52 V, Cies 6,15 nF, RGint 7,5 Ω, tpsc 10 µs, Rthjc 0,27 K/W IGBT / 0,48 K/W dioda, SEMITRANS 2, Visol 4000 V, berat 160 g, UL E63532).
+    - `SKM300GB12T4` (1200 V, IC 422 A @ Tc 25 °C / 324 A @ Tc 80 °C, ICnom 300 A, ICRM 900 A, VCE(sat) 1,85 V maks 2,10 V @ 25 °C / 2,25 V maks 2,45 V @ 150 °C, VF 2,17 V maks 2,49 V, Cies 17,6 nF, RGint 2,5 Ω, tpsc 10 µs, Rthjc 0,11 K/W IGBT / 0,17 K/W dioda, SEMITRANS 3, Visol 4000 V, berat 325 g).
+    - `SKM75GB063D` (600 V, Superfast NPT-IGBT + dioda CAL, IC 100 A @ Tc 25 °C / 75 A @ Tc 75 °C, ICM 200/150 A, Ptot 350 W, VCE(sat) 2,1 V tipikal pada 75 A / 25 °C, Cies 4,2 nF, IFSM 440 A/I²t 970 A²s, Rthjc 0,35 °C/W IGBT / 1,0 °C/W dioda, Rthch 0,05 °C/W, clearance 10 mm/creepage 20 mm, SEMITRANS 2, Visol 2500 V).
+    - `SKM200GB063D` (600 V, Superfast NPT-IGBT + dioda CAL, IC 260 A @ Tc 25 °C / 200 A @ Tc 70 °C, ICM 450/400 A, Ptot 875 W, VCE(sat) 2,1 V tipikal pada 200 A / 25 °C, Cies 11,2 nF, IFSM 1400 A/I²t 9800 A²s, Rthjc 0,14 °C/W IGBT / 0,3 °C/W dioda, Rthch 0,038 °C/W, clearance 13 mm/creepage 20 mm, SEMITRANS 3, Visol 2500 V).
+  - **Semikron SKiiP / MiniSKiiP** (3 part, sixpack 1200 V Trench 4 IGBT + CAL diode, spring contact, NTC 1000 Ω @ 25 °C, UL E63532):
+    - `SKiiP 12AC12T4V1` (ICnom 15 A, ICRM 45 A, IC 18 A @ Ts 25/70 °C pasta 0,8 W/(m·K) atau 31/26 A pasta 2,5, VCE(sat) 1,85 V @ 25 °C / 2,25 V @ 150 °C, VF 2,38 V, Cies 0,90 nF, tpsc 10 µs, Rth(j-s) 1,3/1,1 K/W, inverter hingga 12 kVA / motor 5,5 kW, MiniSKiiP 1, berat 30 g).
+    - `SKiiP 24AC12T4V1` (ICnom 35 A, ICRM 105 A, IC 52/43 A pasta 0,8 atau 59/48 A pasta 2,5, VCE(sat) 1,85 V @ 25 °C / 2,25 V @ 150 °C, VF 2,30 V, Cies 1,95 nF, tpsc 10 µs, Rth(j-s) 0,85/0,69 K/W, inverter hingga 22 kVA / motor 11 kW, MiniSKiiP 2, berat 55 g).
+    - `SKiiP 25AC12T4V1` (ICnom 50 A, ICRM 150 A, IC 69/56 A pasta 0,8 atau 78/64 A pasta 2,5, VCE(sat) 1,85 V @ 25 °C / 2,20 V @ 150 °C, VF 2,22 V, Cies 2,77 nF, RGint 4,0 Ω, tpsc 10 µs, Rth(j-s) 0,71/0,56 K/W, inverter hingga 26 kVA / motor 15 kW, MiniSKiiP 2, berat 55 g).
+  - Semua part memakai `category: IGBT Modules`, `manufacturer: Infineon` / `Semikron`, slug = nama file, gambar sementara `/placeholder-product.png`, `published: true`.
+  - Kategori `IGBT Modules` naik dari 107 menjadi **118 part**; brand Infineon 63 menjadi **67 part**; Semikron 44 menjadi **51 part**; total katalog 616 menjadi **627 part**. Placeholder IGBT naik dari 40 menjadi **51 part**; total placeholder seluruh kategori 115 menjadi **126 part**.

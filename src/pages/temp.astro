@@ -2,12 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 import { getAllData } from '../lib/data';
 
-export async function getStaticPaths() {
-  // Halaman internal: selalu satu path /temp
-  return [{ params: { slug: undefined } }];
-}
-
-const { part } = await getAllData();
+const { part, category } = await getAllData();
 
 // Part yang masih memakai gambar placeholder (atau tanpa gambar sama sekali)
 const placeholderParts = part
@@ -15,6 +10,17 @@ const placeholderParts = part
   .sort((a, b) => (a.manufacturer || '').localeCompare(b.manufacturer || '') || a.title.localeCompare(b.title));
 
 const total = placeholderParts.length;
+
+// Ringkasan per kategori agar bisa langsung buka /ca/<slug>/temp/
+const byCategory = new Map();
+for (const p of placeholderParts) {
+  const catName = p.category || '(Tanpa Kategori)';
+  const catObj = category.find(c => c.name === catName);
+  const key = catObj ? catObj.slug : '';
+  if (!byCategory.has(catName)) byCategory.set(catName, { slug: key, count: 0 });
+  byCategory.get(catName).count += 1;
+}
+const sortedCategories = [...byCategory.entries()].sort((a, b) => b[1].count - a[1].count);
 
 // Kelompokkan per manufacturer agar mudah dikerjakan bertahap
 const byManufacturer = new Map();
@@ -32,12 +38,25 @@ const sortedBrands = [...byManufacturer.entries()].sort((a, b) => b[1].length - 
       <div class="hard-card p-8 mb-10">
         <h1 class="text-2xl font-mono font-bold text-navy uppercase tracking-widest mb-3">Part Placeholder Tracker</h1>
         <p class="text-gray-600 text-sm mb-4">
-          Halaman internal (noindex). Part dengan gambar placeholder akan otomatis hilang dari daftar ini
-          begitu <code class="bg-gray-100 px-1 rounded">fifu_image_url</code> di frontmatter diisi gambar asli.
+          Halaman internal (noindex). Part dengan gambar placeholder otomatis keluar dari daftar ini
+          begitu Anda menaruh file gambar (<code class="bg-gray-100 px-1 rounded">&lt;slug&gt;.webp</code> / <code class="bg-gray-100 px-1 rounded">.png</code> / <code class="bg-gray-100 px-1 rounded">.jpg</code>) di <code class="bg-gray-100 px-1 rounded">public/img/</code> atau mengisi <code class="bg-gray-100 px-1 rounded">fifu_image_url</code> di frontmatter.
         </p>
-        <div class="flex items-center gap-4 font-mono">
+        <div class="flex items-center gap-4 font-mono mb-6">
           <span class="text-4xl font-bold text-primary">{total}</span>
           <span class="text-sm uppercase tracking-widest text-gray-500">part masih placeholder<br/>dari {part.length} total part</span>
+        </div>
+        <div class="flex flex-wrap gap-2 pt-4 border-t border-divider">
+          {sortedCategories.map(([catName, info]) => (
+            info.slug ? (
+              <a href={`/ca/${info.slug}/temp/`} class="text-xs font-mono px-3 py-1.5 rounded border border-divider bg-white hover:border-primary hover:text-primary transition-colors">
+                {catName} <span class="font-bold text-primary">({info.count})</span>
+              </a>
+            ) : (
+              <span class="text-xs font-mono px-3 py-1.5 rounded border border-divider bg-gray-50 text-gray-500">
+                {catName} ({info.count})
+              </span>
+            )
+          ))}
         </div>
       </div>
 
