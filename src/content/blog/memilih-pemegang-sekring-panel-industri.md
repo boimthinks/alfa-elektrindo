@@ -2,13 +2,13 @@
 title: "Pemegang Sekring Panel Industri"
 slug: "memilih-pemegang-sekring-panel-industri"
 long_title: "Memilih Pemegang Sekring untuk Panel Industri dan Inverter"
-date: "2026-12-17T08:00:00.000Z"
+date: "2026-12-23"
 kategori: "Blog"
 fifu_image_url: "/img/memilih-pemegang-sekring-panel-industri.webp"
 meta_description: "Cara memilih fuse holder untuk panel industri: rating tegangan, kelas sekring, jenis pemasangan, dan kesalahan yang membuat pemegang sekring memanas."
 img_prompt: "Photorealistic photograph of an Indonesian panel technician mounting a DIN rail fuse holder with a high speed fuse inside an industrial control cabinet, torque screwdriver in hand, rows of terminal blocks and contactors in the background, clean workshop lighting, no text, no logos."
 pendahuluan: "Sekring semikonduktor yang mahal bisa bertahan bertahun-tahun, atau putus dalam beberapa minggu, tergantung pada pemegang yang dipakainya. Komponen kecil ini sering dipilih paling akhir dan paling jarang diperiksa."
-draft: true
+draft: false
 ---
 
 Di lembar penawaran panel, pemegang sekring biasanya muncul sebagai satu baris kecil di antara kontaktor dan terminal block. Harganya jauh di bawah sekring semikonduktor yang dipasang di dalamnya. Padahal pemegang itulah yang menentukan apakah sekring bekerja pada kondisi yang dirancangnya.
