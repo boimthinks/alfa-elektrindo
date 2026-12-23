@@ -2,13 +2,13 @@
 title: "Pentanahan Panel Inverter Industri"
 slug: "pentanahan-panel-inverter-dan-modul-daya"
 long_title: "Pentanahan Panel Inverter dan Modul Daya yang Benar"
-date: "2026-12-18T08:00:00.000Z"
+date: "2026-12-23"
 kategori: "Blog"
 fifu_image_url: "/img/pentanahan-panel-inverter-dan-modul-daya.webp"
 meta_description: "Panduan pentanahan panel inverter: beda PE dan netral, jalur arus gangguan, ukuran konduktor, dan kesalahan grounding yang membuat modul cepat rusak."
 img_prompt: "Photorealistic photograph of an Indonesian electrical technician in safety gloves connecting a green yellow earth cable to a copper grounding bar inside an industrial inverter panel, earth busbar and cable lugs visible, torque wrench nearby, cool industrial lighting, no text, no logos."
 pendahuluan: "Pentanahan sering dikerjakan paling akhir di panel inverter, kadang hanya dengan menyambung kabel ke bodi kabinet. Padahal jalur arus gangguan inilah yang menentukan apakah modul IGBT selamat atau ikut rusak saat terjadi kegagalan isolasi."
-draft: true
+draft: false
 ---
 
 Panel inverter yang sudah rapi, kabel tertata, dan komponen lengkap masih bisa gagal berulang karena satu hal sederhana: pentanahannya tidak benar. Gejalanya tidak langsung terlihat, dan sering baru muncul setelah beberapa modul pengganti ikut rusak.
